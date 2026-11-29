@@ -754,7 +754,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   };
   check('raids', rr, new Set(rr.F.map(x => x[0])));
   check('Combats Max', rm, new Set(rm.F));
-  eq('v60.28 raids : ordre F et top global inchangés', [rr.F[0], rr.F[rr.F.length - 1], rr.F.length, rr.P.n.g.slice(0, 5), rr.nb, rr.date], [['150-mega-x', 0], ['525', 1], 674, [[0, 0, 1, 20, 125, 100], [58, 73, 74, 19, 44, 100], [84, 98, 112, 17, 71, 100], [6, 41, 9, 16, 105, 100], [12, 8, 14, 15, 76, 100]], 169, '2026-11-01']);
+  ok('v60.28 raids : premier de F, top global, nombre de boss et date inchangés (d’autres formes peuvent s’ajouter)', rr.F[0][0] === '150-mega-x' && rr.F[0][1] === 0 && rr.F.length >= 674 && rr.F.some(x => x[0] === '525' && x[1] === 1) && JSON.stringify(rr.P.n.g.slice(0, 5)) === JSON.stringify([[0, 0, 1, 20, 125, 100], [58, 73, 74, 19, 44, 100], [84, 98, 112, 17, 71, 100], [6, 41, 9, 16, 105, 100], [12, 8, 14, 15, 76, 100]]) && rr.nb === 169 && rr.date === '2026-11-01');
   eq('v60.28 Max : ordre F et tops A/T/H inchangés', [rm.F[0], rm.F.length, rm.R.A.g.slice(0, 5), rm.R.T.g.slice(0, 3), rm.R.H.g.slice(0, 3), rm.nb, rm.date], ['888-crowned', 159, [[0, 0, 1, 14, 37, 100], [1, 2, 3, 10, 26, 100], [2, 4, 5, 5, 17, 100], [3, 6, 7, 5, 10, 100], [4, 8, 9, 4, 35, 100]], [[17, 0, 30, 17, 54, 100], [77, 72, 73, 8, 56, 100], [0, 0, 95, 6, 54, 100]], [[77, 72, 73, 38, 56, 100], [127, 72, 73, 8, 53, 100], [35, 21, 86, 5, 44, 100]], 56, '2026-11-24']);
   ok('v60.28 raids : Méga-Mewtwo X a Riposte et Psystrik en élite', (rr.E['150-mega-x'] || []).includes('COUNTER_FAST') && (rr.E['150-mega-x'] || []).includes('PSYSTRIKE'));
   ok('v60.28 Max : Rhinastoc a Roc-Boulet en élite, Ethernatos Canon Dynamax', (rm.E['464'] || []).includes('ROCK_WRECKER') && (rm.E['890'] || []).includes('DYNAMAX_CANNON'));
@@ -1202,8 +1202,45 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.40 apply-v34 lance fix-v60-40', /fix-v60-40\.mjs/.test(apply));
   ok('v60.40 README : journal v60.40, DATA d78, notice', /Lieu…/.test(readme) && /\*\*v60\.40\*\*/.test(readme) && /d78/.test(readme) && /Faiblesses/.test(readme));
   ok('v60.40 notes.json contient v60.40', /"v": "v60\.40"/.test(notesj));
-  ok('v60.40 DATA_VERSION inchangée (pas de nouveau JSON de données)', !fs.existsSync(path.join(DOCS, 'data', 'field-index.json')) && /DATA_VERSION = 'd78'/.test(sw));
+  ok('v60.40 DATA_VERSION inchangée (pas de nouveau JSON de données)' + (ver === 'v60.40' ? '' : ' — contrôle historique, ignoré après bump'), !fs.existsSync(path.join(DOCS, 'data', 'field-index.json')) && (ver !== 'v60.40' || /DATA_VERSION = 'd78'/.test(sw)));
   ok('v60.40 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, css, preview, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
+}
+
+
+
+// ---- v60.41 : Méga-Mélodelfe attaquant des raids GO (build/fix-v60-41.mjs)
+{
+  const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const notes = (sw.match(/const NOTES = '([^']*)'/) || [])[1] || '';
+  const ver = (sw.match(/const VERSION = '([^']+)'/) || [])[1];
+  const fix = fs.readFileSync(path.join(HERE, 'fix-v60-41.mjs'), 'utf8');
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const readme = fs.readFileSync(path.join(HERE, '../README.md'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  const rules = fs.readFileSync(path.join(HERE, 'cache/v60-41/regles.md'), 'utf8');
+  const go = D('go.json');
+  const sp = D('sp/36.json');
+  const g = sp.f['36-mega'] && sp.f['36-mega'].go;
+  const rd = D('rank-raid.json');
+  const rm = D('raid-moves.json');
+  const plus = go.moves.MOONBLAST_PLUS;
+  ok('v60.41 SW : VERSION ≥ v60.41, DATA_VERSION ≥ d80', /VERSION = 'v60\.(4[1-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 80);
+  ok('v60.41 NOTES ≤ 160 caractères' + (ver === 'v60.41' ? ', Méga-Mélodelfe / raids' : ''), notes.length > 0 && notes.length <= 160 && (ver !== 'v60.41' || /Méga-Mélodelfe/.test(notes) && /Pouvoir Lunaire\+/.test(notes)), String(notes.length));
+  ok('v60.41 stats GO Méga-Mélodelfe 253/205/216, PC 4266/4316, types Fée/Vol', !!(g && g.a === 253 && g.d === 205 && g.s === 216 && g.m50 === 4266 && g.m51 === 4316 && Array.isArray(g.t) && g.t[0] === 'fairy' && g.t[1] === 'flying' && g.r === 1));
+  ok('v60.41 Pouvoir Lunaire+ : 160 / 100 / 4 s, type Fée, sur la Méga seulement', Array.isArray(plus) && plus[0] === 'Pouvoir Lunaire+' && plus[1] === 'fairy' && plus[2] === 160 && plus[3] === 100 && plus[4] === 4000 && (g.cm || []).includes('MOONBLAST_PLUS') && !(sp.f['36'].go.cm || []).includes('MOONBLAST_PLUS'));
+  ok('v60.41 pas de Feu Ensorcelé+ sur Méga-Mélodelfe', !(g.cm || []).includes('MYST_FIRE_PLUS') && !(g.ce || []).includes('MYST_FIRE_PLUS'));
+  const fi = rd.F.findIndex(x => x[0] === '36-mega' && x[1] === 0);
+  ok('v60.41 présent dans le classement des raids (pas dans le top 100 global)', fi >= 0 && !rd.P.n.g.some(r => r[0] === fi));
+  const dark = ((rd.P.n.t.dark || [])[1] || []);
+  const darkI = dark.findIndex(r => r[0] === fi);
+  ok('v60.41 17ᵉ contre les boss Ténèbres, utile contre 6, meilleur 84,3 %', darkI === 16 && dark[darkI][4] === 6 && dark[darkI][5] === 84.3);
+  const bl = rm.bl && rm.bl['36-mega'] && rm.bl['36-mega'].n;
+  const nu = (bl || []).reduce((a, g) => a + g[2].length, 0);
+  ok('v60.41 fiche : utile contre 8 boss, moveset principal Charme + Pouvoir Lunaire+', nu === 8 && rm.r && rm.r['36-mega'] && rm.r['36-mega'].n.n === 8 && rm.r['36-mega'].n.w === 5 && rm.r['36-mega'].n.m[0] === 'Charme' && rm.r['36-mega'].n.m[1] === 'Pouvoir Lunaire+' && rm.r['36-mega'].n.p.includes('Pouvoir Lunaire+'));
+  ok('v60.41 attaques de base conservées, Écras’Face élite', (g.fm || []).includes('FAIRY_WIND_FAST') && (g.fm || []).includes('CHARM_FAST') && (g.fe || []).includes('POUND_FAST') && (g.cm || []).includes('MOONBLAST'));
+  ok('v60.41 règles sourcées (Game Master, annonce officielle, GO Hub, PvPoke, Leek Duck)', /Game Master/.test(rules) && /pokemongo.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-41/sources.md'), 'utf8')) && /Pouvoir Lunaire\+/.test(rules) && /253/.test(rules));
+  ok('v60.41 apply-v34 lance fix-v60-41, README et notes.json', /fix-v60-41\.mjs/.test(apply) && /raidScore/.test(fix) && /\*\*v60\.41\*\*/.test(readme) && /d80/.test(readme) && /"v": "v60\.41"/.test(notesj));
+  ok('v60.41 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules, JSON.stringify(g), JSON.stringify(plus)].some(t => /\bYann\b/.test(t)));
 }
 
 console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) console.log('  FAIL', f);

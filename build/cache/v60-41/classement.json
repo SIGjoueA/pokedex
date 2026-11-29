@@ -1,0 +1,2429 @@
+{
+  "date": "2026-11-29",
+  "attacker": "36-mega",
+  "stats": {
+    "a": 253,
+    "d": 205,
+    "s": 216,
+    "m50": 4266,
+    "m51": 4316,
+    "t": [
+      "fairy",
+      "flying"
+    ],
+    "bd": 1,
+    "fm": [
+      "CHARGE_BEAM_FAST",
+      "ZEN_HEADBUTT_FAST",
+      "CHARM_FAST",
+      "FAIRY_WIND_FAST"
+    ],
+    "cm": [
+      "DAZZLING_GLEAM",
+      "PSYCHIC",
+      "MOONBLAST",
+      "METEOR_MASH",
+      "SWIFT",
+      "DRAINING_KISS",
+      "MOONBLAST_PLUS"
+    ],
+    "fe": [
+      "POUND_FAST"
+    ],
+    "th": [
+      10000,
+      25
+    ],
+    "r": 1,
+    "sh": [
+      "mega"
+    ]
+  },
+  "bestMoveset": {
+    "f": "CHARM_FAST",
+    "c": "MOONBLAST_PLUS",
+    "fr": "Charme + Pouvoir Lunaire+"
+  },
+  "superMaxMoveset": {
+    "f": "FAIRY_WIND_FAST",
+    "c": "MOONBLAST_PLUS",
+    "fr": "Vent Féérique + Pouvoir Lunaire+"
+  },
+  "useful": 8,
+  "bosses": 169,
+  "n1all": 5,
+  "global": {
+    "rank": null,
+    "note": "hors top 100",
+    "n1": 0,
+    "nu": 8,
+    "best": 84.3
+  },
+  "typeBoss": {
+    "dark": {
+      "rank": 17,
+      "row": [
+        674,
+        58,
+        233,
+        0,
+        6,
+        84.3
+      ],
+      "nBoss": 12
+    },
+    "dragon": null,
+    "fighting": null,
+    "fairy": null
+  },
+  "vsWeakToFairy": {
+    "nBoss": 58,
+    "n1": 0,
+    "nu": 8,
+    "best": 0.8431984448816966,
+    "moveset": "Charme + Pouvoir Lunaire+"
+  },
+  "fairyAttackersInTop100": [
+    {
+      "rankAmongListed": 1,
+      "k": "888-crowned",
+      "n1": 7,
+      "nu": 67,
+      "best": 100
+    },
+    {
+      "rankAmongListed": 2,
+      "k": "282-mega",
+      "n1": 1,
+      "nu": 60,
+      "best": 100
+    },
+    {
+      "rankAmongListed": 3,
+      "k": "719-mega",
+      "n1": 1,
+      "nu": 29,
+      "best": 100
+    },
+    {
+      "rankAmongListed": 4,
+      "k": "787",
+      "n1": 0,
+      "nu": 11,
+      "best": 75.4
+    }
+  ],
+  "perBoss": [
+    {
+      "k": "115-mega",
+      "n": "Méga-Kangourex",
+      "tier": "Méga",
+      "types": [
+        "normal"
+      ],
+      "score": 136.968,
+      "pct": 36.4,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "121-mega",
+      "n": "Méga-Staross",
+      "tier": "Méga",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "score": 89.911,
+      "pct": 33.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "127-mega",
+      "n": "Méga-Scarabrute",
+      "tier": "Méga",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "score": 124.882,
+      "pct": 31.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "130-mega",
+      "n": "Méga-Léviator",
+      "tier": "Méga",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "score": 172.996,
+      "pct": 62.1,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "142-mega",
+      "n": "Méga-Ptéra",
+      "tier": "Méga",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "score": 157.877,
+      "pct": 40.5,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "144",
+      "n": "Artikodin",
+      "tier": "5★",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "score": 133.633,
+      "pct": 33.4,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "145",
+      "n": "Électhor",
+      "tier": "5★",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "score": 104.676,
+      "pct": 29.6,
+      "f": "POUND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "146",
+      "n": "Sulfura",
+      "tier": "5★",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "score": 101.358,
+      "pct": 18.5,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "149-mega",
+      "n": "Méga-Dracolosse",
+      "tier": "Méga",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "score": 154.819,
+      "pct": 45.5,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "15-mega",
+      "n": "Méga-Dardargnan",
+      "tier": "Méga",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "score": 231.674,
+      "pct": 37.1,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "150",
+      "n": "Mewtwo",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 116.314,
+      "pct": 32.1,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "150-mega-x",
+      "n": "Méga-Mewtwo X",
+      "tier": "Méga légendaire",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "score": 152.159,
+      "pct": 47.2,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "150-mega-y",
+      "n": "Méga-Mewtwo Y",
+      "tier": "Méga légendaire",
+      "types": [
+        "psychic"
+      ],
+      "score": 80.754,
+      "pct": 30.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "18-mega",
+      "n": "Méga-Roucarnage",
+      "tier": "Méga",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "score": 127.193,
+      "pct": 38.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "181-mega",
+      "n": "Méga-Pharamp",
+      "tier": "Méga",
+      "types": [
+        "electric",
+        "dragon"
+      ],
+      "score": 165.576,
+      "pct": 39,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "208-mega",
+      "n": "Méga-Steelix",
+      "tier": "Méga",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "score": 41.331,
+      "pct": 18.3,
+      "f": "POUND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "212-mega",
+      "n": "Méga-Cizayox",
+      "tier": "Méga",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "score": 53.035,
+      "pct": 10.5,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "214-mega",
+      "n": "Méga-Scarhino",
+      "tier": "Méga",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "score": 192.675,
+      "pct": 28.1,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "227-mega",
+      "n": "Méga-Airmure",
+      "tier": "Méga",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "score": 57.113,
+      "pct": 23.6,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "229-mega",
+      "n": "Méga-Démolosse",
+      "tier": "Méga",
+      "types": [
+        "dark",
+        "fire"
+      ],
+      "score": 104.552,
+      "pct": 29.2,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "243",
+      "n": "Raikou",
+      "tier": "5★",
+      "types": [
+        "electric"
+      ],
+      "score": 99.907,
+      "pct": 25.1,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "244",
+      "n": "Entei",
+      "tier": "5★",
+      "types": [
+        "fire"
+      ],
+      "score": 115.678,
+      "pct": 26.1,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "245",
+      "n": "Suicune",
+      "tier": "5★",
+      "types": [
+        "water"
+      ],
+      "score": 100.748,
+      "pct": 36.8,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "248-mega",
+      "n": "Méga-Tyranocif",
+      "tier": "Méga",
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "score": 128.62,
+      "pct": 30,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "249",
+      "n": "Lugia",
+      "tier": "5★",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "score": 75.591,
+      "pct": 38.6,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "250",
+      "n": "Ho-Oh",
+      "tier": "5★",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "score": 76.956,
+      "pct": 22.3,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "254-mega",
+      "n": "Méga-Jungko",
+      "tier": "Méga",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "score": 247.409,
+      "pct": 42.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "257-mega",
+      "n": "Méga-Braségali",
+      "tier": "Méga",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "score": 176.854,
+      "pct": 35.4,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "26-mega-x",
+      "n": "Méga-Raichu X",
+      "tier": "Méga",
+      "types": [
+        "electric"
+      ],
+      "score": 95.783,
+      "pct": 26.7,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "26-mega-y",
+      "n": "Méga-Raichu Y",
+      "tier": "Méga",
+      "types": [
+        "electric"
+      ],
+      "score": 118.219,
+      "pct": 25.8,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "260-mega",
+      "n": "Méga-Laggron",
+      "tier": "Méga",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "score": 101.261,
+      "pct": 20.7,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "282-mega",
+      "n": "Méga-Gardevoir",
+      "tier": "Méga",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "score": 122.262,
+      "pct": 40.1,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "3-mega",
+      "n": "Méga-Florizarre",
+      "tier": "Méga",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "score": 123.535,
+      "pct": 32.9,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "302-mega",
+      "n": "Méga-Ténéfix",
+      "tier": "Méga",
+      "types": [
+        "dark",
+        "ghost"
+      ],
+      "score": 223.224,
+      "pct": 82.1,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "303-mega",
+      "n": "Méga-Mysdibule",
+      "tier": "Méga",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "score": 108.138,
+      "pct": 28.6,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "306-mega",
+      "n": "Méga-Galeking",
+      "tier": "Méga",
+      "types": [
+        "steel"
+      ],
+      "score": 35.245,
+      "pct": 15.8,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "308-mega",
+      "n": "Méga-Charmina",
+      "tier": "Méga",
+      "types": [
+        "fighting",
+        "psychic"
+      ],
+      "score": 262.729,
+      "pct": 49.5,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "310-mega",
+      "n": "Méga-Élecsprint",
+      "tier": "Méga",
+      "types": [
+        "electric"
+      ],
+      "score": 111.686,
+      "pct": 25.4,
+      "f": "POUND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "319-mega",
+      "n": "Méga-Sharpedo",
+      "tier": "Méga",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "score": 285.631,
+      "pct": 52,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "323-mega",
+      "n": "Méga-Camérupt",
+      "tier": "Méga",
+      "types": [
+        "fire",
+        "ground"
+      ],
+      "score": 114.193,
+      "pct": 17.8,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "334-mega",
+      "n": "Méga-Altaria",
+      "tier": "Méga",
+      "types": [
+        "dragon",
+        "fairy"
+      ],
+      "score": 196.603,
+      "pct": 49,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "354-mega",
+      "n": "Méga-Branette",
+      "tier": "Méga",
+      "types": [
+        "ghost"
+      ],
+      "score": 125.49,
+      "pct": 35.6,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "359-mega",
+      "n": "Méga-Absol",
+      "tier": "Méga",
+      "types": [
+        "dark"
+      ],
+      "score": 345.214,
+      "pct": 59.1,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "362-mega",
+      "n": "Méga-Oniglali",
+      "tier": "Méga",
+      "types": [
+        "ice"
+      ],
+      "score": 184.997,
+      "pct": 36.4,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "373-mega",
+      "n": "Méga-Drattak",
+      "tier": "Méga",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "score": 151.684,
+      "pct": 41.3,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "376-mega",
+      "n": "Méga-Métalosse",
+      "tier": "Méga",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "score": 42.4,
+      "pct": 21.8,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "377",
+      "n": "Regirock",
+      "tier": "5★",
+      "types": [
+        "rock"
+      ],
+      "score": 117.667,
+      "pct": 43.7,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "378",
+      "n": "Regice",
+      "tier": "5★",
+      "types": [
+        "ice"
+      ],
+      "score": 133.307,
+      "pct": 53.1,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "379",
+      "n": "Registeel",
+      "tier": "5★",
+      "types": [
+        "steel"
+      ],
+      "score": 58.747,
+      "pct": 18.5,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "380",
+      "n": "Latias",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "score": 160.488,
+      "pct": 54.2,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "380-mega",
+      "n": "Méga-Latias",
+      "tier": "Méga légendaire",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "score": 120.119,
+      "pct": 55.3,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "381",
+      "n": "Latios",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "score": 205.926,
+      "pct": 59.7,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "381-mega",
+      "n": "Méga-Latios",
+      "tier": "Méga légendaire",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "score": 162.32,
+      "pct": 58.7,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "382",
+      "n": "Kyogre",
+      "tier": "5★",
+      "types": [
+        "water"
+      ],
+      "score": 81.271,
+      "pct": 33.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "382-primal",
+      "n": "Primo-Kyogre",
+      "tier": "Primo",
+      "types": [
+        "water"
+      ],
+      "score": 59.718,
+      "pct": 32.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "383",
+      "n": "Groudon",
+      "tier": "5★",
+      "types": [
+        "ground"
+      ],
+      "score": 110.955,
+      "pct": 42,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "383-primal",
+      "n": "Primo-Groudon",
+      "tier": "Primo",
+      "types": [
+        "ground",
+        "fire"
+      ],
+      "score": 70.326,
+      "pct": 20.7,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "384",
+      "n": "Rayquaza",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "score": 232.503,
+      "pct": 40.1,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "384-mega",
+      "n": "Méga-Rayquaza",
+      "tier": "Méga légendaire",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "score": 159.569,
+      "pct": 41.7,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "386",
+      "n": "Deoxys",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 172.656,
+      "pct": 30.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "386-attack",
+      "n": "Deoxys Forme Attaque",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 420.66,
+      "pct": 29.7,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "386-defense",
+      "n": "Deoxys Forme Défense",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 64.194,
+      "pct": 31,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "386-speed",
+      "n": "Deoxys Forme Vitesse",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 94.136,
+      "pct": 28.4,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "398-mega",
+      "n": "Méga-Étouraptor",
+      "tier": "Méga",
+      "types": [
+        "fighting",
+        "flying"
+      ],
+      "score": 194.494,
+      "pct": 46.8,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "428-mega",
+      "n": "Méga-Lockpin",
+      "tier": "Méga",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "score": 180.524,
+      "pct": 45.2,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "445-mega",
+      "n": "Méga-Carchacrok",
+      "tier": "Méga",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "score": 202.52,
+      "pct": 50.8,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "448-mega",
+      "n": "Méga-Lucario",
+      "tier": "Méga",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "score": 116.089,
+      "pct": 27.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "460-mega",
+      "n": "Méga-Blizzaroi",
+      "tier": "Méga",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "score": 192.507,
+      "pct": 28.2,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "475-mega",
+      "n": "Méga-Gallame",
+      "tier": "Méga",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "score": 169.69,
+      "pct": 47.7,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "480",
+      "n": "Créhelf",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 86.626,
+      "pct": 30.7,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "481",
+      "n": "Créfollet",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 104.293,
+      "pct": 29.5,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "482",
+      "n": "Créfadet",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 146.38,
+      "pct": 29.9,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "483",
+      "n": "Dialga",
+      "tier": "5★",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "score": 103.821,
+      "pct": 30.5,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "483-origin",
+      "n": "Dialga Originel",
+      "tier": "5★",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "score": 96.674,
+      "pct": 30.4,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "484",
+      "n": "Palkia",
+      "tier": "5★",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "score": 192.746,
+      "pct": 58.2,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "484-origin",
+      "n": "Palkia Originel",
+      "tier": "5★",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "score": 182.537,
+      "pct": 58.6,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "485",
+      "n": "Heatran",
+      "tier": "5★",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "score": 52.992,
+      "pct": 9.3,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "486",
+      "n": "Regigigas",
+      "tier": "5★",
+      "types": [
+        "normal"
+      ],
+      "score": 96.711,
+      "pct": 30,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "487",
+      "n": "Giratina",
+      "tier": "5★",
+      "types": [
+        "ghost",
+        "dragon"
+      ],
+      "score": 208.421,
+      "pct": 56.2,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "487-origin",
+      "n": "Giratina Originel",
+      "tier": "5★",
+      "types": [
+        "ghost",
+        "dragon"
+      ],
+      "score": 232.88,
+      "pct": 60.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "488",
+      "n": "Cresselia",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 92.217,
+      "pct": 31.6,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "491",
+      "n": "Darkrai",
+      "tier": "5★",
+      "types": [
+        "dark"
+      ],
+      "score": 211.245,
+      "pct": 60.5,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "531-mega",
+      "n": "Méga-Nanméouïe",
+      "tier": "Méga",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "score": 157.704,
+      "pct": 40.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "6-mega-x",
+      "n": "Méga-Dracaufeu X",
+      "tier": "Méga",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "score": 99.493,
+      "pct": 27.1,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "6-mega-y",
+      "n": "Méga-Dracaufeu Y",
+      "tier": "Méga",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "score": 83.379,
+      "pct": 19,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "638",
+      "n": "Cobaltium",
+      "tier": "5★",
+      "types": [
+        "steel",
+        "fighting"
+      ],
+      "score": 103.427,
+      "pct": 26.7,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "639",
+      "n": "Terrakium",
+      "tier": "5★",
+      "types": [
+        "rock",
+        "fighting"
+      ],
+      "score": 226.391,
+      "pct": 49.7,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "640",
+      "n": "Viridium",
+      "tier": "5★",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "score": 199.504,
+      "pct": 25.9,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "641",
+      "n": "Boréas",
+      "tier": "5★",
+      "types": [
+        "flying"
+      ],
+      "score": 148.441,
+      "pct": 39.9,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "641-therian",
+      "n": "Boréas Forme Totémique",
+      "tier": "5★",
+      "types": [
+        "flying"
+      ],
+      "score": 128.685,
+      "pct": 40.7,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "642",
+      "n": "Fulguris",
+      "tier": "5★",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "score": 151.497,
+      "pct": 36.6,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "642-therian",
+      "n": "Fulguris Forme Totémique",
+      "tier": "5★",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "score": 130.609,
+      "pct": 34.3,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "643",
+      "n": "Reshiram",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "score": 105.771,
+      "pct": 31.3,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "644",
+      "n": "Zekrom",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "electric"
+      ],
+      "score": 184.642,
+      "pct": 52.6,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "645",
+      "n": "Démétéros",
+      "tier": "5★",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "score": 138.857,
+      "pct": 25.8,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "645-therian",
+      "n": "Démétéros Forme Totémique",
+      "tier": "5★",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "score": 145.925,
+      "pct": 25.9,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "646",
+      "n": "Kyurem",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "score": 263.662,
+      "pct": 45,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "646-white",
+      "n": "Kyurem Blanc",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "score": 196.361,
+      "pct": 46.1,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "646-black",
+      "n": "Kyurem Noir",
+      "tier": "5★",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "score": 182.548,
+      "pct": 42,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "649",
+      "n": "Genesect",
+      "tier": "5★",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "score": 68.144,
+      "pct": 10.6,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "649-douse",
+      "n": "Genesect Aqua",
+      "tier": "5★",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "score": 66.271,
+      "pct": 10.4,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "649-shock",
+      "n": "Genesect Choc",
+      "tier": "5★",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "score": 66.044,
+      "pct": 10.3,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "649-burn",
+      "n": "Genesect Pyro",
+      "tier": "5★",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "score": 68.398,
+      "pct": 10.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "649-chill",
+      "n": "Genesect Cryo",
+      "tier": "5★",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "score": 65.109,
+      "pct": 10,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "65-mega",
+      "n": "Méga-Alakazam",
+      "tier": "Méga",
+      "types": [
+        "psychic"
+      ],
+      "score": 96.892,
+      "pct": 34.3,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "687-mega",
+      "n": "Méga-Sepiatroce",
+      "tier": "Méga",
+      "types": [
+        "dark",
+        "psychic"
+      ],
+      "score": 191.242,
+      "pct": 45,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "71-mega",
+      "n": "Méga-Empiflor",
+      "tier": "Méga",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "score": 174.421,
+      "pct": 31,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "716",
+      "n": "Xerneas",
+      "tier": "5★",
+      "types": [
+        "fairy"
+      ],
+      "score": 212.777,
+      "pct": 46.4,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "717",
+      "n": "Yveltal",
+      "tier": "5★",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "score": 217.223,
+      "pct": 71.7,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": true
+    },
+    {
+      "k": "785",
+      "n": "Tokorico",
+      "tier": "5★",
+      "types": [
+        "electric",
+        "fairy"
+      ],
+      "score": 111.092,
+      "pct": 25.2,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "786",
+      "n": "Tokopiyon",
+      "tier": "5★",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "score": 170.403,
+      "pct": 46.1,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "787",
+      "n": "Tokotoro",
+      "tier": "5★",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "score": 180.325,
+      "pct": 37.4,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "788",
+      "n": "Tokopisco",
+      "tier": "5★",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "score": 88.155,
+      "pct": 39.2,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "791",
+      "n": "Solgaleo",
+      "tier": "5★",
+      "types": [
+        "psychic",
+        "steel"
+      ],
+      "score": 65.979,
+      "pct": 17.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "792",
+      "n": "Lunala",
+      "tier": "5★",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "score": 112.884,
+      "pct": 18.3,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "793",
+      "n": "Zéroïd",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "rock",
+        "poison"
+      ],
+      "score": 133.782,
+      "pct": 22.6,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "794",
+      "n": "Mouscoto",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "score": 254.819,
+      "pct": 27.5,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "795",
+      "n": "Cancrelove",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "score": 652.292,
+      "pct": 28.5,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "796",
+      "n": "Câblifère",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "electric"
+      ],
+      "score": 132.369,
+      "pct": 25.3,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "797",
+      "n": "Bamboiselle",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "score": 80.614,
+      "pct": 24.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "798",
+      "n": "Katagami",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "grass",
+        "steel"
+      ],
+      "score": 74.57,
+      "pct": 11,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "799",
+      "n": "Engloutyran",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "dark",
+        "dragon"
+      ],
+      "score": 1020.84,
+      "pct": 84.3,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "80-mega",
+      "n": "Méga-Flagadoss",
+      "tier": "Méga",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "score": 85.572,
+      "pct": 31.9,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "800",
+      "n": "Necrozma",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 121.41,
+      "pct": 37.2,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "800-dusk",
+      "n": "Necrozma Crinière du Couchant",
+      "tier": "5★",
+      "types": [
+        "psychic",
+        "steel"
+      ],
+      "score": 57.469,
+      "pct": 19.9,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "800-dawn",
+      "n": "Necrozma Ailes de l’Aurore",
+      "tier": "5★",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "score": 99.67,
+      "pct": 20.5,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "805",
+      "n": "Ama-Ama",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "score": 62.939,
+      "pct": 13.5,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "806",
+      "n": "Pierroteknik",
+      "tier": "Ultra-Chimère",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "score": 101.679,
+      "pct": 22.3,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "870-mega",
+      "n": "Méga-Hexadron",
+      "tier": "Méga",
+      "types": [
+        "fighting"
+      ],
+      "score": 211.535,
+      "pct": 55.2,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "888",
+      "n": "Zacian",
+      "tier": "5★",
+      "types": [
+        "fairy"
+      ],
+      "score": 141.413,
+      "pct": 44.8,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "889",
+      "n": "Zamazenta",
+      "tier": "5★",
+      "types": [
+        "fighting"
+      ],
+      "score": 169.007,
+      "pct": 47.1,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "894",
+      "n": "Regieleki",
+      "tier": "5★",
+      "types": [
+        "electric"
+      ],
+      "score": 159.649,
+      "pct": 22.5,
+      "f": "CHARM_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "895",
+      "n": "Regidrago",
+      "tier": "5★",
+      "types": [
+        "dragon"
+      ],
+      "score": 565.337,
+      "pct": 64.6,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "9-mega",
+      "n": "Méga-Tortank",
+      "tier": "Méga",
+      "types": [
+        "water"
+      ],
+      "score": 86.02,
+      "pct": 39.8,
+      "f": "POUND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "905",
+      "n": "Amovénus",
+      "tier": "5★",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "score": 219.975,
+      "pct": 45.3,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "905-therian",
+      "n": "Amovénus Forme Totémique",
+      "tier": "5★",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "score": 185.857,
+      "pct": 52.6,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "94-mega",
+      "n": "Méga-Ectoplasma",
+      "tier": "Méga",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "score": 163.593,
+      "pct": 41.5,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "150",
+      "n": "Mewtwo obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "psychic"
+      ],
+      "score": 52.335,
+      "pct": 33.7,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "144",
+      "n": "Artikodin obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "score": 61.343,
+      "pct": 32.9,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "145",
+      "n": "Électhor obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "score": 46.01,
+      "pct": 28.6,
+      "f": "POUND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "146",
+      "n": "Sulfura obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "score": 45.694,
+      "pct": 18.9,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "249",
+      "n": "Lugia obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "score": 34.388,
+      "pct": 39.5,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "250",
+      "n": "Ho-Oh obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "score": 35.986,
+      "pct": 22.9,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "243",
+      "n": "Raikou obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "electric"
+      ],
+      "score": 46.911,
+      "pct": 24.6,
+      "f": "POUND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "244",
+      "n": "Entei obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "fire"
+      ],
+      "score": 53.365,
+      "pct": 26.5,
+      "f": "POUND_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "245",
+      "n": "Suicune obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "water"
+      ],
+      "score": 50.017,
+      "pct": 40.3,
+      "f": "POUND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "377",
+      "n": "Regirock obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "rock"
+      ],
+      "score": 52.186,
+      "pct": 41.6,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "378",
+      "n": "Regice obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "ice"
+      ],
+      "score": 58.691,
+      "pct": 50,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "379",
+      "n": "Registeel obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "steel"
+      ],
+      "score": 29.496,
+      "pct": 21.2,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "486",
+      "n": "Regigigas obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "normal"
+      ],
+      "score": 49.216,
+      "pct": 35.1,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "382",
+      "n": "Kyogre obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "water"
+      ],
+      "score": 42.533,
+      "pct": 38.2,
+      "f": "POUND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "383",
+      "n": "Groudon obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "ground"
+      ],
+      "score": 56.432,
+      "pct": 46.9,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "380",
+      "n": "Latias obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "score": 71.804,
+      "pct": 54.7,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "381",
+      "n": "Latios obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "score": 89.532,
+      "pct": 59,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "488",
+      "n": "Cresselia obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "psychic"
+      ],
+      "score": 41.434,
+      "pct": 31.5,
+      "f": "FAIRY_WIND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "491",
+      "n": "Darkrai obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "dark"
+      ],
+      "score": 95.586,
+      "pct": 63,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": true
+    },
+    {
+      "k": "485",
+      "n": "Heatran obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "score": 23.987,
+      "pct": 9,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "483",
+      "n": "Dialga obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "score": 47.882,
+      "pct": 29.3,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "484",
+      "n": "Palkia obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "score": 84.575,
+      "pct": 58.9,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "487",
+      "n": "Giratina obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "ghost",
+        "dragon"
+      ],
+      "score": 94.05,
+      "pct": 57.5,
+      "f": "FAIRY_WIND_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "642",
+      "n": "Fulguris obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "score": 67.544,
+      "pct": 35.8,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "645",
+      "n": "Démétéros obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "score": 63.913,
+      "pct": 27.6,
+      "f": "POUND_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "720-unbound",
+      "n": "Hoopa Déchaîné",
+      "tier": "Élite",
+      "types": [
+        "psychic",
+        "dark"
+      ],
+      "score": 181.637,
+      "pct": 40.3,
+      "f": "FAIRY_WIND_FAST",
+      "c": "DAZZLING_GLEAM",
+      "useful": false
+    },
+    {
+      "k": "150-armored",
+      "n": "Mewtwo Armuré",
+      "tier": "5★",
+      "types": [
+        "psychic"
+      ],
+      "score": 76.558,
+      "pct": 30.8,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "609-mega",
+      "n": "Méga-Lugulabre",
+      "tier": "Super Méga",
+      "types": [
+        "ghost",
+        "fire"
+      ],
+      "score": 64.939,
+      "pct": 25.4,
+      "f": "ZEN_HEADBUTT_FAST",
+      "c": "PSYCHIC",
+      "useful": false
+    },
+    {
+      "k": "641",
+      "n": "Boréas obscur",
+      "tier": "5★ obscur",
+      "types": [
+        "flying"
+      ],
+      "score": 66.469,
+      "pct": 40,
+      "f": "CHARM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "888-crowned",
+      "n": "Zacian Épée Suprême",
+      "tier": "5★",
+      "types": [
+        "fairy",
+        "steel"
+      ],
+      "score": 68.581,
+      "pct": 29.1,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    },
+    {
+      "k": "889-crowned",
+      "n": "Zamazenta Bouclier Suprême",
+      "tier": "5★",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "score": 64.583,
+      "pct": 29.2,
+      "f": "CHARM_FAST",
+      "c": "MOONBLAST_PLUS",
+      "useful": false
+    },
+    {
+      "k": "36-mega",
+      "n": "Méga-Mélodelfe",
+      "tier": "Super Méga",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "score": 167.517,
+      "pct": 42.3,
+      "f": "CHARGE_BEAM_FAST",
+      "c": "METEOR_MASH",
+      "useful": false
+    }
+  ]
+}

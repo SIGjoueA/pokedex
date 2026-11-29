@@ -1,5 +1,13 @@
 [
  {
+  "v": "v60.41",
+  "d": "2026-11-29",
+  "l": [
+   "Méga-Mélodelfe, sorti dans Pokémon GO le 28/11 pour la journée Super Méga-Raids, est désormais un attaquant du classement des raids, simulé comme les autres (niveau 40, sans météo, Méga au niveau de base) avec Pouvoir Lunaire+.",
+   "Stats GO retenues d’après le Game Master (253 / 205 / 216, PC max 4 266). Le défi mondial temporaire et le bonus Super Max ne changent pas le classement. DATA_VERSION d80."
+  ]
+ },
+ {
   "v": "v60.40",
   "d": "2026-11-25",
   "l": [

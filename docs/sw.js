@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.40';
+const VERSION = 'v60.41';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Faiblesses : vous pouvez ajouter météo, terrain, objet, Gravité et Téracristal au tableau déjà là. Seulement ce qui change vraiment l’efficacité des types.';
-const DATA_VERSION = 'd79'; // bump when the schema of data/*.json changes
+const NOTES = 'Raids GO : vous retrouvez Méga-Mélodelfe (sortie le 28/11) parmi les attaquants, simulé comme les autres, avec Pouvoir Lunaire+.';
+const DATA_VERSION = 'd80'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';

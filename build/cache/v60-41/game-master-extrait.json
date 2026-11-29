@@ -1,0 +1,353 @@
+{
+  "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE": {
+    "templateId": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+      "combatMove": {
+        "uniqueId": "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+        "type": "POKEMON_TYPE_FAIRY",
+        "power": 80.0,
+        "vfxName": "moonblast",
+        "energyDelta": -50,
+        "buffs": {
+          "targetAttackStatStageChange": -1,
+          "buffActivationChance": 0.1
+        }
+      }
+    }
+  },
+  "MEGA_EVOLUTION_LEVEL_0_V0036_POKEMON_CLEFABLE": {
+    "templateId": "MEGA_EVOLUTION_LEVEL_0_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "MEGA_EVOLUTION_LEVEL_0_V0036_POKEMON_CLEFABLE",
+      "megaEvoLevelSettings": {
+        "pokemonId": "CLEFABLE",
+        "progression": {
+          "pointsLimitPerPeriod": 1,
+          "pointsPerMegaEvoAction": 1
+        },
+        "cooldown": {
+          "durationMs": "1209600000",
+          "bypassCostInitial": 300,
+          "bypassCostRoundingValue": 1
+        },
+        "effects": {
+          "differentTypeAttackBoost": 1.1,
+          "sameTypeAttackBoost": 1.3,
+          "sameTypeExtraCatchCandy": 1
+        }
+      }
+    }
+  },
+  "MEGA_EVOLUTION_LEVEL_1_V0036_POKEMON_CLEFABLE": {
+    "templateId": "MEGA_EVOLUTION_LEVEL_1_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "MEGA_EVOLUTION_LEVEL_1_V0036_POKEMON_CLEFABLE",
+      "megaEvoLevelSettings": {
+        "level": 1,
+        "pokemonId": "CLEFABLE",
+        "progression": {
+          "pointsRequired": 1,
+          "pointsLimitPerPeriod": 1,
+          "pointsPerMegaEvoAction": 1
+        },
+        "cooldown": {
+          "durationMs": "604800000",
+          "bypassCostInitial": 60,
+          "bypassCostRoundingValue": 1
+        },
+        "effects": {
+          "differentTypeAttackBoost": 1.1,
+          "sameTypeAttackBoost": 1.3,
+          "sameTypeExtraCatchCandy": 1
+        }
+      }
+    }
+  },
+  "MEGA_EVOLUTION_LEVEL_2_V0036_POKEMON_CLEFABLE": {
+    "templateId": "MEGA_EVOLUTION_LEVEL_2_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "MEGA_EVOLUTION_LEVEL_2_V0036_POKEMON_CLEFABLE",
+      "megaEvoLevelSettings": {
+        "level": 2,
+        "pokemonId": "CLEFABLE",
+        "progression": {
+          "pointsRequired": 7,
+          "pointsLimitPerPeriod": 1,
+          "pointsPerMegaEvoAction": 1
+        },
+        "cooldown": {
+          "durationMs": "432000000",
+          "bypassCostInitial": 30,
+          "bypassCostRoundingValue": 1
+        },
+        "effects": {
+          "differentTypeAttackBoost": 1.1,
+          "sameTypeAttackBoost": 1.3,
+          "sameTypeExtraCatchCandy": 1,
+          "sameTypeExtraCatchXp": 50,
+          "sameTypeExtraCatchCandyXlChance": 0.1
+        },
+        "megaEnergyCostPerPoint": 160
+      }
+    }
+  },
+  "MEGA_EVOLUTION_LEVEL_3_V0036_POKEMON_CLEFABLE": {
+    "templateId": "MEGA_EVOLUTION_LEVEL_3_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "MEGA_EVOLUTION_LEVEL_3_V0036_POKEMON_CLEFABLE",
+      "megaEvoLevelSettings": {
+        "level": 3,
+        "pokemonId": "CLEFABLE",
+        "progression": {
+          "pointsRequired": 30,
+          "pointsLimitPerPeriod": 1,
+          "pointsPerMegaEvoAction": 1
+        },
+        "cooldown": {
+          "durationMs": "259200000",
+          "bypassCostInitial": 15,
+          "bypassCostRoundingValue": 1
+        },
+        "effects": {
+          "differentTypeAttackBoost": 1.1,
+          "sameTypeAttackBoost": 1.3,
+          "sameTypeExtraCatchCandy": 2,
+          "sameTypeExtraCatchXp": 100,
+          "sameTypeExtraCatchCandyXlChance": 0.25
+        },
+        "megaEnergyCostPerPoint": 80
+      }
+    }
+  },
+  "MEGA_EVOLUTION_LEVEL_4_V0036_POKEMON_CLEFABLE": {
+    "templateId": "MEGA_EVOLUTION_LEVEL_4_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "MEGA_EVOLUTION_LEVEL_4_V0036_POKEMON_CLEFABLE",
+      "megaEvoLevelSettings": {
+        "level": 4,
+        "pokemonId": "CLEFABLE",
+        "progression": {
+          "pointsRequired": 30,
+          "pointsLimitPerPeriod": 1,
+          "pointsPerMegaEvoAction": 1
+        },
+        "cooldown": {
+          "durationMs": "86400000",
+          "bypassCostInitial": 5,
+          "bypassCostRoundingValue": 1
+        },
+        "effects": {
+          "differentTypeAttackBoost": 1.1,
+          "sameTypeAttackBoost": 1.3,
+          "sameTypeExtraCatchCandy": 3,
+          "sameTypeExtraCatchXp": 200,
+          "sameTypeExtraCatchCandyXlChance": 0.3,
+          "selfCpBoostAdditionalLevel": 2
+        },
+        "megaEnergyCostToUnlock": 5000,
+        "ftueExpirationTimestamp": "1775001600000"
+      }
+    }
+  },
+  "TEMPORARY_EVOLUTION_V0036_POKEMON_CLEFABLE": {
+    "templateId": "TEMPORARY_EVOLUTION_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "TEMPORARY_EVOLUTION_V0036_POKEMON_CLEFABLE",
+      "temporaryEvolutionSettings": {
+        "pokemonId": "CLEFABLE",
+        "temporaryEvolutions": [
+          {
+            "temporaryEvolutionId": "TEMP_EVOLUTION_MEGA",
+            "assetBundleValue": 51
+          }
+        ]
+      }
+    }
+  },
+  "V0036_POKEMON_CLEFABLE_NORMAL": {
+    "templateId": "V0036_POKEMON_CLEFABLE_NORMAL",
+    "data": {
+      "templateId": "V0036_POKEMON_CLEFABLE_NORMAL",
+      "pokemonSettings": {
+        "pokemonId": "CLEFABLE",
+        "modelScale": 0.89,
+        "type": "POKEMON_TYPE_FAIRY",
+        "camera": {
+          "diskRadiusM": 1.1681,
+          "cylinderRadiusM": 0.712,
+          "cylinderHeightM": 1.44625,
+          "shoulderModeScale": 0.5
+        },
+        "encounter": {
+          "collisionRadiusM": 0.445,
+          "collisionHeightM": 1.1125,
+          "collisionHeadRadiusM": 0.445,
+          "movementType": "MOVEMENT_JUMP",
+          "movementTimerS": 4.0,
+          "jumpTimeS": 1.25,
+          "attackTimerS": 11.0,
+          "bonusCandyCaptureReward": 2,
+          "bonusStardustCaptureReward": 200,
+          "attackProbability": 0.1,
+          "dodgeProbability": 0.15,
+          "dodgeDurationS": 1.0,
+          "dodgeDistance": 1.0,
+          "cameraDistance": 5.4234376,
+          "minPokemonActionFrequencyS": 0.2,
+          "maxPokemonActionFrequencyS": 1.6,
+          "bonusXlCandyCaptureReward": 1
+        },
+        "stats": {
+          "baseStamina": 216,
+          "baseAttack": 178,
+          "baseDefense": 162
+        },
+        "quickMoves": [
+          "CHARGE_BEAM_FAST",
+          "ZEN_HEADBUTT_FAST",
+          "CHARM_FAST",
+          "FAIRY_WIND_FAST"
+        ],
+        "cinematicMoves": [
+          "DAZZLING_GLEAM",
+          "PSYCHIC",
+          "MOONBLAST",
+          "METEOR_MASH",
+          "SWIFT",
+          "DRAINING_KISS"
+        ],
+        "animationTime": [
+          2.3333,
+          0.6667,
+          1.6667,
+          1.0,
+          0.0,
+          2.6667,
+          1.3333,
+          0.0
+        ],
+        "evolutionPips": 1,
+        "pokedexHeightM": 1.3,
+        "pokedexWeightKg": 40.0,
+        "parentPokemonId": "CLEFAIRY",
+        "heightStdDev": 0.1625,
+        "weightStdDev": 5.0,
+        "familyId": "FAMILY_CLEFAIRY",
+        "kmBuddyDistance": 1.0,
+        "buddySize": "BUDDY_BIG",
+        "modelHeight": 1.3,
+        "evolutionBranch": [
+          {
+            "temporaryEvolution": "TEMP_EVOLUTION_MEGA",
+            "temporaryEvolutionEnergyCost": 300,
+            "temporaryEvolutionEnergyCostSubsequent": 60
+          }
+        ],
+        "modelScaleV2": 1.0,
+        "form": "CLEFABLE_NORMAL",
+        "buddyOffsetMale": [
+          7.1,
+          0.0,
+          45.7
+        ],
+        "buddyOffsetFemale": [
+          7.1,
+          0.0,
+          45.7
+        ],
+        "buddyScale": 19.0,
+        "thirdMove": {
+          "stardustToUnlock": 10000,
+          "candyToUnlock": 25
+        },
+        "isTransferable": true,
+        "isDeployable": true,
+        "isTradable": true,
+        "buddyGroupNumber": 3,
+        "eliteQuickMove": [
+          "POUND_FAST"
+        ],
+        "tempEvoOverrides": [
+          {
+            "tempEvoId": "TEMP_EVOLUTION_MEGA",
+            "stats": {
+              "baseStamina": 216,
+              "baseAttack": 253,
+              "baseDefense": 205
+            },
+            "averageHeightM": 1.7,
+            "averageWeightKg": 42.3,
+            "typeOverride1": "POKEMON_TYPE_FAIRY",
+            "typeOverride2": "POKEMON_TYPE_FLYING",
+            "camera": {
+              "cylinderRadiusM": 1.3,
+              "cylinderHeightM": 3.6,
+              "cylinderGroundM": 0.5
+            },
+            "modelScaleV2": 0.65,
+            "modelHeight": 2.0,
+            "buddyPortraitOffset": [
+              0.0,
+              -80.0,
+              -2000.0
+            ],
+            "specialMove": "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"
+          }
+        ],
+        "buddyWalkedMegaEnergyAward": 5,
+        "ibfc": {},
+        "breadTierGroup": "GROUP_1"
+      }
+    }
+  },
+  "V0087_MOVE_MOONBLAST": {
+    "templateId": "V0087_MOVE_MOONBLAST",
+    "data": {
+      "templateId": "V0087_MOVE_MOONBLAST",
+      "moveSettings": {
+        "movementId": "MOONBLAST",
+        "animationId": 5,
+        "pokemonType": "POKEMON_TYPE_FAIRY",
+        "power": 130.0,
+        "accuracyChance": 1.0,
+        "criticalChance": 0.05,
+        "staminaLossScalar": 0.095,
+        "trainerLevelMin": 1,
+        "trainerLevelMax": 100,
+        "vfxName": "moonblast",
+        "durationMs": 4000,
+        "damageWindowStartMs": 2300,
+        "damageWindowEndMs": 3800,
+        "energyDelta": -100
+      }
+    }
+  },
+  "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE": {
+    "templateId": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+    "data": {
+      "templateId": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+      "moveSettings": {
+        "movementId": "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
+        "animationId": 5,
+        "pokemonType": "POKEMON_TYPE_FAIRY",
+        "power": 160.0,
+        "accuracyChance": 1.0,
+        "criticalChance": 0.05,
+        "staminaLossScalar": 0.095,
+        "trainerLevelMin": 1,
+        "trainerLevelMax": 100,
+        "vfxName": "moonblast",
+        "durationMs": 4000,
+        "damageWindowStartMs": 2300,
+        "damageWindowEndMs": 3800,
+        "energyDelta": -100,
+        "isLocked": true
+      }
+    }
+  },
+  "_cpm50": 0.8403,
+  "_cpm51": 0.8453,
+  "_gm_source": "alexelgt/game_masters GAME_MASTER.json",
+  "_gm_upload": 1795801892705
+}
