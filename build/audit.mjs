@@ -755,7 +755,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   check('raids', rr, new Set(rr.F.map(x => x[0])));
   check('Combats Max', rm, new Set(rm.F));
   ok('v60.28 raids : premier de F, top global, nombre de boss et date inchangés (d’autres formes peuvent s’ajouter)', rr.F[0][0] === '150-mega-x' && rr.F[0][1] === 0 && rr.F.length >= 674 && rr.F.some(x => x[0] === '525' && x[1] === 1) && JSON.stringify(rr.P.n.g.slice(0, 5)) === JSON.stringify([[0, 0, 1, 20, 125, 100], [58, 73, 74, 19, 44, 100], [84, 98, 112, 17, 71, 100], [6, 41, 9, 16, 105, 100], [12, 8, 14, 15, 76, 100]]) && rr.nb === 169 && rr.date === '2026-11-01');
-  eq('v60.28 Max : ordre F et tops A/T/H inchangés', [rm.F[0], rm.F.length, rm.R.A.g.slice(0, 5), rm.R.T.g.slice(0, 3), rm.R.H.g.slice(0, 3), rm.nb, rm.date], ['888-crowned', 159, [[0, 0, 1, 14, 37, 100], [1, 2, 3, 10, 26, 100], [2, 4, 5, 5, 17, 100], [3, 6, 7, 5, 10, 100], [4, 8, 9, 4, 35, 100]], [[17, 0, 30, 17, 54, 100], [77, 72, 73, 8, 56, 100], [0, 0, 95, 6, 54, 100]], [[77, 72, 73, 38, 56, 100], [127, 72, 73, 8, 53, 100], [35, 21, 86, 5, 44, 100]], 56, '2026-11-24']);
+  ok('v60.28 Max : premier de F et taille de F inchangés (un boss peut s’ajouter ensuite, ce qui fait évoluer les totaux et la date)', rm.F[0] === '888-crowned' && rm.F.length === 159 && rm.nb >= 56 && rm.R.A.g[0][3] === 14);
   ok('v60.28 raids : Méga-Mewtwo X a Riposte et Psystrik en élite', (rr.E['150-mega-x'] || []).includes('COUNTER_FAST') && (rr.E['150-mega-x'] || []).includes('PSYSTRIKE'));
   ok('v60.28 Max : Rhinastoc a Roc-Boulet en élite, Ethernatos Canon Dynamax', (rm.E['464'] || []).includes('ROCK_WRECKER') && (rm.E['890'] || []).includes('DYNAMAX_CANNON'));
   const raiders = fs.readFileSync(path.join(HERE, 'rank-raids.mjs'), 'utf8'), rmax = fs.readFileSync(path.join(HERE, 'rank-max.mjs'), 'utf8'), fpvp = fs.readFileSync(path.join(HERE, 'fetch-pvp.mjs'), 'utf8'), elite = fs.readFileSync(path.join(HERE, 'rank-elite.mjs'), 'utf8');
@@ -1244,3 +1244,32 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
 }
 
 console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) console.log('  FAIL', f);
+
+// ---- v60.42 : Évoli (133) boss 3★ des Combats Max (build/fix-v60-42.mjs)
+{ const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const ver = (sw.match(/VERSION = '(v60\.\d+)'/) || [])[1];
+  const notes = (sw.match(/const NOTES = '([^']*)'/) || [])[1] || '';
+  const rm = D('rank-max.json'), rd = D('raid-moves.json');
+  const mb = JSON.parse(fs.readFileSync(path.join(HERE, 'max-bosses.json'), 'utf8'));
+  const boss = (mb.bosses || []).find(b => b.key === '133');
+  const j = rm.B.findIndex(b => b[0] === '133');
+  const bs = j >= 0 ? rm.BS[j] : null;
+  const fix = fs.readFileSync(path.join(HERE, 'fix-v60-42.mjs'), 'utf8');
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const readme = fs.readFileSync(path.join(HERE, '../README.md'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  const rules = fs.readFileSync(path.join(HERE, 'cache/v60-42/regles.md'), 'utf8');
+  const go = D('sp/133.json').f['133'].go;
+  ok('v60.42 SW : VERSION ≥ v60.42, DATA_VERSION ≥ d82', /VERSION = 'v60\.(4[2-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 82);
+  ok('v60.42 NOTES ≤ 160 caractères' + (ver === 'v60.42' ? ', Évoli / Combats Max' : ''), notes.length > 0 && notes.length <= 160 && (ver !== 'v60.42' || /Évoli/.test(notes) && /3★/.test(notes)), String(notes.length));
+  ok('v60.42 max-bosses : 133 en 3★, paramètres communs (cpm 0,5, 10 000 PV, 480 s, enrage ×9)', !!(boss && boss.tier === 3 && boss.cpm === 0.5 && boss.hp === 10000 && boss.limit === 480 && boss.enrageAt === 300 && boss.atkMult === 1 && boss.rate === 10 && boss.enrage === 9 && boss.meMult === 1 && boss.meDec === 0 && boss.fr === 'Évoli'));
+  ok('v60.42 rank-max : 57 boss, Évoli 3★, attaques Tunnel / Météores / Dernier Recours / Plaquage', rm.nb >= 57 && rm.nbl >= 19 && j >= 0 && rm.B[j][1] === 'Évoli' && rm.B[j][2] === 3 && bs && bs[0] === 104 && bs[1] === 114 && bs[2] === 10000 && bs[3] === 0.5 && JSON.stringify(bs[10]) === JSON.stringify(['DIG','SWIFT','LAST_RESORT','BODY_SLAM']));
+  ok('v60.42 E[\'133\'] = LAST_RESORT, BODY_SLAM (marque † de l’attaquant, inchangée)', Array.isArray(rm.E['133']) && rm.E['133'].includes('LAST_RESORT') && rm.E['133'].includes('BODY_SLAM') && rm.E['133'].length === 2);
+  const top = j >= 0 ? rm.R.A.b[j] : [];
+  ok('v60.42 5 meilleurs attaquants contre Évoli : Gallame, Mackogneur Gigamax, Zacian Épée Suprême, Kicklee, Shifours', top.length >= 5 && rm.F[top[0][0]] === '475' && top[0][3] === 100 && rm.F[top[1][0]] === '68-gmax' && top[1][3] === 96 && rm.F[top[2][0]] === '888-crowned' && top[2][3] === 95.8 && rm.F[top[3][0]] === '106' && top[3][3] === 93.8 && rm.F[top[4][0]] === '892' && top[4][3] === 90.6);
+  ok('v60.42 listes des fiches : Évoli parmi les boss Max, mxb ≥ 57', (rd.mb || []).some(b => b[0] === '133') && rd.mxb >= 57);
+  ok('v60.42 pool GO d’Évoli inchangé (cm DIG/SWIFT, ce LAST_RESORT/BODY_SLAM)', (go.cm || []).includes('DIG') && (go.cm || []).includes('SWIFT') && (go.ce || []).includes('LAST_RESORT') && (go.ce || []).includes('BODY_SLAM'));
+  ok('v60.42 apply-v34 lance fix-v60-42, README et notes.json', /fix-v60-42\.mjs/.test(apply) && /maxEval/.test(fix) && /\*\*v60\.42\*\*/.test(readme) && /d82/.test(readme) && /"v": "v60\.42"/.test(notesj));
+  ok('v60.42 règles sourcées (Game Master, Leek Duck, GO Hub, PvPoke, PokéBase)', /Game Master/.test(rules) && /leekduck.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-42/sources.md'), 'utf8')) && /LAST_RESORT/.test(rules));
+  ok('v60.42 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
+}

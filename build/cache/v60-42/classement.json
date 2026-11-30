@@ -1,0 +1,62 @@
+{
+ "nb": 57,
+ "nbh": 38,
+ "nbl": 19,
+ "date": "2026-11-30",
+ "moves": [
+  "DIG",
+  "SWIFT",
+  "LAST_RESORT",
+  "BODY_SLAM"
+ ],
+ "E": [
+  "LAST_RESORT",
+  "BODY_SLAM"
+ ],
+ "A": [
+  [
+   "475",
+   "Gallame",
+   "LOW_KICK_FAST",
+   "CLOSE_COMBAT",
+   100
+  ],
+  [
+   "68-gmax",
+   "Mackogneur Gigamax",
+   "KARATE_CHOP_FAST",
+   "DYNAMIC_PUNCH",
+   96
+  ],
+  [
+   "888-crowned",
+   "Zacian Épée Suprême",
+   "METAL_CLAW_FAST",
+   "BEHEMOTH_BLADE",
+   95.8
+  ],
+  [
+   "106",
+   "Kicklee",
+   "LOW_KICK_FAST",
+   "CLOSE_COMBAT",
+   93.8
+  ],
+  [
+   "892",
+   "Shifours Style Poing Final",
+   "COUNTER_FAST",
+   "DYNAMIC_PUNCH",
+   90.6
+  ]
+ ],
+ "A_tie": [
+  [
+   "892-rapid-strike",
+   "Shifours Style Mille Poings",
+   "COUNTER_FAST",
+   "DYNAMIC_PUNCH",
+   90.6
+  ]
+ ]
+}

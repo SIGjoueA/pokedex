@@ -29,7 +29,7 @@ const push = (key, fr, en, tier) => {
 };
 // v60.7 : boss Dynamax 3★ et 4★. Paramètres communs à tout le niveau (feuille, lignes « All » du 18/09/2024 et du 16/11/2024 ; Bulbapedia identique) :
 // 3★ CPM 0,5, 10 000 PV ; 4★ CPM 0,6, 20 000 PV ; 480 s, attaque toutes les 10 s, ×9 après 300 s (à confirmer), charge de jauge ×1 sans décimale.
-const B3 = [['106','Kicklee'],['107','Tygnon'],['237','Kapoera'],['126','Magmar'],['633','Solochi'],['615','Hexagel'],['125','Élektek'],['766','Quartermac'],['780','Draïeul'],['870','Hexadron'],['113','Leveinard'],['302','Ténéfix'],['374','Terhal'],['213','Caratroc'],['530','Minotaupe']];
+const B3 = [['106','Kicklee'],['107','Tygnon'],['237','Kapoera'],['126','Magmar'],['633','Solochi'],['615','Hexagel'],['125','Élektek'],['766','Quartermac'],['780','Draïeul'],['870','Hexadron'],['113','Leveinard'],['302','Ténéfix'],['374','Terhal'],['213','Caratroc'],['530','Minotaupe'],['133','Évoli']];
 const B4 = [['884','Duralugon'],['849','Salarsen Forme Aigüe'],['849-low-key','Salarsen Forme Grave']];
 const pushLow = (key, fr, tier) => out.bosses.push({ key, fr, en: null, tier, cpm: tier === 3 ? 0.5 : 0.6, hp: tier === 3 ? 10000 : 20000, limit: 480, enrageAt: 300, atkMult: 1, rate: 10, date: tier === 3 ? '2024-09-18' : '2024-11-16', enrage: 9, meMult: 1, meDec: 0,
   approx: ['paramètres communs à tous les boss ' + tier + '★ (feuille No-Floats-Left, fin 2024)', 'attaques ×9 après 300 s : à confirmer'] });

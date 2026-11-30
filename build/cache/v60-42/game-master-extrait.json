@@ -1,0 +1,151 @@
+{
+ "EXTENDED_V0133_POKEMON_EEVEE": {
+  "templateId": "EXTENDED_V0133_POKEMON_EEVEE",
+  "pokemonExtendedSettings": {
+   "uniqueId": "EEVEE",
+   "sizeSettings": {
+    "xxsLowerBound": 0.147,
+    "xsLowerBound": 0.15,
+    "mLowerBound": 0.225,
+    "mUpperBound": 0.375,
+    "xlUpperBound": 0.45,
+    "xxlUpperBound": 0.525
+   },
+   "breadOverrides": [
+    {
+     "breadMode": "BREAD_MODE",
+     "maxEncounterVisualSettings": {
+      "scale": 39.2,
+      "cameraDistance": 30.0,
+      "maxReticleSize": 12.0
+     },
+     "maxBattleVisualSettings": {
+      "scale": 78.4
+     },
+     "maxStationVisualSettings": {
+      "scale": 5.33
+     }
+    }
+   ]
+  }
+ },
+ "EXTENDED_V0133_POKEMON_EEVEE_NORMAL": {
+  "templateId": "EXTENDED_V0133_POKEMON_EEVEE_NORMAL",
+  "pokemonExtendedSettings": {
+   "uniqueId": "EEVEE",
+   "form": "EEVEE_NORMAL",
+   "sizeSettings": {
+    "xxsLowerBound": 0.147,
+    "xsLowerBound": 0.15,
+    "mLowerBound": 0.225,
+    "mUpperBound": 0.375,
+    "xlUpperBound": 0.45,
+    "xxlUpperBound": 0.525
+   },
+   "breadOverrides": [
+    {
+     "breadMode": "BREAD_MODE",
+     "maxEncounterVisualSettings": {
+      "scale": 39.2,
+      "cameraDistance": 30.0,
+      "maxReticleSize": 12.0
+     },
+     "maxBattleVisualSettings": {
+      "scale": 78.4
+     },
+     "maxStationVisualSettings": {
+      "scale": 5.33
+     }
+    }
+   ]
+  }
+ },
+ "V0133_POKEMON_EEVEE": {
+  "stats": {
+   "baseStamina": 146,
+   "baseAttack": 104,
+   "baseDefense": 114
+  },
+  "type": "POKEMON_TYPE_NORMAL",
+  "quickMoves": [
+   "QUICK_ATTACK_FAST",
+   "TACKLE_FAST"
+  ],
+  "cinematicMoves": [
+   "DIG",
+   "SWIFT"
+  ],
+  "eliteCinematicMove": [
+   "LAST_RESORT",
+   "BODY_SLAM"
+  ]
+ },
+ "V0133_POKEMON_EEVEE_NORMAL": {
+  "stats": {
+   "baseStamina": 146,
+   "baseAttack": 104,
+   "baseDefense": 114
+  },
+  "type": "POKEMON_TYPE_NORMAL",
+  "quickMoves": [
+   "QUICK_ATTACK_FAST",
+   "TACKLE_FAST"
+  ],
+  "cinematicMoves": [
+   "DIG",
+   "SWIFT"
+  ],
+  "eliteCinematicMove": [
+   "LAST_RESORT",
+   "BODY_SLAM"
+  ]
+ },
+ "pokeminers_V0133_POKEMON_EEVEE": {
+  "stats": {
+   "baseStamina": 146,
+   "baseAttack": 104,
+   "baseDefense": 114
+  },
+  "quickMoves": [
+   "QUICK_ATTACK_FAST",
+   "TACKLE_FAST"
+  ],
+  "cinematicMoves": [
+   "DIG",
+   "SWIFT"
+  ],
+  "eliteCinematicMove": [
+   "LAST_RESORT",
+   "BODY_SLAM"
+  ]
+ },
+ "pvpoke_eevee": {
+  "dex": 133,
+  "speciesName": "Eevee",
+  "speciesId": "eevee",
+  "baseStats": {
+   "atk": 104,
+   "def": 114,
+   "hp": 146
+  },
+  "types": [
+   "normal",
+   "none"
+  ],
+  "fastMoves": [
+   "QUICK_ATTACK",
+   "TACKLE"
+  ],
+  "chargedMoves": [
+   "BODY_SLAM",
+   "DIG",
+   "LAST_RESORT",
+   "SWIFT"
+  ],
+  "eliteMoves": [
+   "LAST_RESORT",
+   "BODY_SLAM"
+  ],
+  "released": true
+ }
+}
