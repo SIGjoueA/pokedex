@@ -2,7 +2,7 @@
 const VERSION = 'v60.42';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
 const NOTES = 'Combats Max : vous retrouvez Évoli comme boss 3★ (Lundi Max du 14 au 20/12), simulé comme Hexagel et Solochi. DATA_VERSION d82.';
-const DATA_VERSION = 'd82'; // bump when the schema of data/*.json changes
+const DATA_VERSION = 'd83'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';
