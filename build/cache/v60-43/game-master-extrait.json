@@ -1,0 +1,175 @@
+{
+ "V0027_POKEMON_SANDSHREW_ALOLA": {
+  "stats": {
+   "baseStamina": 137,
+   "baseAttack": 125,
+   "baseDefense": 129
+  },
+  "type": "POKEMON_TYPE_ICE",
+  "type2": "POKEMON_TYPE_STEEL",
+  "quickMoves": [
+   "METAL_CLAW_FAST",
+   "POWDER_SNOW_FAST"
+  ],
+  "cinematicMoves": [
+   "BLIZZARD",
+   "GYRO_BALL",
+   "NIGHT_SLASH"
+  ],
+  "eliteCinematicMove": null,
+  "form": "SANDSHREW_ALOLA",
+  "breadTierGroup": "GROUP_2"
+ },
+ "V0129_POKEMON_MAGIKARP": {
+  "stats": {
+   "baseStamina": 85,
+   "baseAttack": 29,
+   "baseDefense": 85
+  },
+  "type": "POKEMON_TYPE_WATER",
+  "type2": null,
+  "quickMoves": [
+   "SPLASH_FAST"
+  ],
+  "cinematicMoves": [
+   "STRUGGLE"
+  ],
+  "eliteCinematicMove": null,
+  "form": null,
+  "breadTierGroup": "GROUP_1"
+ },
+ "V0129_POKEMON_MAGIKARP_NORMAL": {
+  "stats": {
+   "baseStamina": 85,
+   "baseAttack": 29,
+   "baseDefense": 85
+  },
+  "type": "POKEMON_TYPE_WATER",
+  "type2": null,
+  "quickMoves": [
+   "SPLASH_FAST"
+  ],
+  "cinematicMoves": [
+   "STRUGGLE"
+  ],
+  "eliteCinematicMove": null,
+  "form": "MAGIKARP_NORMAL",
+  "breadTierGroup": "GROUP_1"
+ },
+ "EXTENDED_V0027_POKEMON_SANDSHREW_ALOLA": {
+  "form": "SANDSHREW_ALOLA",
+  "uniqueId": "SANDSHREW",
+  "breadOverrides": [
+   {
+    "breadMode": "BREAD_MODE",
+    "maxEncounterVisualSettings": {
+     "scale": 24.0,
+     "cameraDistance": 25.0,
+     "maxReticleSize": 14.0
+    },
+    "maxBattleVisualSettings": {
+     "scale": 30.0
+    },
+    "maxStationVisualSettings": {
+     "scale": 3.75
+    },
+    "maxPowerspotTopperVisualSettings": {
+     "scale": 0.7
+    },
+    "maxLobbyVisualSettings": {
+     "scale": 50.0
+    }
+   }
+  ]
+ },
+ "EXTENDED_V0129_POKEMON_MAGIKARP": {
+  "form": null,
+  "uniqueId": "MAGIKARP",
+  "breadOverrides": [
+   {
+    "breadMode": "BREAD_MODE",
+    "maxEncounterVisualSettings": {
+     "scale": 19.04,
+     "cameraDistance": 30.0,
+     "maxReticleSize": 14.0
+    },
+    "maxBattleVisualSettings": {
+     "scale": 38.08
+    },
+    "maxStationVisualSettings": {
+     "scale": 2.59
+    }
+   }
+  ]
+ },
+ "EXTENDED_V0129_POKEMON_MAGIKARP_NORMAL": {
+  "form": "MAGIKARP_NORMAL",
+  "uniqueId": "MAGIKARP",
+  "breadOverrides": [
+   {
+    "breadMode": "BREAD_MODE",
+    "maxEncounterVisualSettings": {
+     "scale": 19.04,
+     "cameraDistance": 30.0,
+     "maxReticleSize": 14.0
+    },
+    "maxBattleVisualSettings": {
+     "scale": 38.08
+    },
+    "maxStationVisualSettings": {
+     "scale": 2.59
+    }
+   }
+  ]
+ },
+ "EXTENDED_V0027_POKEMON_SANDSHREW_NORMAL": {
+  "form": "SANDSHREW_NORMAL",
+  "uniqueId": "SANDSHREW",
+  "breadOverrides": null
+ },
+ "pvpoke_sandshrew_alolan": {
+  "dex": 27,
+  "speciesName": "Sandshrew (Alolan)",
+  "speciesId": "sandshrew_alolan",
+  "baseStats": {
+   "atk": 125,
+   "def": 129,
+   "hp": 137
+  },
+  "types": [
+   "ice",
+   "steel"
+  ],
+  "fastMoves": [
+   "METAL_CLAW",
+   "POWDER_SNOW"
+  ],
+  "chargedMoves": [
+   "BLIZZARD",
+   "GYRO_BALL",
+   "NIGHT_SLASH"
+  ],
+  "released": true
+ },
+ "pvpoke_magikarp": {
+  "dex": 129,
+  "speciesName": "Magikarp",
+  "speciesId": "magikarp",
+  "baseStats": {
+   "atk": 29,
+   "def": 85,
+   "hp": 85
+  },
+  "types": [
+   "water",
+   "none"
+  ],
+  "fastMoves": [
+   "SPLASH"
+  ],
+  "chargedMoves": [
+   "STRUGGLE"
+  ],
+  "released": true
+ }
+}

@@ -169,9 +169,9 @@ En-tête de chaque fiche : nom français, puis genus · nom anglais, puis nom ja
 - **Hors-ligne** : `packDone2` contient la DATA_VERSION téléchargée (le service worker la renvoie avec sa version) ; après un changement de DATA_VERSION, le bouton de téléchargement revient.
 - **Lieux** : sans lieu Poképédia pour un jeu récent, la fiche affiche « Faire évoluer … », « Méga-Évolution de … » ou « Lieu non renseigné pour ce jeu ».
 
-## Journal des versions (v35–v60.42)
+## Journal des versions (v35–v60.43)
 
-Les versions v21 à v34 sont détaillées ci-dessus. Ce journal les prolonge jusqu’à la v60.42, **une ligne par version**, en regroupant seulement les petites mises à jour GO successives. Rien n’est inventé : chaque ligne s’appuie sur `docs/notes.json`, les NOTES de `docs/sw.js` ou un message de commit. Les dates sont celles des notes de version, ou la date du commit de publication.
+Les versions v21 à v34 sont détaillées ci-dessus. Ce journal les prolonge jusqu’à la v60.43, **une ligne par version**, en regroupant seulement les petites mises à jour GO successives. Rien n’est inventé : chaque ligne s’appuie sur `docs/notes.json`, les NOTES de `docs/sw.js` ou un message de commit. Les dates sont celles des notes de version, ou la date du commit de publication.
 
 L’historique git de ce dépôt commence à la v46 (`981e83c`) : les **v35–v45** n’ont pas de commit conservé ici et s’appuient uniquement sur `notes.json`. Les **v60.8–v60.15** n’ont pas d’entrée dans `notes.json` ; le résumé vient des NOTES de `sw.js` et des commits. Un commit intitulé « v60.13 » (correctif du script de planning des boss, `6296364`) n’a pas créé de `VERSION` d’appli (`sw.js` est resté en v60.12).
 
@@ -206,7 +206,7 @@ L’historique git de ce dépôt commence à la v46 (`981e83c`) : les **v35–v4
 - **v58** (28/10) — Movesets recommandés en raid et Combats Max sur la fiche GO.
 - **v59** (28/10) — Écran « Classements » dans le menu ☰ (PvP, raids, Combats Max).
 
-### v60–v60.42 (29 octobre – 30 novembre 2026)
+### v60–v60.43 (29 octobre – 3 décembre 2026)
 
 - **v60** (29/10) — Onglet Team GO Rocket dans les classements ; encadré PC à la capture en raid.
 - **v60.1** (29/10) — Dans les classements, les boss en cours et à venir sont mis en avant ; calendrier des boss.
@@ -241,8 +241,9 @@ L’historique git de ce dépôt commence à la v46 (`981e83c`) : les **v35–v4
 - **v60.40** (25/11) — Tableau des faiblesses : météo, terrains, objets, Gravité et Téracristal, seulement ce qui change vraiment l’efficacité des types.
 - **v60.41** (29/11) — Méga-Mélodelfe attaquant des raids GO, avec Pouvoir Lunaire+, simulé comme les autres (d80).
 - **v60.42** (30/11) — Évoli Dynamax entre dans le classement des Combats Max comme boss 3★ (Lundi Max du 14 au 20/12) (d82).
+- **v60.43** (3/12) — Sabelette d’Alola et Magicarpe Dynamax entrent dans le classement des Combats Max comme boss 3★ (Lundis Max du 21/12 et du 28/12) (d84).
 
-Les versions v60.22 à v60.42 conservent ci-dessous leur notice détaillée, dans l’ordre chronologique.
+Les versions v60.22 à v60.43 conservent ci-dessous leur notice détaillée, dans l’ordre chronologique.
 
 ## v60.22 : lieux et textes des anciens jeux
 - **Où le trouver (Gén. I à VII, RF/VF Switch)** : `build/fix-v60-22.mjs` (lancé par `apply-v34.mjs`, idempotent) complète les fiches de jeu qui n’avaient ni rencontre PokéAPI ni donnée Poképédia : lieux des modules Poképédia `Module:Localisations/Données/Pokémon <jeu>` (niveau, taux, version, renforts SOS, précisions), sinon méthode de la sous-page `/Indisponibles` (« Faire évoluer … », « Échange », « À transférer par la Banque Pokémon », Poké Fret, Bloc Temporel, Pokéwalker…). Jeux ajoutés : Rouge / Bleu, Jaune, Or / Argent, Cristal, X / Y, ROSA, Soleil / Lune, USUL ; Pokémon « Hors dex » de tous ces jeux et des jeux GBA / DS (que `fix-v42.mjs` ne couvrait pas). RF/VF Switch reprend les lignes RF/VF sans ce qui demande une GBA (échanges avec Rubis / Saphir / Émeraude, Colosseum, événements). Les rencontres PokéAPI existantes priment ; les glitchs (« Bug du Croupier ») sont exclus. Cache des modules : `build/cache/v42/` (versionné, téléchargé une seule fois).
@@ -389,3 +390,13 @@ Rencontres détaillées des jeux Switch via Poképédia (v32) ; anciens jeux : r
 - **Classement** : 57 boss. Meilleurs attaquants contre Évoli : Gallame (100 %), Mackogneur Gigamax (96 %), Zacian Épée Suprême (95,8 %), Kicklee (93,8 %), Shifours Style Poing Final (90,6 %, égalé par Style Mille Poings). Détail : `build/cache/v60-42/classement.md`.
 - **Données** : `DATA_VERSION` passe à `d82`. `build/fix-v60-42.mjs`, lancé par `apply-v34.mjs`, est idempotent.
 - **Audit** : contrôles `v60.42` dans `build/audit.mjs` (paramètres 3★, attaques, 57 boss, `E['133']`, présence au classement).
+
+## v60.43 : Sabelette d’Alola et Magicarpe, boss 3★ des Combats Max
+
+- **Événements** : Lundis Max du 21 au 27/12/2026 (Sabelette d’Alola) et du 28/12/2026 au 3/01/2027 (Magicarpe), sources Leek Duck. Les deux rejoignent le classement des Combats Max comme boss 3★, avec les paramètres communs aux autres 3★ (comme Évoli, Hexagel et Solochi).
+- **Formes Dynamax** : confirmées dans le Game Master (`breadOverrides`). Clé de forme : `27-alola` (convention de l’app) et `129`.
+- **Attaques retenues** (Game Master du 1/12, recoupé avec PvPoke, GO Hub, PokéBase, PogoHelp, données de l’app) : Blizzard, Gyroballe et Tranche-Nuit pour Sabelette d’Alola ; Lutte seule pour Magicarpe (simulation comme Terhal : ciblée et zone identiques). Sources et écarts : `build/cache/v60-43/regles.md`.
+- **Niveau** : classés en 3★, comme la v60.42. Bulbapedia les décrit en 1★ (Magicarpe dès le 17/08/2026 ; Sabelette d’Alola annoncée en 1★ le 21/12). Conséquences : `build/cache/v60-43/regles.md`.
+- **Classement** : 59 boss. Contre Sabelette d’Alola : Pyrobut Gigamax (100 %), Dracaufeu Gigamax (89,8 %), Pyroli (84,1 %), Gallame (82,4 %), Mackogneur Gigamax (79,8 %). Contre Magicarpe : Gorythmic Gigamax (100 %), Électhor (97 %), Salarsen Gigamax (93,9 %), Élekable (92,6 %), Voltali (89,2 %). Détail : `build/cache/v60-43/classement.md`.
+- **Données** : `DATA_VERSION` passe de `d83` (déjà en vigueur sur main après la routine Planning du 3/12) à `d84`. `build/fix-v60-43.mjs`, lancé par `apply-v34.mjs`, est idempotent.
+- **Audit** : contrôles `v60.43` dans `build/audit.mjs` (paramètres 3★, attaques, 59 boss, présence au classement).

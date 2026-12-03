@@ -755,7 +755,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   check('raids', rr, new Set(rr.F.map(x => x[0])));
   check('Combats Max', rm, new Set(rm.F));
   ok('v60.28 raids : premier de F, top global, nombre de boss et date inchangés (d’autres formes peuvent s’ajouter)', rr.F[0][0] === '150-mega-x' && rr.F[0][1] === 0 && rr.F.length >= 674 && rr.F.some(x => x[0] === '525' && x[1] === 1) && JSON.stringify(rr.P.n.g.slice(0, 5)) === JSON.stringify([[0, 0, 1, 20, 125, 100], [58, 73, 74, 19, 44, 100], [84, 98, 112, 17, 71, 100], [6, 41, 9, 16, 105, 100], [12, 8, 14, 15, 76, 100]]) && rr.nb === 169 && rr.date === '2026-11-01');
-  ok('v60.28 Max : premier de F et taille de F inchangés (un boss peut s’ajouter ensuite, ce qui fait évoluer les totaux et la date)', rm.F[0] === '888-crowned' && rm.F.length === 159 && rm.nb >= 56 && rm.R.A.g[0][3] === 14);
+  ok('v60.28 Max : premier de F inchangé (d’autres formes peuvent rejoindre F quand de nouveaux boss s’ajoutent)', rm.F[0] === '888-crowned' && rm.F.length >= 159 && rm.nb >= 56 && rm.R.A.g[0][3] === 14);
   ok('v60.28 raids : Méga-Mewtwo X a Riposte et Psystrik en élite', (rr.E['150-mega-x'] || []).includes('COUNTER_FAST') && (rr.E['150-mega-x'] || []).includes('PSYSTRIKE'));
   ok('v60.28 Max : Rhinastoc a Roc-Boulet en élite, Ethernatos Canon Dynamax', (rm.E['464'] || []).includes('ROCK_WRECKER') && (rm.E['890'] || []).includes('DYNAMAX_CANNON'));
   const raiders = fs.readFileSync(path.join(HERE, 'rank-raids.mjs'), 'utf8'), rmax = fs.readFileSync(path.join(HERE, 'rank-max.mjs'), 'utf8'), fpvp = fs.readFileSync(path.join(HERE, 'fetch-pvp.mjs'), 'utf8'), elite = fs.readFileSync(path.join(HERE, 'rank-elite.mjs'), 'utf8');
@@ -1243,7 +1243,6 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.41 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules, JSON.stringify(g), JSON.stringify(plus)].some(t => /\bYann\b/.test(t)));
 }
 
-console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) console.log('  FAIL', f);
 
 // ---- v60.42 : Évoli (133) boss 3★ des Combats Max (build/fix-v60-42.mjs)
 { const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
@@ -1273,3 +1272,36 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.42 règles sourcées (Game Master, Leek Duck, GO Hub, PvPoke, PokéBase)', /Game Master/.test(rules) && /leekduck.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-42/sources.md'), 'utf8')) && /LAST_RESORT/.test(rules));
   ok('v60.42 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
 }
+
+// ---- v60.43 : Sabelette d’Alola (27-alola) et Magicarpe (129) boss 3★ des Combats Max
+{ const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const ver = (sw.match(/VERSION = '(v60\.\d+)'/) || [])[1];
+  const notes = (sw.match(/const NOTES = '([^']*)'/) || [])[1] || '';
+  const rm = D('rank-max.json'), rd = D('raid-moves.json');
+  const mb = JSON.parse(fs.readFileSync(path.join(HERE, 'max-bosses.json'), 'utf8'));
+  const bossA = (mb.bosses || []).find(b => b.key === '27-alola');
+  const bossM = (mb.bosses || []).find(b => b.key === '129');
+  const ja = rm.B.findIndex(b => b[0] === '27-alola'), jm = rm.B.findIndex(b => b[0] === '129');
+  const bsa = ja >= 0 ? rm.BS[ja] : null, bsm = jm >= 0 ? rm.BS[jm] : null;
+  const fix = fs.readFileSync(path.join(HERE, 'fix-v60-43.mjs'), 'utf8');
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const readme = fs.readFileSync(path.join(HERE, '../README.md'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  const rules = fs.readFileSync(path.join(HERE, 'cache/v60-43/regles.md'), 'utf8');
+  const goA = D('sp/27.json').f['27-alola'].go, goM = D('sp/129.json').f['129'].go;
+  const params = b => b && b.tier === 3 && b.cpm === 0.5 && b.hp === 10000 && b.limit === 480 && b.enrageAt === 300 && b.atkMult === 1 && b.rate === 10 && b.enrage === 9 && b.meMult === 1 && b.meDec === 0;
+  ok('v60.43 SW : VERSION ≥ v60.43, DATA_VERSION ≥ d84', /VERSION = 'v60\.(4[3-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 84);
+  ok('v60.43 NOTES ≤ 160 caractères' + (ver === 'v60.43' ? ', Sabelette d’Alola / Magicarpe' : ''), notes.length > 0 && notes.length <= 160 && (ver !== 'v60.43' || /Sabelette d[’']Alola/.test(notes) && /Magicarpe/.test(notes)), String(notes.length));
+  ok('v60.43 max-bosses : 27-alola et 129 en 3★, paramètres communs', !!(params(bossA) && bossA.fr === 'Sabelette d’Alola' && params(bossM) && bossM.fr === 'Magicarpe'));
+  ok('v60.43 rank-max : 59 boss, Sabelette d’Alola Glace/Acier, Magicarpe Eau', rm.nb >= 59 && rm.nbl >= 21 && ja >= 0 && jm >= 0 && rm.B[ja][2] === 3 && JSON.stringify(rm.B[ja][3]) === JSON.stringify(['ice','steel']) && rm.B[jm][2] === 3 && JSON.stringify(rm.B[jm][3]) === JSON.stringify(['water']));
+  ok('v60.43 attaques : Blizzard / Gyroballe / Tranche-Nuit, Lutte seule', !!(bsa && JSON.stringify(bsa[10]) === JSON.stringify(['BLIZZARD','GYRO_BALL','NIGHT_SLASH']) && bsa[0] === 125 && bsa[1] === 129 && bsm && JSON.stringify(bsm[10]) === JSON.stringify(['STRUGGLE']) && bsm[0] === 29 && bsm[1] === 85));
+  const topA = ja >= 0 ? rm.R.A.b[ja] : [], topM = jm >= 0 ? rm.R.A.b[jm] : [];
+  ok('v60.43 5 meilleurs contre Sabelette d’Alola : Pyrobut Gigamax, Dracaufeu Gigamax, Pyroli, Gallame, Mackogneur Gigamax', topA.length >= 5 && rm.F[topA[0][0]] === '815-gmax' && topA[0][3] === 100 && rm.F[topA[1][0]] === '6-gmax' && topA[1][3] === 89.8 && rm.F[topA[2][0]] === '136' && topA[2][3] === 84.1 && rm.F[topA[3][0]] === '475' && topA[3][3] === 82.4 && rm.F[topA[4][0]] === '68-gmax' && topA[4][3] === 79.8);
+  ok('v60.43 5 meilleurs contre Magicarpe : Gorythmic Gigamax, Électhor, Salarsen Gigamax, Élekable, Voltali', topM.length >= 5 && rm.F[topM[0][0]] === '812-gmax' && topM[0][3] === 100 && rm.F[topM[1][0]] === '145' && topM[1][3] === 97 && rm.F[topM[2][0]] === '849-amped-gmax' && topM[2][3] === 93.9 && rm.F[topM[3][0]] === '466' && topM[3][3] === 92.6 && rm.F[topM[4][0]] === '135' && topM[4][3] === 89.2);
+  ok('v60.43 listes des fiches : les deux parmi les boss Max, mxb ≥ 59', (rd.mb || []).some(b => b[0] === '27-alola') && (rd.mb || []).some(b => b[0] === '129') && rd.mxb >= 59);
+  ok('v60.43 pools GO inchangés (pas d’élite Alola ni Magicarpe)', (goA.cm || []).includes('BLIZZARD') && (goA.cm || []).includes('GYRO_BALL') && (goA.cm || []).includes('NIGHT_SLASH') && !(goA.ce && goA.ce.length) && (goM.cm || []).includes('STRUGGLE') && (goM.fm || []).includes('SPLASH_FAST') && !(goM.ce && goM.ce.length));
+  ok('v60.43 apply-v34 lance fix-v60-43, README et notes.json', /fix-v60-43\.mjs/.test(apply) && /maxEval/.test(fix) && /--max-only/.test(fix) && /\*\*v60\.43\*\*/.test(readme) && /d84/.test(readme) && /"v": "v60\.43"/.test(notesj));
+  ok('v60.43 règles sourcées (Game Master, Leek Duck, formes Dynamax, Lutte)', /Game Master/.test(rules) && /leekduck.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-43/sources.md'), 'utf8')) && /breadOverrides/.test(rules) && /STRUGGLE/.test(rules));
+  ok('v60.43 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
+}
+console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) console.log('  FAIL', f);

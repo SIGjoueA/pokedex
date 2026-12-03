@@ -42,3 +42,4 @@ node('fix-v60-39.mjs');      // v60.39: index compact des lieux pour la recherch
 node('fix-v60-40.mjs');      // v60.40: conditions de combat du tableau des faiblesses (pas de nouveau fichier de données)
 node('fix-v60-41.mjs');      // v60.41: Méga-Mélodelfe attaquant des raids GO (Pouvoir Lunaire+, classement)
 node('fix-v60-42.mjs');      // v60.42: Évoli (133) boss 3★ des Combats Max (Lundi Max du 14 au 20/12)
+node('fix-v60-43.mjs');      // v60.43: Sabelette d’Alola (27-alola) et Magicarpe (129) boss 3★ des Combats Max

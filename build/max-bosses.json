@@ -1039,6 +1039,46 @@
    ]
   },
   {
+   "key": "27-alola",
+   "fr": "Sabelette d’Alola",
+   "en": null,
+   "tier": 3,
+   "cpm": 0.5,
+   "hp": 10000,
+   "limit": 480,
+   "enrageAt": 300,
+   "atkMult": 1,
+   "rate": 10,
+   "date": "2024-09-18",
+   "enrage": 9,
+   "meMult": 1,
+   "meDec": 0,
+   "approx": [
+    "paramètres communs à tous les boss 3★ (feuille No-Floats-Left, fin 2024)",
+    "attaques ×9 après 300 s : à confirmer"
+   ]
+  },
+  {
+   "key": "129",
+   "fr": "Magicarpe",
+   "en": null,
+   "tier": 3,
+   "cpm": 0.5,
+   "hp": 10000,
+   "limit": 480,
+   "enrageAt": 300,
+   "atkMult": 1,
+   "rate": 10,
+   "date": "2024-09-18",
+   "enrage": 9,
+   "meMult": 1,
+   "meDec": 0,
+   "approx": [
+    "paramètres communs à tous les boss 3★ (feuille No-Floats-Left, fin 2024)",
+    "attaques ×9 après 300 s : à confirmer"
+   ]
+  },
+  {
    "key": "884",
    "fr": "Duralugon",
    "en": null,

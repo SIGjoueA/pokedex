@@ -1,0 +1,92 @@
+{
+ "nb": 59,
+ "nbh": 38,
+ "nbl": 21,
+ "date": "2026-12-03",
+ "27-alola": {
+  "moves": [
+   "BLIZZARD",
+   "GYRO_BALL",
+   "NIGHT_SLASH"
+  ],
+  "A": [
+   [
+    "815-gmax",
+    "Pyrobut Gigamax",
+    "TACKLE_FAST",
+    "PYROBALL",
+    100
+   ],
+   [
+    "6-gmax",
+    "Dracaufeu Gigamax",
+    "DRAGON_BREATH_FAST",
+    "OVERHEAT",
+    89.8
+   ],
+   [
+    "136",
+    "Pyroli",
+    "EMBER_FAST",
+    "OVERHEAT",
+    84.1
+   ],
+   [
+    "475",
+    "Gallame",
+    "LOW_KICK_FAST",
+    "SACRED_SWORD",
+    82.4
+   ],
+   [
+    "68-gmax",
+    "Mackogneur Gigamax",
+    "KARATE_CHOP_FAST",
+    "DYNAMIC_PUNCH",
+    79.8
+   ]
+  ]
+ },
+ "129": {
+  "moves": [
+   "STRUGGLE"
+  ],
+  "A": [
+   [
+    "812-gmax",
+    "Gorythmic Gigamax",
+    "SCRATCH_FAST",
+    "FRENZY_PLANT",
+    100
+   ],
+   [
+    "145",
+    "Électhor",
+    "THUNDER_SHOCK_FAST",
+    "ZAP_CANNON",
+    97
+   ],
+   [
+    "849-amped-gmax",
+    "Salarsen Gigamax",
+    "SPARK_FAST",
+    "WILD_CHARGE",
+    93.9
+   ],
+   [
+    "466",
+    "Élekable",
+    "THUNDER_SHOCK_FAST",
+    "THUNDER",
+    92.6
+   ],
+   [
+    "135",
+    "Voltali",
+    "THUNDER_SHOCK_FAST",
+    "ZAP_CANNON",
+    89.2
+   ]
+  ]
+ }
+}
