@@ -1260,16 +1260,34 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
   const rules = fs.readFileSync(path.join(HERE, 'cache/v60-42/regles.md'), 'utf8');
   const go = D('sp/133.json').f['133'].go;
+  const gone = !mb.bosses.some(b => b.key === '133') && j < 0; // v60.43 : Évoli retiré du classement (boss 2★) ; les contrôles de présence de la v60.42 ne valent que tant qu’il y figure
   ok('v60.42 SW : VERSION ≥ v60.42, DATA_VERSION ≥ d82', /VERSION = 'v60\.(4[2-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 82);
   ok('v60.42 NOTES ≤ 160 caractères' + (ver === 'v60.42' ? ', Évoli / Combats Max' : ''), notes.length > 0 && notes.length <= 160 && (ver !== 'v60.42' || /Évoli/.test(notes) && /3★/.test(notes)), String(notes.length));
-  ok('v60.42 max-bosses : 133 en 3★, paramètres communs (cpm 0,5, 10 000 PV, 480 s, enrage ×9)', !!(boss && boss.tier === 3 && boss.cpm === 0.5 && boss.hp === 10000 && boss.limit === 480 && boss.enrageAt === 300 && boss.atkMult === 1 && boss.rate === 10 && boss.enrage === 9 && boss.meMult === 1 && boss.meDec === 0 && boss.fr === 'Évoli'));
-  ok('v60.42 rank-max : 57 boss, Évoli 3★, attaques Tunnel / Météores / Dernier Recours / Plaquage', rm.nb >= 57 && rm.nbl >= 19 && j >= 0 && rm.B[j][1] === 'Évoli' && rm.B[j][2] === 3 && bs && bs[0] === 104 && bs[1] === 114 && bs[2] === 10000 && bs[3] === 0.5 && JSON.stringify(bs[10]) === JSON.stringify(['DIG','SWIFT','LAST_RESORT','BODY_SLAM']));
+  ok('v60.42 max-bosses : 133 en 3★, paramètres communs (cpm 0,5, 10 000 PV, 480 s, enrage ×9)', gone || !!(boss && boss.tier === 3 && boss.cpm === 0.5 && boss.hp === 10000 && boss.limit === 480 && boss.enrageAt === 300 && boss.atkMult === 1 && boss.rate === 10 && boss.enrage === 9 && boss.meMult === 1 && boss.meDec === 0 && boss.fr === 'Évoli'));
+  ok('v60.42 rank-max : 57 boss, Évoli 3★, attaques Tunnel / Météores / Dernier Recours / Plaquage', gone || rm.nb >= 57 && rm.nbl >= 19 && j >= 0 && rm.B[j][1] === 'Évoli' && rm.B[j][2] === 3 && bs && bs[0] === 104 && bs[1] === 114 && bs[2] === 10000 && bs[3] === 0.5 && JSON.stringify(bs[10]) === JSON.stringify(['DIG','SWIFT','LAST_RESORT','BODY_SLAM']));
   ok('v60.42 E[\'133\'] = LAST_RESORT, BODY_SLAM (marque † de l’attaquant, inchangée)', Array.isArray(rm.E['133']) && rm.E['133'].includes('LAST_RESORT') && rm.E['133'].includes('BODY_SLAM') && rm.E['133'].length === 2);
   const top = j >= 0 ? rm.R.A.b[j] : [];
-  ok('v60.42 5 meilleurs attaquants contre Évoli : Gallame, Mackogneur Gigamax, Zacian Épée Suprême, Kicklee, Shifours', top.length >= 5 && rm.F[top[0][0]] === '475' && top[0][3] === 100 && rm.F[top[1][0]] === '68-gmax' && top[1][3] === 96 && rm.F[top[2][0]] === '888-crowned' && top[2][3] === 95.8 && rm.F[top[3][0]] === '106' && top[3][3] === 93.8 && rm.F[top[4][0]] === '892' && top[4][3] === 90.6);
-  ok('v60.42 listes des fiches : Évoli parmi les boss Max, mxb ≥ 57', (rd.mb || []).some(b => b[0] === '133') && rd.mxb >= 57);
+  ok('v60.42 5 meilleurs attaquants contre Évoli : Gallame, Mackogneur Gigamax, Zacian Épée Suprême, Kicklee, Shifours', gone || top.length >= 5 && rm.F[top[0][0]] === '475' && top[0][3] === 100 && rm.F[top[1][0]] === '68-gmax' && top[1][3] === 96 && rm.F[top[2][0]] === '888-crowned' && top[2][3] === 95.8 && rm.F[top[3][0]] === '106' && top[3][3] === 93.8 && rm.F[top[4][0]] === '892' && top[4][3] === 90.6);
+  ok('v60.42 listes des fiches : Évoli parmi les boss Max, mxb ≥ 57', gone || (rd.mb || []).some(b => b[0] === '133') && rd.mxb >= 57);
   ok('v60.42 pool GO d’Évoli inchangé (cm DIG/SWIFT, ce LAST_RESORT/BODY_SLAM)', (go.cm || []).includes('DIG') && (go.cm || []).includes('SWIFT') && (go.ce || []).includes('LAST_RESORT') && (go.ce || []).includes('BODY_SLAM'));
   ok('v60.42 apply-v34 lance fix-v60-42, README et notes.json', /fix-v60-42\.mjs/.test(apply) && /maxEval/.test(fix) && /\*\*v60\.42\*\*/.test(readme) && /d82/.test(readme) && /"v": "v60\.42"/.test(notesj));
   ok('v60.42 règles sourcées (Game Master, Leek Duck, GO Hub, PvPoke, PokéBase)', /Game Master/.test(rules) && /leekduck.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-42/sources.md'), 'utf8')) && /LAST_RESORT/.test(rules));
   ok('v60.42 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
+}
+
+// ---- v60.43 : Évoli (133) retiré du classement des Combats Max (build/fix-v60-43.mjs)
+{ const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const rm = D('rank-max.json'), rd = D('raid-moves.json');
+  const mb = JSON.parse(fs.readFileSync(path.join(HERE, 'max-bosses.json'), 'utf8'));
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const lists = fs.readFileSync(path.join(HERE, 'dex-boss-lists.mjs'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  ok('v60.43 SW : VERSION ≥ v60.43, DATA_VERSION ≥ d88', /VERSION = 'v60\.(4[3-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 88);
+  ok('v60.43 Évoli (133) absent des boss : max-bosses, B de rank-max, mb de raid-moves, B3', !mb.bosses.some(b => b.key === '133') && !rm.B.some(b => b[0] === '133') && !(rd.mb || []).some(b => b[0] === '133') && !/\['133'\s*,\s*'Évoli'\]/.test(fs.readFileSync(path.join(HERE, 'max-bosses-build.mjs'), 'utf8')));
+  ok('v60.43 56 boss (38 de 5★/6★, 18 de 3★/4★), mxb 56', rm.nb === 56 && rm.nbh === 38 && rm.nbl === 18 && rm.B.length === 56 && rd.mxb === 56 && rd.mb.length === 56);
+  ok('v60.43 E[\'133\'] = LAST_RESORT, BODY_SLAM (marque † de l’attaquant, conservée)', JSON.stringify(rm.E['133']) === JSON.stringify(['LAST_RESORT', 'BODY_SLAM']));
+  ok('v60.43 Évoli attaquant toujours dans F', rm.F.includes('133'));
+  ok('v60.43 rank-max et raid-moves = état d’avant la v60.42 (build/cache/v60-43)', fs.readFileSync(path.join(DOCS, 'data/rank-max.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/rank-max-avant-v60-42.json'), 'utf8') && fs.readFileSync(path.join(DOCS, 'data/raid-moves.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/raid-moves-avant-v60-42.json'), 'utf8'));
+  ok('v60.43 apply-v34 lance fix-v60-43 et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', /^node\('fix-v60-43\.mjs'\);/m.test(apply) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
+  ok('v60.43 notes.json : v60.43 présente, note v60.42 conservée', /"v": "v60\.43"/.test(notesj) && /"v": "v60\.42"/.test(notesj));
 }

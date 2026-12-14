@@ -1,5 +1,13 @@
 [
  {
+  "v": "v60.43",
+  "d": "2026-12-14",
+  "l": [
+   "Évoli Dynamax sort du classement des Combats Max : vous ne le retrouvez plus parmi les boss. Ajouté en v60.42 comme boss 3★ par analogie avec Hexagel et Solochi, il est en réalité un boss 2★ (1★ selon une source) pour le Lundi Max du 14 au 20/12/2026. Comme les autres boss 1★ et 2★, il reste donc hors classement.",
+   "Évoli Dynamax reste un attaquant des Combats Max, avec ses marques †. DATA_VERSION passe à d88 : retéléchargez le pack hors-ligne."
+  ]
+ },
+ {
   "v": "v60.42",
   "d": "2026-11-30",
   "l": [
