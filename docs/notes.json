@@ -1,5 +1,14 @@
 [
  {
+  "v": "v60.44",
+  "d": "2026-12-15",
+  "l": [
+   "Quelques données corrigées après comparaison avec la base pokedata : Hexagel a de nouveau Attaque 50 et Défense 30 dans les jeux des générations V et VI ; Smogo et Smogogo n’ont plus de talent caché dans les jeux des générations V à VII.",
+   "Deoxys Forme Normale n’est plus indiqué comme présent dans Émeraude, où seule la Forme Vitesse existe. Dans Légendes Arceus, 16 formes de base (Caninos, Arcanin, Voltorbe, Électrode, Typhlosion, Qwilfish, Clamiral, Fragilady, Bargantua, Zorua, Zoroark, Gueriaigle, Colimucus, Muplodocus, Séracrawl, Archéduc) ne sont plus indiquées comme présentes : seule leur forme de Hisui y existe.",
+   "Le talent 35 s’appelle désormais « Luminescence », son nom actuel. Les talents Lévitaboost, Crinière de Feu et Aura Protectrice ont leur nom français. DATA_VERSION passe à d89 : retéléchargez le pack hors-ligne."
+  ]
+ },
+ {
   "v": "v60.43",
   "d": "2026-12-14",
   "l": [

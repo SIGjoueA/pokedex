@@ -1288,6 +1288,29 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.43 E[\'133\'] = LAST_RESORT, BODY_SLAM (marque † de l’attaquant, conservée)', JSON.stringify(rm.E['133']) === JSON.stringify(['LAST_RESORT', 'BODY_SLAM']));
   ok('v60.43 Évoli attaquant toujours dans F', rm.F.includes('133'));
   ok('v60.43 rank-max et raid-moves = état d’avant la v60.42 (build/cache/v60-43)', fs.readFileSync(path.join(DOCS, 'data/rank-max.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/rank-max-avant-v60-42.json'), 'utf8') && fs.readFileSync(path.join(DOCS, 'data/raid-moves.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/raid-moves-avant-v60-42.json'), 'utf8'));
-  ok('v60.43 apply-v34 lance fix-v60-43 et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', /^node\('fix-v60-43\.mjs'\);/m.test(apply) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
+  ok('v60.43 apply-v34 lance fix-v60-43 (v60.44 : ou fix-v60-44, qui lance fix-v60-43 lui-même) et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', (/^node\('fix-v60-43\.mjs'\);/m.test(apply) || /^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8'))) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
   ok('v60.43 notes.json : v60.43 présente, note v60.42 conservée', /"v": "v60\.43"/.test(notesj) && /"v": "v60\.42"/.test(notesj));
+}
+
+// ---- v60.44 : corrections simples issues du contrôle pokedata (build/fix-v60-44.mjs)
+{ const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const notes = (sw.match(/const NOTES = '([^']*)'/) || [])[1] || '';
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  const app = fs.readFileSync(path.join(DOCS, 'app.js'), 'utf8');
+  const core = D('core.json'), ref = D('ref.json'), GI = Object.fromEntries(core.games.map((g, i) => [g.id, i]));
+  const E = Object.fromEntries(core.e.map(e => [e.k, e]));
+  const inG = (k, g) => !!((E[k].gb >> GI[g]) & 1);
+  const F = (id, k) => D('sp/' + id + '.json').f[k];
+  const LA16 = [58, 59, 100, 101, 157, 211, 503, 549, 550, 570, 571, 628, 705, 706, 713, 724];
+  ok('v60.44 SW : VERSION ≥ v60.44, DATA_VERSION ≥ d89', /VERSION = 'v60\.(4[4-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 89);
+  ok('v60.44 NOTES ≤ 160 caractères', notes.length > 0 && notes.length <= 160, String(notes.length));
+  ok('v60.44 Hexagel : Attaque 50, Défense 30 en générations V-VI', JSON.stringify(F(615, '615').ps) === JSON.stringify([[6, [70, 50, 30, 95, 135, 105]]]));
+  ok('v60.44 Smogo / Smogogo : pas de talent caché en générations V-VII', [109, 110].every(id => JSON.stringify(F(id, String(id)).pa) === JSON.stringify([[4, [[26, 0], [1, 1]]], [7, [[26, 0]]]])));
+  ok('v60.44 Deoxys Forme Normale absent d’Émeraude, Forme Vitesse présente', !inG('386', 'e') && !F(386, '386').av.includes('e') && inG('386-speed', 'e'));
+  ok('v60.44 16 formes de base absentes de Légendes Arceus, formes de Hisui présentes', LA16.every(id => !inG(String(id), 'la') && !F(id, String(id)).av.includes('la') && inG(id === 550 ? '550-white-striped' : id + '-hisui', 'la')));
+  ok('v60.44 talents 35, 312, 313, 314 en français', ref.ab['35'][0] === 'Luminescence' && ref.ab['312'][0] === 'Lévitaboost' && ref.ab['313'][0] === 'Crinière de Feu' && ref.ab['314'][0] === 'Aura Protectrice');
+  ok('v60.44 apply-v34 lance fix-v60-44, qui lance fix-v60-43', /^node\('fix-v60-44\.mjs'\);/m.test(apply) && !/^node\('fix-v60-43\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')));
+  ok('v60.44 app.js : Bargantua Motif Blanc = forme de Hisui, forme de base absente remplacée dans la liste', /q\.k === '550-white-striped' \? 'hisui'/.test(app) && /replacedByRegional\(p, gm\.id, gi\)/.test(app));
+  ok('v60.44 notes.json : v60.44 présente, note v60.43 conservée', /"v": "v60\.44"/.test(notesj) && /"v": "v60\.43"/.test(notesj));
 }

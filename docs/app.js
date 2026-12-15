@@ -782,7 +782,7 @@ function tradeBoxHTML(p, g) {
   return x ? `<section class="box tradebox indispo"><h2>Indisponible dans ce jeu</h2><p>${esc(x)}</p></section>` : '';
 }
 function indispoOf(p, g) { if (!TRADE || !g || g === 'go' || g === 'home' || g === 'all') return null; return tradeLook(tradeIdx(g).x, p, g) || null; }
-const regionOf = q => (q.k.match(/-(alola|galar|hisui|paldea)(?:-(?!cap)|$)/) || [])[1] || null;
+const regionOf = q => q.k === '550-white-striped' ? 'hisui' : (q.k.match(/-(alola|galar|hisui|paldea)(?:-(?!cap)|$)/) || [])[1] || null; // v60.44 : Bargantua Motif Blanc = forme de Hisui
 const REG_REPS = {};
 function regionalReps(g) { // species id -> regional form shown first / instead of the common form in this game's regional dex
   if (REG_REPS[g]) return REG_REPS[g];
@@ -790,6 +790,8 @@ function regionalReps(g) { // species id -> regional form shown first / instead 
   for (const q of E) if (q.c && !q.bo && regionOf(q) === r && inGame(q, GIDX[g]) && !m.has(q.id)) m.set(q.id, q);
   return REG_REPS[g] = m;
 }
+// v60.44 : la forme de base n’est pas dans ce jeu, mais une forme régionale de la région du jeu (présente dans le jeu) la remplace
+const replacedByRegional = (p, gid, gi) => { const r = REGION_OF_GAME[gid]; return !!r && (FORMS[p.id] || []).some(q => q.k !== p.k && q.c && !q.bo && regionOf(q) === r && inGame(q, gi)); };
 const listReps = (gid, dex) => dex && !dex.virtual && !dex.mega && REGION_OF_GAME[gid] ? regionalReps(gid) : null;
 const regShow = (p, reg) => state.forms ? true : p.c ? !!(reg && reg.get(p.id) === p) : !(reg && reg.has(p.id));
 // v26: Ultra-Chimères (Ultra Beasts) — the 11 species; Necrozma / Cosmog line are Legendaries, not UB
@@ -1072,6 +1074,7 @@ function filtered() {
     } else if (dex) {
       if (!dex.order.has(p.id)) return false;
       if (p.c && !inGame(p, gi)) return false;
+      if (!p.c && !inGame(p, gi) && replacedByRegional(p, gm.id, gi)) return false; // v60.44 : forme de base absente du jeu, seule une forme régionale de sa région y existe (Légendes Arceus : formes de Hisui)
     } else if (state.game === 'go' && !p.go) return false;
     if (numeric !== null) {
       if (dex && !dex.mega) { const n = dex.nums.get(p.id) || []; if (!n.some((x, i) => i % 2 === 1 && x === numeric) && !(dex.extra.has(p.id) && p.id === numeric)) return false; } // Hors dex: national nº
@@ -1246,7 +1249,7 @@ function render() {
     const ld = vd && vd.virtual ? vd : dx;
     const reg = ld && !ld.virtual ? listReps(ctx, ld) : null;
     const uni = vd && vd.mega ? E.filter(p => vd.keys.has(p.k) && !isCombat(p, ctx)) :
-      E.filter(p => regShow(p, reg) && !isCombat(p, ctx) && (ctx === 'home' ? true : ctx === 'go' ? p.go : (ld && ld.order.has(p.id) && !(ld.nreq && ld.nreq.has(p.id)) && (!p.c || inGame(p, gi)))));
+      E.filter(p => regShow(p, reg) && !isCombat(p, ctx) && (ctx === 'home' ? true : ctx === 'go' ? p.go : (ld && ld.order.has(p.id) && !(ld.nreq && ld.nreq.has(p.id)) && (!p.c || inGame(p, gi)) && (p.c || inGame(p, gi) || !replacedByRegional(p, ctx, gi)))));
     const cu = uni.filter(p => isCaught(p)).length, su = uni.filter(p => isShiny(p)).length;
     prog = ctx === 'home'
       ? `HOME : ${cu} / ${uni.length} 🏠 transférés · ${su} ✨ shiny · ${uni.filter(p => isCaught(p) && homeComplete(p, homeAvail(p))).length} 🟡🏠 complets${HOME_B.size ? ` · ${uni.filter(p => HOME_B.has(p.k)).length} Barons` : ''}`

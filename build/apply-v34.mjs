@@ -42,4 +42,5 @@ node('fix-v60-39.mjs');      // v60.39: index compact des lieux pour la recherch
 node('fix-v60-40.mjs');      // v60.40: conditions de combat du tableau des faiblesses (pas de nouveau fichier de données)
 node('fix-v60-41.mjs');      // v60.41: Méga-Mélodelfe attaquant des raids GO (Pouvoir Lunaire+, classement)
 // fix-v60-42.mjs n’est plus lancé (v60.43) : il remettrait Évoli (133) comme boss 3★ des Combats Max.
-node('fix-v60-43.mjs');      // v60.43: Évoli (133) retiré du classement des Combats Max (boss 2★, 1★ selon une source)
+// fix-v60-43.mjs n’est plus lancé directement (v60.44) : fix-v60-44.mjs le lance lui-même, la v60.43 reste donc appliquée.
+node('fix-v60-44.mjs');      // v60.44: corrections simples issues du contrôle pokedata (Hexagel V-VI, Smogo / Smogogo V-VII, Deoxys dans Émeraude, 16 formes de base dans LA, noms FR des talents 35 et 312-314)
