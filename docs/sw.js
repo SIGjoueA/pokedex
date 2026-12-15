@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.44';
+const VERSION = 'v60.45';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Corrections : Hexagel, Smogo/Smogogo, Deoxys (Émeraude), 16 formes hors de Légendes Arceus, noms de talents. Retéléchargez le pack hors-ligne (d89).';
-const DATA_VERSION = 'd89'; // bump when the schema of data/*.json changes
+const NOTES = 'Floette Éternelle : Z-A au lieu de X/Y et USUL ; 11 formes (Motisma, Salarsen, Tapatoès, Nigirigon) en Méga-Dimension. Retéléchargez le pack hors-ligne (d90).';
+const DATA_VERSION = 'd90'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';

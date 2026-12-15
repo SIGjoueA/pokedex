@@ -1,5 +1,13 @@
 [
  {
+  "v": "v60.45",
+  "d": "2026-12-15",
+  "l": [
+   "Floette Fleur Éternelle est désormais indiquée dans Légendes Z-A (cadeau après l’histoire) et plus dans X/Y ni Ultra-Soleil/Ultra-Lune, où elle figurait dans les données sans être obtenable.",
+   "11 formes sont ajoutées à Z-A Méga-Dimension : Motisma Chaleur, Lavage, Froid, Hélice et Tonte, Salarsen Forme Grave, Tapatoès Plumage Bleu, Jaune et Blanc, Nigirigon Forme Affalée et Forme Raide. Elles comptent dans le Pokédex de la Méga-Dimension en vue Formes. DATA_VERSION passe à d90 : retéléchargez le pack hors-ligne."
+  ]
+ },
+ {
   "v": "v60.44",
   "d": "2026-12-15",
   "l": [

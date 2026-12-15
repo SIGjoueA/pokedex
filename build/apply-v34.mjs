@@ -43,4 +43,5 @@ node('fix-v60-40.mjs');      // v60.40: conditions de combat du tableau des faib
 node('fix-v60-41.mjs');      // v60.41: Méga-Mélodelfe attaquant des raids GO (Pouvoir Lunaire+, classement)
 // fix-v60-42.mjs n’est plus lancé (v60.43) : il remettrait Évoli (133) comme boss 3★ des Combats Max.
 // fix-v60-43.mjs n’est plus lancé directement (v60.44) : fix-v60-44.mjs le lance lui-même, la v60.43 reste donc appliquée.
-node('fix-v60-44.mjs');      // v60.44: corrections simples issues du contrôle pokedata (Hexagel V-VI, Smogo / Smogogo V-VII, Deoxys dans Émeraude, 16 formes de base dans LA, noms FR des talents 35 et 312-314)
+// fix-v60-44.mjs n’est plus lancé directement (v60.45) : fix-v60-45.mjs le lance lui-même, la v60.44 (et la v60.43) restent donc appliquées.
+node('fix-v60-45.mjs');      // v60.45: présence dans Légendes Z-A / Méga-Dimension (Floette Fleur Éternelle ; 11 formes de Motisma, Salarsen, Tapatoès, Nigirigon)

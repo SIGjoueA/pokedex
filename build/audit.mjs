@@ -1288,7 +1288,7 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.43 E[\'133\'] = LAST_RESORT, BODY_SLAM (marque † de l’attaquant, conservée)', JSON.stringify(rm.E['133']) === JSON.stringify(['LAST_RESORT', 'BODY_SLAM']));
   ok('v60.43 Évoli attaquant toujours dans F', rm.F.includes('133'));
   ok('v60.43 rank-max et raid-moves = état d’avant la v60.42 (build/cache/v60-43)', fs.readFileSync(path.join(DOCS, 'data/rank-max.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/rank-max-avant-v60-42.json'), 'utf8') && fs.readFileSync(path.join(DOCS, 'data/raid-moves.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/raid-moves-avant-v60-42.json'), 'utf8'));
-  ok('v60.43 apply-v34 lance fix-v60-43 (v60.44 : ou fix-v60-44, qui lance fix-v60-43 lui-même) et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', (/^node\('fix-v60-43\.mjs'\);/m.test(apply) || /^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8'))) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
+  ok('v60.43 apply-v34 lance fix-v60-43 (v60.44 : ou fix-v60-44, qui lance fix-v60-43 lui-même ; v60.45 : ou fix-v60-45, qui lance fix-v60-44) et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', (/^node\('fix-v60-43\.mjs'\);/m.test(apply) || /^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')) || /^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8'))) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
   ok('v60.43 notes.json : v60.43 présente, note v60.42 conservée', /"v": "v60\.43"/.test(notesj) && /"v": "v60\.42"/.test(notesj));
 }
 
@@ -1310,7 +1310,25 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.44 Deoxys Forme Normale absent d’Émeraude, Forme Vitesse présente', !inG('386', 'e') && !F(386, '386').av.includes('e') && inG('386-speed', 'e'));
   ok('v60.44 16 formes de base absentes de Légendes Arceus, formes de Hisui présentes', LA16.every(id => !inG(String(id), 'la') && !F(id, String(id)).av.includes('la') && inG(id === 550 ? '550-white-striped' : id + '-hisui', 'la')));
   ok('v60.44 talents 35, 312, 313, 314 en français', ref.ab['35'][0] === 'Luminescence' && ref.ab['312'][0] === 'Lévitaboost' && ref.ab['313'][0] === 'Crinière de Feu' && ref.ab['314'][0] === 'Aura Protectrice');
-  ok('v60.44 apply-v34 lance fix-v60-44, qui lance fix-v60-43', /^node\('fix-v60-44\.mjs'\);/m.test(apply) && !/^node\('fix-v60-43\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')));
+  ok('v60.44 apply-v34 lance fix-v60-44 (v60.45 : ou fix-v60-45, qui lance fix-v60-44), qui lance fix-v60-43', (/^node\('fix-v60-44\.mjs'\);/m.test(apply) || /^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8'))) && !/^node\('fix-v60-43\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')));
   ok('v60.44 app.js : Bargantua Motif Blanc = forme de Hisui, forme de base absente remplacée dans la liste', /q\.k === '550-white-striped' \? 'hisui'/.test(app) && /replacedByRegional\(p, gm\.id, gi\)/.test(app));
   ok('v60.44 notes.json : v60.44 présente, note v60.43 conservée', /"v": "v60\.44"/.test(notesj) && /"v": "v60\.43"/.test(notesj));
+}
+
+// ---- v60.45 : présence dans Légendes Z-A / Méga-Dimension, issue du contrôle pokedata lot 2 (build/fix-v60-45.mjs)
+{ const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const notes = (sw.match(/const NOTES = '([^']*)'/) || [])[1] || '';
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  const core = D('core.json'), GI = Object.fromEntries(core.games.map((g, i) => [g.id, i]));
+  const E = Object.fromEntries(core.e.map(e => [e.k, e]));
+  const inG = (k, g) => !!((E[k].gb >> GI[g]) & 1);
+  const F = (id, k) => D('sp/' + id + '.json').f[k];
+  const K11 = { 479: ['479-heat', '479-wash', '479-frost', '479-fan', '479-mow'], 849: ['849-low-key'], 931: ['931-blue-plumage', '931-yellow-plumage', '931-white-plumage'], 978: ['978-droopy', '978-stretchy'] };
+  ok('v60.45 SW : VERSION ≥ v60.45, DATA_VERSION ≥ d90', /VERSION = 'v60\.(4[5-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 90);
+  ok('v60.45 NOTES ≤ 160 caractères', notes.length > 0 && notes.length <= 160, String(notes.length));
+  ok('v60.45 Floette Fleur Éternelle : Z-A + Méga-Dimension, plus X/Y ni Ultra-Soleil/Ultra-Lune', inG('670-eternal', 'za') && inG('670-eternal', 'zadlc') && !inG('670-eternal', 'xy') && !inG('670-eternal', 'usum') && F(670, '670-eternal').av.length === 2 && F(670, '670-eternal').av.includes('za') && F(670, '670-eternal').av.includes('zadlc'));
+  ok('v60.45 11 formes présentes dans Z-A Méga-Dimension, pas dans Z-A (comme leur forme de base)', Object.entries(K11).every(([id, ks]) => ks.every(k => inG(k, 'zadlc') && !inG(k, 'za') && F(+id, k).av.includes('zadlc') && !F(+id, k).av.includes('za'))));
+  ok('v60.45 apply-v34 lance fix-v60-45, qui lance fix-v60-44', /^node\('fix-v60-45\.mjs'\);/m.test(apply) && !/^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')));
+  ok('v60.45 notes.json : v60.45 présente, note v60.44 conservée', /"v": "v60\.45"/.test(notesj) && /"v": "v60\.44"/.test(notesj));
 }
