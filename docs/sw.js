@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.45';
+const VERSION = 'v60.46';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Floette Éternelle : Z-A au lieu de X/Y et USUL ; 11 formes (Motisma, Salarsen, Tapatoès, Nigirigon) en Méga-Dimension. Retéléchargez le pack hors-ligne (d90).';
-const DATA_VERSION = 'd90'; // bump when the schema of data/*.json changes
+const NOTES = 'Magearna Couleur du Passé hors Soleil/Lune et USUL ; 19 espèces et 6 Mégas (transfert seul) hors de Légendes Z-A. Retéléchargez le pack hors-ligne (d91).';
+const DATA_VERSION = 'd91'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';

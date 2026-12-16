@@ -538,7 +538,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   for (const e of core.e) { if (!(e.mb || e.c === 'primal')) continue;
     for (const g of ['xy', 'oras', 'sm', 'usum', 'lgpe', 'za']) { if (!((e.gb >> GI[g]) & 1)) continue; const nm = nameOf(e);
       if (nm && L[nm] && L[nm][g] && L[nm][g].length) n++; else if (!(KNOWN[g] || []).includes(e.k)) (miss[g] ||= []).push(e.k); } }
-  eq('v60.23 chaque Méga / Primo (X / Y, ROSA, SL, USUL, Let’s Go, Z-A) a son objet localisé ou est dans la liste connue', miss, {}); ok('v60.23 formes avec objet localisé', n >= 260, n); // v60.29 : les Méga du DLC ne comptent plus pour le jeu de base Z-A
+  eq('v60.23 chaque Méga / Primo (X / Y, ROSA, SL, USUL, Let’s Go, Z-A) a son objet localisé ou est dans la liste connue', miss, {}); ok('v60.23 formes avec objet localisé', n >= 259, n); // v60.29 : les Méga du DLC ne comptent plus pour le jeu de base Z-A ; v60.46 : Méga-Jungko, Méga-Laggron, Méga-Latias, Méga-Latios ne comptent plus pour Z-A de base (263 → 259)
   { const bad = Object.entries(ms.stones).filter(([k, s]) => !/-primal$/.test(k) && !/[iï]te( [XYZ])?$/.test(s.fr || '')).map(([k, s]) => k + ':' + s.fr); eq('v60.23 noms des Méga-Gemmes en « -ite »', bad, []); }
   eq('v60.23 noms officiels', ['382-primal', '383-primal', '65-mega', '6-mega-x', '150-mega-y', '94-mega', '485-mega', '978-curly-mega'].map(k => (ms.stones[k] || {}).fr),
     ['Gemme Bleue', 'Gemme Rouge', 'Alakazamite', 'Dracaufite X', 'Mewtwoïte Y', 'Ectoplasmite', 'Heatranite', 'Nigirigonite']);
@@ -1288,7 +1288,7 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.43 E[\'133\'] = LAST_RESORT, BODY_SLAM (marque † de l’attaquant, conservée)', JSON.stringify(rm.E['133']) === JSON.stringify(['LAST_RESORT', 'BODY_SLAM']));
   ok('v60.43 Évoli attaquant toujours dans F', rm.F.includes('133'));
   ok('v60.43 rank-max et raid-moves = état d’avant la v60.42 (build/cache/v60-43)', fs.readFileSync(path.join(DOCS, 'data/rank-max.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/rank-max-avant-v60-42.json'), 'utf8') && fs.readFileSync(path.join(DOCS, 'data/raid-moves.json'), 'utf8') === fs.readFileSync(path.join(HERE, 'cache/v60-43/raid-moves-avant-v60-42.json'), 'utf8'));
-  ok('v60.43 apply-v34 lance fix-v60-43 (v60.44 : ou fix-v60-44, qui lance fix-v60-43 lui-même ; v60.45 : ou fix-v60-45, qui lance fix-v60-44) et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', (/^node\('fix-v60-43\.mjs'\);/m.test(apply) || /^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')) || /^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8'))) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
+  ok('v60.43 apply-v34 lance fix-v60-43 (v60.44 : ou fix-v60-44, qui lance fix-v60-43 lui-même ; v60.45 : ou fix-v60-45, qui lance fix-v60-44 ; v60.46 : ou fix-v60-46, qui lance fix-v60-45) et plus fix-v60-42 ; dex-boss-lists sur la sim v60.20', (/^node\('fix-v60-43\.mjs'\);/m.test(apply) || /^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')) || /^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')) || /^node\('fix-v60-46\.mjs'\);/m.test(apply) && /fix-v60-45\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-46.mjs'), 'utf8')) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8'))) && !/^node\('fix-v60-42\.mjs'\);/m.test(apply) && lists.includes('sim-p50-l40-v60.20.json') && !lists.includes('sim-p50-l40-v60.42.json'));
   ok('v60.43 notes.json : v60.43 présente, note v60.42 conservée', /"v": "v60\.43"/.test(notesj) && /"v": "v60\.42"/.test(notesj));
 }
 
@@ -1310,7 +1310,7 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.44 Deoxys Forme Normale absent d’Émeraude, Forme Vitesse présente', !inG('386', 'e') && !F(386, '386').av.includes('e') && inG('386-speed', 'e'));
   ok('v60.44 16 formes de base absentes de Légendes Arceus, formes de Hisui présentes', LA16.every(id => !inG(String(id), 'la') && !F(id, String(id)).av.includes('la') && inG(id === 550 ? '550-white-striped' : id + '-hisui', 'la')));
   ok('v60.44 talents 35, 312, 313, 314 en français', ref.ab['35'][0] === 'Luminescence' && ref.ab['312'][0] === 'Lévitaboost' && ref.ab['313'][0] === 'Crinière de Feu' && ref.ab['314'][0] === 'Aura Protectrice');
-  ok('v60.44 apply-v34 lance fix-v60-44 (v60.45 : ou fix-v60-45, qui lance fix-v60-44), qui lance fix-v60-43', (/^node\('fix-v60-44\.mjs'\);/m.test(apply) || /^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8'))) && !/^node\('fix-v60-43\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')));
+  ok('v60.44 apply-v34 lance fix-v60-44 (v60.45 : ou fix-v60-45, qui lance fix-v60-44 ; v60.46 : ou fix-v60-46, qui lance fix-v60-45), qui lance fix-v60-43', (/^node\('fix-v60-44\.mjs'\);/m.test(apply) || /^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')) || /^node\('fix-v60-46\.mjs'\);/m.test(apply) && /fix-v60-45\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-46.mjs'), 'utf8')) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8'))) && !/^node\('fix-v60-43\.mjs'\);/m.test(apply) && /fix-v60-43\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-44.mjs'), 'utf8')));
   ok('v60.44 app.js : Bargantua Motif Blanc = forme de Hisui, forme de base absente remplacée dans la liste', /q\.k === '550-white-striped' \? 'hisui'/.test(app) && /replacedByRegional\(p, gm\.id, gi\)/.test(app));
   ok('v60.44 notes.json : v60.44 présente, note v60.43 conservée', /"v": "v60\.44"/.test(notesj) && /"v": "v60\.43"/.test(notesj));
 }
@@ -1329,6 +1329,27 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.45 NOTES ≤ 160 caractères', notes.length > 0 && notes.length <= 160, String(notes.length));
   ok('v60.45 Floette Fleur Éternelle : Z-A + Méga-Dimension, plus X/Y ni Ultra-Soleil/Ultra-Lune', inG('670-eternal', 'za') && inG('670-eternal', 'zadlc') && !inG('670-eternal', 'xy') && !inG('670-eternal', 'usum') && F(670, '670-eternal').av.length === 2 && F(670, '670-eternal').av.includes('za') && F(670, '670-eternal').av.includes('zadlc'));
   ok('v60.45 11 formes présentes dans Z-A Méga-Dimension, pas dans Z-A (comme leur forme de base)', Object.entries(K11).every(([id, ks]) => ks.every(k => inG(k, 'zadlc') && !inG(k, 'za') && F(+id, k).av.includes('zadlc') && !F(+id, k).av.includes('za'))));
-  ok('v60.45 apply-v34 lance fix-v60-45, qui lance fix-v60-44', /^node\('fix-v60-45\.mjs'\);/m.test(apply) && !/^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')));
+  ok('v60.45 apply-v34 lance fix-v60-45 (v60.46 : ou fix-v60-46, qui lance fix-v60-45), qui lance fix-v60-44', (/^node\('fix-v60-45\.mjs'\);/m.test(apply) || /^node\('fix-v60-46\.mjs'\);/m.test(apply) && /fix-v60-45\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-46.mjs'), 'utf8'))) && !/^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')));
   ok('v60.45 notes.json : v60.45 présente, note v60.44 conservée', /"v": "v60\.45"/.test(notesj) && /"v": "v60\.44"/.test(notesj));
+}
+
+// ---- v60.46 : présence (Magearna Couleur du Passé ; 19 espèces et 6 Mégas transfert seul en Z-A), issue du contrôle pokedata lot 2b (build/fix-v60-46.mjs)
+{ const sw = fs.readFileSync(path.join(DOCS, 'sw.js'), 'utf8');
+  const notes = (sw.match(/const NOTES = '([^']*)'/) || [])[1] || '';
+  const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
+  const notesj = fs.readFileSync(path.join(DOCS, 'notes.json'), 'utf8');
+  const core = D('core.json'), GI = Object.fromEntries(core.games.map((g, i) => [g.id, i]));
+  const E = Object.fromEntries(core.e.map(e => [e.k, e]));
+  const inG = (k, g) => !!((E[k].gb >> GI[g]) & 1);
+  const F = (id, k) => D('sp/' + id + '.json').f[k];
+  const ZT = [254, 257, 260, 358, 380, 381, 384, 398, 485, 491, 623, 740, 768, 801, 807, 952, 970, 978, 998];
+  const ZM = ['254-mega', '257-mega', '260-mega', '380-mega', '381-mega', '384-mega'];
+  ok('v60.46 SW : VERSION ≥ v60.46, DATA_VERSION ≥ d91', /VERSION = 'v60\.(4[6-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 91);
+  ok('v60.46 NOTES ≤ 160 caractères', notes.length > 0 && notes.length <= 160, String(notes.length));
+  ok('v60.46 Magearna Couleur du Passé : plus dans Soleil/Lune ni Ultra-Soleil/Ultra-Lune', !inG('801-original', 'sm') && !inG('801-original', 'usum') && !F(801, '801-original').av.includes('sm') && !F(801, '801-original').av.includes('usum'));
+  ok('v60.46 19 espèces transfert seul : Z-A de base retiré, Méga-Dimension gardé', ZT.every(id => !inG(String(id), 'za') && inG(String(id), 'zadlc') && !F(id, String(id)).av.includes('za') && F(id, String(id)).av.includes('zadlc')));
+  ok('v60.46 6 Mégas (Jungko, Braségali, Laggron, Latias, Latios, Rayquaza) : Z-A de base retiré, Méga-Dimension gardé', ZM.every(k => !inG(k, 'za') && inG(k, 'zadlc')));
+  ok('v60.46 variantes femelles de Braségali et Étouraptor : Z-A de base retiré (fe.gb)', [257, 398].every(id => E[String(id)].fe && !((E[String(id)].fe.gb >> GI.za) & 1)));
+  ok('v60.46 apply-v34 lance fix-v60-46, qui lance fix-v60-45', /^node\('fix-v60-46\.mjs'\);/m.test(apply) && !/^node\('fix-v60-45\.mjs'\);/m.test(apply) && /fix-v60-45\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-46.mjs'), 'utf8')));
+  ok('v60.46 notes.json : v60.46 présente, note v60.45 conservée', /"v": "v60\.46"/.test(notesj) && /"v": "v60\.45"/.test(notesj));
 }

@@ -169,9 +169,9 @@ En-tête de chaque fiche : nom français, puis genus · nom anglais, puis nom ja
 - **Hors-ligne** : `packDone2` contient la DATA_VERSION téléchargée (le service worker la renvoie avec sa version) ; après un changement de DATA_VERSION, le bouton de téléchargement revient.
 - **Lieux** : sans lieu Poképédia pour un jeu récent, la fiche affiche « Faire évoluer … », « Méga-Évolution de … » ou « Lieu non renseigné pour ce jeu ».
 
-## Journal des versions (v35–v60.45)
+## Journal des versions (v35–v60.46)
 
-Les versions v21 à v34 sont détaillées ci-dessus. Ce journal les prolonge jusqu’à la v60.45, **une ligne par version**, en regroupant seulement les petites mises à jour GO successives. Rien n’est inventé : chaque ligne s’appuie sur `docs/notes.json`, les NOTES de `docs/sw.js` ou un message de commit. Les dates sont celles des notes de version, ou la date du commit de publication.
+Les versions v21 à v34 sont détaillées ci-dessus. Ce journal les prolonge jusqu’à la v60.46, **une ligne par version**, en regroupant seulement les petites mises à jour GO successives. Rien n’est inventé : chaque ligne s’appuie sur `docs/notes.json`, les NOTES de `docs/sw.js` ou un message de commit. Les dates sont celles des notes de version, ou la date du commit de publication.
 
 L’historique git de ce dépôt commence à la v46 (`981e83c`) : les **v35–v45** n’ont pas de commit conservé ici et s’appuient uniquement sur `notes.json`. Les **v60.8–v60.15** n’ont pas d’entrée dans `notes.json` ; le résumé vient des NOTES de `sw.js` et des commits. Un commit intitulé « v60.13 » (correctif du script de planning des boss, `6296364`) n’a pas créé de `VERSION` d’appli (`sw.js` est resté en v60.12).
 
@@ -206,7 +206,7 @@ L’historique git de ce dépôt commence à la v46 (`981e83c`) : les **v35–v4
 - **v58** (28/10) — Movesets recommandés en raid et Combats Max sur la fiche GO.
 - **v59** (28/10) — Écran « Classements » dans le menu ☰ (PvP, raids, Combats Max).
 
-### v60–v60.45 (29 octobre – 15 décembre 2026)
+### v60–v60.46 (29 octobre – 16 décembre 2026)
 
 - **v60** (29/10) — Onglet Team GO Rocket dans les classements ; encadré PC à la capture en raid.
 - **v60.1** (29/10) — Dans les classements, les boss en cours et à venir sont mis en avant ; calendrier des boss.
@@ -244,8 +244,9 @@ L’historique git de ce dépôt commence à la v46 (`981e83c`) : les **v35–v4
 - **v60.43** (14/12) — Évoli Dynamax sort du classement des Combats Max : boss 2★ (1★ selon une source), donc hors classement comme les autres 1★ et 2★ (d88).
 - **v60.44** (15/12) — Corrections simples issues du contrôle face à pokedata : Hexagel (Attaque / Défense en générations V-VI), Smogo et Smogogo (pas de talent caché en générations V-VII), Deoxys Forme Normale absent d’Émeraude, 16 formes de base absentes de Légendes Arceus, noms FR des talents 35 et 312-314 (d89).
 - **v60.45** (15/12) — Floette Fleur Éternelle présente dans Légendes Z-A (plus dans X/Y ni Ultra-Soleil/Ultra-Lune) ; 11 formes de Motisma, Salarsen, Tapatoès et Nigirigon ajoutées à Z-A Méga-Dimension (d90).
+- **v60.46** (16/12) — Magearna Couleur du Passé retirée de Soleil/Lune et Ultra-Soleil/Ultra-Lune (obtenable seulement par Pokémon HOME) ; 19 espèces obtenables dans Légendes Z-A de base seulement par transfert ou échange, et 6 de leurs Mégas, retirées de Légendes Z-A et gardées en Z-A Méga-Dimension (d91).
 
-Les versions v60.22 à v60.45 conservent ci-dessous leur notice détaillée, dans l’ordre chronologique.
+Les versions v60.22 à v60.46 conservent ci-dessous leur notice détaillée, dans l’ordre chronologique.
 
 ## v60.22 : lieux et textes des anciens jeux
 - **Où le trouver (Gén. I à VII, RF/VF Switch)** : `build/fix-v60-22.mjs` (lancé par `apply-v34.mjs`, idempotent) complète les fiches de jeu qui n’avaient ni rencontre PokéAPI ni donnée Poképédia : lieux des modules Poképédia `Module:Localisations/Données/Pokémon <jeu>` (niveau, taux, version, renforts SOS, précisions), sinon méthode de la sous-page `/Indisponibles` (« Faire évoluer … », « Échange », « À transférer par la Banque Pokémon », Poké Fret, Bloc Temporel, Pokéwalker…). Jeux ajoutés : Rouge / Bleu, Jaune, Or / Argent, Cristal, X / Y, ROSA, Soleil / Lune, USUL ; Pokémon « Hors dex » de tous ces jeux et des jeux GBA / DS (que `fix-v42.mjs` ne couvrait pas). RF/VF Switch reprend les lignes RF/VF sans ce qui demande une GBA (échanges avec Rubis / Saphir / Émeraude, Colosseum, événements). Les rencontres PokéAPI existantes priment ; les glitchs (« Bug du Croupier ») sont exclus. Cache des modules : `build/cache/v42/` (versionné, téléchargé une seule fois).
@@ -417,3 +418,12 @@ Rencontres détaillées des jeux Switch via Poképédia (v32) ; anciens jeux : r
 - **Compteur de collection** (vue Formes) : Z-A 354 → 355 (+1, Floette Fleur Éternelle) ; Z-A Méga-Dimension 167 → 178 (+11) ; X/Y 780 → 779 et Ultra-Soleil/Ultra-Lune 884 → 883 (-1 chacun). Vue sans formes : inchangée (232 en Z-A, 132 en Méga-Dimension).
 - **Reconstruction** : `build/fix-v60-45.mjs`, idempotent, est lancé par `apply-v34.mjs` à la place de `fix-v60-44.mjs` ; il lance lui-même `fix-v60-44.mjs` (donc `fix-v60-43.mjs`).
 - **Données** : `DATA_VERSION` passe à `d90`. Contrôles ciblés : `build/check-v60-45.mjs`.
+
+## v60.46 : Magearna Couleur du Passé et espèces transfert seul en Légendes Z-A
+
+- **Motif** : le contrôle du 16/12/2026 (lot 2b : formes jeu par jeu comparées à `obtainable` de pokedata, branche `apercu-ctrl-2b`) a relevé Magearna Couleur du Passé, marquée présente dans Soleil/Lune et Ultra-Soleil/Ultra-Lune alors qu’elle n’y est obtenable que par Pokémon HOME (Bulbapedia), et 19 espèces marquées dans Légendes Z-A de base alors qu’elles n’y sont obtenables que par transfert ou échange (HOME, version 2.0.0+), hors du Pokédex de Lumiose. Ces 19 espèces sont dans le Pokédex Méga-Dimension, où elles se capturent. Ailleurs dans l’appli, une espèce hors dex obtenable seulement par transfert n’est pas marquée présente (listes « Hors dex » d’Écarlate/Violet et d’Épée/Bouclier), et la v60.45 a suivi la même règle pour Motisma, Salarsen et Tapatoès.
+- **Données** : Magearna Couleur du Passé (801-original) : Soleil/Lune et Ultra-Soleil/Ultra-Lune retirés de `f.av`. Jungko, Braségali, Laggron, Éoko, Latias, Latios, Rayquaza, Étouraptor, Heatran, Darkrai, Golemastoc, Crabominable, Sarmuraï, Magearna, Zeraora, Scovilain, Floréclat, Nigirigon et Glaivodo (254, 257, 260, 358, 380, 381, 384, 398, 485, 491, 623, 740, 768, 801, 807, 952, 970, 978, 998) : « za » retiré de `f.av`, « zadlc » gardé. Méga-Jungko, Méga-Braségali, Méga-Laggron, Méga-Latias, Méga-Latios et Méga-Rayquaza : « za » retiré, comme les autres Mégas de ces espèces (Méga-Dimension seulement). Variantes femelles d’apparence de Braségali et Étouraptor (`core.e.fe.gb`) : « za » retiré aussi. Les autres formes de ces espèces n’avaient pas « za ». `core.e.gb` est réaligné sur `f.av` ; `loc-index.json` est régénéré. Lieux des fiches : seul celui de Zeraora (807) change, « Extra Illumis — Rencontre · Niv. 85 · unique », déplacé de `pl.za` vers `pl.zadlc` comme les lieux Méga-Dimension des autres espèces de la liste ; il figure dans `loc-index.json` sous Méga-Dimension.
+- **Mégas Z-A** : `docs/app.js` n’est pas modifié. Légendes Z-A et Méga-Dimension partagent la même sauvegarde : une Méga gardée en Méga-Dimension reste suivie (Méga = base capturée et gemme obtenue, transfert HOME automatique si la gemme est cochée) et reste dans le Méga-Dex Z-A.
+- **Compteur de collection** : Z-A et Méga-Dimension inchangés (vue sans formes 232 et 132 ; vue Formes 355 et 178), car les 19 espèces ne figurent pas dans le Pokédex de Lumiose et n’y étaient donc pas comptées. Méga-Dex Z-A inchangé. Vue Formes : Soleil/Lune 852 → 851, Ultra-Soleil/Ultra-Lune 883 → 882 (Magearna Couleur du Passé) ; vue sans formes inchangée.
+- **Reconstruction** : `build/fix-v60-46.mjs`, idempotent, est lancé par `apply-v34.mjs` à la place de `fix-v60-45.mjs` ; il lance lui-même `fix-v60-45.mjs` (donc `fix-v60-44.mjs` et `fix-v60-43.mjs`).
+- **Données** : `DATA_VERSION` passe à `d91`. Contrôles ciblés : `build/check-v60-46.mjs`.

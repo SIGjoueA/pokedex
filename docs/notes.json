@@ -1,5 +1,14 @@
 [
  {
+  "v": "v60.46",
+  "d": "2026-12-16",
+  "l": [
+   "Magearna Couleur du Passé n’est plus indiquée dans Soleil/Lune ni Ultra-Soleil/Ultra-Lune : elle y figurait dans les données, mais n’est obtenable que par Pokémon HOME.",
+   "19 espèces (Jungko, Braségali, Laggron, Éoko, Latias, Latios, Rayquaza, Étouraptor, Heatran, Darkrai, Golemastoc, Crabominable, Sarmuraï, Magearna, Zeraora, Scovilain, Floréclat, Nigirigon, Glaivodo) ne sont plus indiquées dans Légendes Z-A : dans le jeu de base, elles ne s’obtiennent que par transfert ou échange. Elles restent indiquées dans Z-A Méga-Dimension, où elles se capturent. Même chose pour Méga-Jungko, Méga-Braségali, Méga-Laggron, Méga-Latias, Méga-Latios et Méga-Rayquaza.",
+   "DATA_VERSION passe à d91 : retéléchargez le pack hors-ligne."
+  ]
+ },
+ {
   "v": "v60.45",
   "d": "2026-12-15",
   "l": [

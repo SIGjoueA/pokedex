@@ -44,4 +44,5 @@ node('fix-v60-41.mjs');      // v60.41: Méga-Mélodelfe attaquant des raids GO 
 // fix-v60-42.mjs n’est plus lancé (v60.43) : il remettrait Évoli (133) comme boss 3★ des Combats Max.
 // fix-v60-43.mjs n’est plus lancé directement (v60.44) : fix-v60-44.mjs le lance lui-même, la v60.43 reste donc appliquée.
 // fix-v60-44.mjs n’est plus lancé directement (v60.45) : fix-v60-45.mjs le lance lui-même, la v60.44 (et la v60.43) restent donc appliquées.
-node('fix-v60-45.mjs');      // v60.45: présence dans Légendes Z-A / Méga-Dimension (Floette Fleur Éternelle ; 11 formes de Motisma, Salarsen, Tapatoès, Nigirigon)
+// fix-v60-45.mjs n’est plus lancé directement (v60.46) : fix-v60-46.mjs le lance lui-même, la v60.45 (et la v60.44, v60.43) restent donc appliquées.
+node('fix-v60-46.mjs');      // v60.46: présence (Magearna Couleur du Passé hors SL/USUL ; 19 espèces et 6 Mégas transfert seul hors de Z-A de base)
