@@ -1,0 +1,2434 @@
+# Contrôle Pokédex ↔ pokedata — lot 3 (évolutions)
+
+Généré par `node build/compare-pokedata-3.mjs` (lecture seule).
+
+- pokedata : **2026.12.16.1** (schéma 1.12.0)
+- Arêtes d'évolution : Pokédex 545, pokedata 597, communes 542
+- Comparaisons arête × jeu (méthode) : 7088 ; comparaisons GO : 513
+
+## Arêtes présentes d’un seul côté
+
+- Pokédex seul : 665>666, 744>745-dusk, 710>711-small
+- pokedata seul : 412-sandy>414-sandy, 412-trash>414-trash, 664-archipelago>665-archipelago, 664-continental>665-continental, 664-elegant>665-elegant, 664-fancy>665-fancy, 664-garden>665-garden, 664-high-plains>665-high-plains, 664-jungle>665-jungle, 664-marine>665-marine, 664-meadow>665-meadow, 664-modern>665-modern, 664-monsoon>665-monsoon, 664-ocean>665-ocean, 664-poke-ball>665-poke-ball, 664-polar>665-polar, 664-river>665-river, 664-sandstorm>665-sandstorm, 664-savanna>665-savanna, 664-sun>665-sun, 664-tundra>665-tundra, 665>666-icy-snow, 665-archipelago>666-archipelago, 665-continental>666-continental, 665-elegant>666-elegant, 665-fancy>666-fancy, 665-garden>666-garden, 665-high-plains>666-high-plains, 665-jungle>666-jungle, 665-marine>666-marine, 665-meadow>666, 665-modern>666-modern, 665-monsoon>666-monsoon, 665-ocean>666-ocean, 665-poke-ball>666-poke-ball, 665-polar>666-polar, 665-river>666-river, 665-sandstorm>666-sandstorm, 665-savanna>666-savanna, 665-sun>666-sun, 665-tundra>666-tundra, 744-own-tempo>745-dusk, 854-antique>855-antique, 868>869-caramel-swirl-strawberry-sweet, 868>869-lemon-cream-strawberry-sweet, 868>869-matcha-cream-strawberry-sweet, 868>869-mint-cream-strawberry-sweet, 868>869-rainbow-swirl-strawberry-sweet, 868>869-ruby-cream-strawberry-sweet, 868>869-ruby-swirl-strawberry-sweet, 868>869-salted-cream-strawberry-sweet, 999-roaming>1000, 420>421-sunshine, 718>718-complete, 718-10>718
+
+## Écarts relevés
+
+| Type | Nb |
+|---|---|
+| presence-pokedex-seul | 2247 |
+| methode | 84 |
+| presence-pokedata-seul | 11 |
+
+- presence-pokedex-seul : Bulbizarre (1) → Herbizarre (2) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Herbizarre (2) → Florizarre (3) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Salamèche (4) → Reptincel (5) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Reptincel (5) → Dracaufeu (6) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Carapuce (7) → Carabaffe (8) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Carabaffe (8) → Tortank (9) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Chenipan (10) → Chrysacier (11) @zadlc — Pokédex : Niv. 7
+- presence-pokedex-seul : Chenipan (10) → Chrysacier (11) @za — Pokédex : Niv. 7
+- presence-pokedex-seul : Chenipan (10) → Chrysacier (11) @svdisk — Pokédex : Niv. 7
+- presence-pokedex-seul : Chenipan (10) → Chrysacier (11) @svmask — Pokédex : Niv. 7
+- presence-pokedex-seul : Chenipan (10) → Chrysacier (11) @sv — Pokédex : Niv. 7
+- presence-pokedex-seul : Chenipan (10) → Chrysacier (11) @la — Pokédex : Niv. 7
+- presence-pokedex-seul : Chrysacier (11) → Papilusion (12) @zadlc — Pokédex : Niv. 10
+- presence-pokedex-seul : Chrysacier (11) → Papilusion (12) @za — Pokédex : Niv. 10
+- presence-pokedex-seul : Chrysacier (11) → Papilusion (12) @svdisk — Pokédex : Niv. 10
+- presence-pokedex-seul : Chrysacier (11) → Papilusion (12) @svmask — Pokédex : Niv. 10
+- presence-pokedex-seul : Chrysacier (11) → Papilusion (12) @sv — Pokédex : Niv. 10
+- presence-pokedex-seul : Chrysacier (11) → Papilusion (12) @la — Pokédex : Niv. 10
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @svdisk — Pokédex : Niv. 7
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @svmask — Pokédex : Niv. 7
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @sv — Pokédex : Niv. 7
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @la — Pokédex : Niv. 7
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @swcrown — Pokédex : Niv. 7
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @swisle — Pokédex : Niv. 7
+- presence-pokedex-seul : Aspicot (13) → Coconfort (14) @sw — Pokédex : Niv. 7
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @svdisk — Pokédex : Niv. 10
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @svmask — Pokédex : Niv. 10
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @sv — Pokédex : Niv. 10
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @la — Pokédex : Niv. 10
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @swcrown — Pokédex : Niv. 10
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @swisle — Pokédex : Niv. 10
+- presence-pokedex-seul : Coconfort (14) → Dardargnan (15) @sw — Pokédex : Niv. 10
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @svdisk — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @svmask — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @sv — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucool (16) → Roucoups (17) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @svdisk — Pokédex : Niv. 36
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @svmask — Pokédex : Niv. 36
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @sv — Pokédex : Niv. 36
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Roucoups (17) → Roucarnage (18) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @swcrown — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @swisle — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata (19) → Rattatac (20) @sw — Pokédex : Niv. 20
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @zadlc — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @za — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @svdisk — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @svmask — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @sv — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @la — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @swcrown — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @swisle — Pokédex : Niv. 20, de nuit
+- presence-pokedex-seul : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @sw — Pokédex : Niv. 20, de nuit
+- methode : Rattata d’Alola (19-alola) → Rattatac d’Alola (20-alola) @lgpe — moment Pokédex night / pokedata — || Pokédex : Niv. 20, de nuit || pokedata : level-up 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @swcrown — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @swisle — Pokédex : Niv. 20
+- presence-pokedex-seul : Piafabec (21) → Rapasdepic (22) @sw — Pokédex : Niv. 20
+- presence-pokedex-seul : Abo (23) → Arbok (24) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Abo (23) → Arbok (24) @swcrown — Pokédex : Niv. 22
+- presence-pokedex-seul : Abo (23) → Arbok (24) @swisle — Pokédex : Niv. 22
+- presence-pokedex-seul : Abo (23) → Arbok (24) @sw — Pokédex : Niv. 22
+- presence-pokedex-seul : Pichu (172) → Pikachu (25) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- methode : Pichu (172) → Pikachu (25) @c — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 220) || pokedata : level-up
+- methode : Pichu (172) → Pikachu (25) @gs — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 220) || pokedata : level-up
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @zadlc — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @za — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @svdisk — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @svmask — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @sv — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @la — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @swcrown — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @swisle — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @sw — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Pikachu (25) → Raichu d’Alola (26-alola) @lgpe — Pokédex : Utiliser Pierre Foudre, à Alola
+- presence-pokedex-seul : Sabelette (27) → Sablaireau (28) @zadlc — Pokédex : Niv. 22
+- presence-pokedex-seul : Sabelette (27) → Sablaireau (28) @za — Pokédex : Niv. 22
+- presence-pokedex-seul : Sabelette (27) → Sablaireau (28) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Sabelette d’Alola (27-alola) → Sablaireau d’Alola (28-alola) @zadlc — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Sabelette d’Alola (27-alola) → Sablaireau d’Alola (28-alola) @za — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Sabelette d’Alola (27-alola) → Sablaireau d’Alola (28-alola) @la — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Nidoran♀ (29) → Nidorina (30) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♀ (29) → Nidorina (30) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♀ (29) → Nidorina (30) @svdisk — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♀ (29) → Nidorina (30) @svmask — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♀ (29) → Nidorina (30) @sv — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♀ (29) → Nidorina (30) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidorina (30) → Nidoqueen (31) @zadlc — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorina (30) → Nidoqueen (31) @za — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorina (30) → Nidoqueen (31) @svdisk — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorina (30) → Nidoqueen (31) @svmask — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorina (30) → Nidoqueen (31) @sv — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorina (30) → Nidoqueen (31) @la — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidoran♂ (32) → Nidorino (33) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♂ (32) → Nidorino (33) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♂ (32) → Nidorino (33) @svdisk — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♂ (32) → Nidorino (33) @svmask — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♂ (32) → Nidorino (33) @sv — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidoran♂ (32) → Nidorino (33) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Nidorino (33) → Nidoking (34) @zadlc — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorino (33) → Nidoking (34) @za — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorino (33) → Nidoking (34) @svdisk — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorino (33) → Nidoking (34) @svmask — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorino (33) → Nidoking (34) @sv — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nidorino (33) → Nidoking (34) @la — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Mélo (173) → Mélofée (35) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- methode : Mélo (173) → Mélofée (35) @c — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- methode : Mélo (173) → Mélofée (35) @gs — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- presence-pokedex-seul : Goupix (37) → Feunard (38) @zadlc — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Goupix (37) → Feunard (38) @za — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Goupix d’Alola (37-alola) → Feunard d’Alola (38-alola) @zadlc — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Goupix d’Alola (37-alola) → Feunard d’Alola (38-alola) @za — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Toudoudou (174) → Rondoudou (39) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Toudoudou (174) → Rondoudou (39) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- methode : Toudoudou (174) → Rondoudou (39) @c — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- methode : Toudoudou (174) → Rondoudou (39) @gs — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- presence-pokedex-seul : Rondoudou (39) → Grodoudou (40) @la — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Nosferapti (41) → Nosferalto (42) @svdisk — Pokédex : Niv. 22
+- presence-pokedex-seul : Nosferapti (41) → Nosferalto (42) @svmask — Pokédex : Niv. 22
+- presence-pokedex-seul : Nosferapti (41) → Nosferalto (42) @sv — Pokédex : Niv. 22
+- presence-pokedex-seul : Nosferalto (42) → Nostenfer (169) @svdisk — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Nosferalto (42) → Nostenfer (169) @svmask — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Nosferalto (42) → Nostenfer (169) @sv — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Nosferalto (42) → Nostenfer (169) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- methode : Nosferalto (42) → Nostenfer (169) @c — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- methode : Nosferalto (42) → Nostenfer (169) @gs — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- presence-pokedex-seul : Mystherbe (43) → Ortide (44) @zadlc — Pokédex : Niv. 21
+- presence-pokedex-seul : Mystherbe (43) → Ortide (44) @za — Pokédex : Niv. 21
+- presence-pokedex-seul : Mystherbe (43) → Ortide (44) @la — Pokédex : Niv. 21
+- presence-pokedex-seul : Ortide (44) → Rafflesia (45) @zadlc — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Ortide (44) → Rafflesia (45) @za — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Ortide (44) → Rafflesia (45) @la — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Ortide (44) → Joliflor (182) @zadlc — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Ortide (44) → Joliflor (182) @za — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Ortide (44) → Joliflor (182) @la — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Ortide (44) → Joliflor (182) @lgpe — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Paras (46) → Parasect (47) @zadlc — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @za — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @svdisk — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @svmask — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @sv — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @swcrown — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @swisle — Pokédex : Niv. 24
+- presence-pokedex-seul : Paras (46) → Parasect (47) @sw — Pokédex : Niv. 24
+- presence-pokedex-seul : Mimitoss (48) → Aéromite (49) @zadlc — Pokédex : Niv. 31
+- presence-pokedex-seul : Mimitoss (48) → Aéromite (49) @za — Pokédex : Niv. 31
+- presence-pokedex-seul : Mimitoss (48) → Aéromite (49) @la — Pokédex : Niv. 31
+- presence-pokedex-seul : Mimitoss (48) → Aéromite (49) @swcrown — Pokédex : Niv. 31
+- presence-pokedex-seul : Mimitoss (48) → Aéromite (49) @swisle — Pokédex : Niv. 31
+- presence-pokedex-seul : Mimitoss (48) → Aéromite (49) @sw — Pokédex : Niv. 31
+- presence-pokedex-seul : Taupiqueur (50) → Triopikeur (51) @zadlc — Pokédex : Niv. 26
+- presence-pokedex-seul : Taupiqueur (50) → Triopikeur (51) @za — Pokédex : Niv. 26
+- presence-pokedex-seul : Taupiqueur (50) → Triopikeur (51) @la — Pokédex : Niv. 26
+- presence-pokedex-seul : Taupiqueur d’Alola (50-alola) → Triopikeur d’Alola (51-alola) @zadlc — Pokédex : Niv. 26
+- presence-pokedex-seul : Taupiqueur d’Alola (50-alola) → Triopikeur d’Alola (51-alola) @za — Pokédex : Niv. 26
+- presence-pokedex-seul : Taupiqueur d’Alola (50-alola) → Triopikeur d’Alola (51-alola) @la — Pokédex : Niv. 26
+- presence-pokedex-seul : Miaouss (52) → Persian (53) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Miaouss d’Alola (52-alola) → Persian d’Alola (53-alola) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- methode : Miaouss d’Alola (52-alola) → Persian d’Alola (53-alola) @lgpe — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up 28
+- presence-pokedex-seul : Miaouss de Galar (52-galar) → Berserkatt (863) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Psykokwak (54) → Akwakwak (55) @zadlc — Pokédex : Niv. 33
+- presence-pokedex-seul : Psykokwak (54) → Akwakwak (55) @za — Pokédex : Niv. 33
+- presence-pokedex-seul : Férosinge (56) → Colossinge (57) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Férosinge (56) → Colossinge (57) @swcrown — Pokédex : Niv. 28
+- presence-pokedex-seul : Férosinge (56) → Colossinge (57) @swisle — Pokédex : Niv. 28
+- presence-pokedex-seul : Férosinge (56) → Colossinge (57) @sw — Pokédex : Niv. 28
+- methode : Colossinge (57) → Courrousinge (979) @zadlc — objet Pokédex poing de colere 20 fois / pokedata — || Pokédex : Utiliser Poing de Colère 20 fois || pokedata : other {"times":20,"use_move":20}
+- methode : Colossinge (57) → Courrousinge (979) @za — objet Pokédex poing de colere 20 fois / pokedata — || Pokédex : Utiliser Poing de Colère 20 fois || pokedata : other {"times":20,"use_move":20}
+- methode : Colossinge (57) → Courrousinge (979) @svdisk — objet Pokédex poing de colere 20 fois / pokedata — || Pokédex : Utiliser Poing de Colère 20 fois || pokedata : other {"times":20,"use_move":20}
+- methode : Colossinge (57) → Courrousinge (979) @svmask — objet Pokédex poing de colere 20 fois / pokedata — || Pokédex : Utiliser Poing de Colère 20 fois || pokedata : other {"times":20,"use_move":20}
+- methode : Colossinge (57) → Courrousinge (979) @sv — objet Pokédex poing de colere 20 fois / pokedata — || Pokédex : Utiliser Poing de Colère 20 fois || pokedata : other {"times":20,"use_move":20}
+- presence-pokedex-seul : Caninos (58) → Arcanin (59) @zadlc — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Caninos (58) → Arcanin (59) @za — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Caninos (58) → Arcanin (59) @la — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Caninos de Hisui (58-hisui) → Arcanin de Hisui (59-hisui) @zadlc — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Caninos de Hisui (58-hisui) → Arcanin de Hisui (59-hisui) @za — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Ptitard (60) → Têtarte (61) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Ptitard (60) → Têtarte (61) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Ptitard (60) → Têtarte (61) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Têtarte (61) → Tartard (62) @zadlc — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Têtarte (61) → Tartard (62) @za — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Têtarte (61) → Tartard (62) @la — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Têtarte (61) → Tarpaud (186) @zadlc — Pokédex : Échange, en tenant Roche Royale
+- presence-pokedex-seul : Têtarte (61) → Tarpaud (186) @za — Pokédex : Échange, en tenant Roche Royale
+- presence-pokedex-seul : Têtarte (61) → Tarpaud (186) @la — Pokédex : Échange, en tenant Roche Royale
+- presence-pokedex-seul : Têtarte (61) → Tarpaud (186) @lgpe — Pokédex : Échange, en tenant Roche Royale
+- methode : Têtarte (61) → Tarpaud (186) @c — objet tenu Pokédex roche royale / pokedata — || Pokédex : Échange, en tenant Roche Royale || pokedata : trade
+- methode : Têtarte (61) → Tarpaud (186) @gs — objet tenu Pokédex roche royale / pokedata — || Pokédex : Échange, en tenant Roche Royale || pokedata : trade
+- presence-pokedex-seul : Abra (63) → Kadabra (64) @svdisk — Pokédex : Niv. 16
+- presence-pokedex-seul : Abra (63) → Kadabra (64) @svmask — Pokédex : Niv. 16
+- presence-pokedex-seul : Abra (63) → Kadabra (64) @sv — Pokédex : Niv. 16
+- presence-pokedex-seul : Kadabra (64) → Alakazam (65) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Kadabra (64) → Alakazam (65) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Kadabra (64) → Alakazam (65) @sv — Pokédex : Échange
+- methode : Kadabra (64) → Alakazam (65) @la — objet Pokédex — / pokedata fil de liaison || Pokédex : Échange || pokedata : trade | use-item Fil de Liaison
+- presence-pokedex-seul : Machoc (66) → Machopeur (67) @svdisk — Pokédex : Niv. 28
+- presence-pokedex-seul : Machoc (66) → Machopeur (67) @svmask — Pokédex : Niv. 28
+- presence-pokedex-seul : Machoc (66) → Machopeur (67) @sv — Pokédex : Niv. 28
+- presence-pokedex-seul : Machopeur (67) → Mackogneur (68) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Machopeur (67) → Mackogneur (68) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Machopeur (67) → Mackogneur (68) @sv — Pokédex : Échange
+- methode : Machopeur (67) → Mackogneur (68) @la — objet Pokédex — / pokedata fil de liaison || Pokédex : Échange || pokedata : trade | use-item Fil de Liaison
+- presence-pokedex-seul : Chétiflor (69) → Boustiflor (70) @la — Pokédex : Niv. 21
+- presence-pokedex-seul : Chétiflor (69) → Boustiflor (70) @swcrown — Pokédex : Niv. 21
+- presence-pokedex-seul : Chétiflor (69) → Boustiflor (70) @swisle — Pokédex : Niv. 21
+- presence-pokedex-seul : Chétiflor (69) → Boustiflor (70) @sw — Pokédex : Niv. 21
+- presence-pokedex-seul : Boustiflor (70) → Empiflor (71) @la — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Boustiflor (70) → Empiflor (71) @swcrown — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Boustiflor (70) → Empiflor (71) @swisle — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Boustiflor (70) → Empiflor (71) @sw — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Tentacool (72) → Tentacruel (73) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Tentacool (72) → Tentacruel (73) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Racaillou (74) → Gravalanch (75) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou (74) → Gravalanch (75) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou (74) → Gravalanch (75) @swcrown — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou (74) → Gravalanch (75) @swisle — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou (74) → Gravalanch (75) @sw — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou d’Alola (74-alola) → Gravalanch d’Alola (75-alola) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou d’Alola (74-alola) → Gravalanch d’Alola (75-alola) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou d’Alola (74-alola) → Gravalanch d’Alola (75-alola) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou d’Alola (74-alola) → Gravalanch d’Alola (75-alola) @swcrown — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou d’Alola (74-alola) → Gravalanch d’Alola (75-alola) @swisle — Pokédex : Niv. 25
+- presence-pokedex-seul : Racaillou d’Alola (74-alola) → Gravalanch d’Alola (75-alola) @sw — Pokédex : Niv. 25
+- presence-pokedex-seul : Gravalanch (75) → Grolem (76) @zadlc — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch (75) → Grolem (76) @za — Pokédex : Échange
+- methode : Gravalanch (75) → Grolem (76) @la — objet Pokédex — / pokedata fil de liaison || Pokédex : Échange || pokedata : trade | use-item Fil de Liaison
+- presence-pokedex-seul : Gravalanch (75) → Grolem (76) @swcrown — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch (75) → Grolem (76) @swisle — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch (75) → Grolem (76) @sw — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch d’Alola (75-alola) → Grolem d’Alola (76-alola) @zadlc — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch d’Alola (75-alola) → Grolem d’Alola (76-alola) @za — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch d’Alola (75-alola) → Grolem d’Alola (76-alola) @la — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch d’Alola (75-alola) → Grolem d’Alola (76-alola) @swcrown — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch d’Alola (75-alola) → Grolem d’Alola (76-alola) @swisle — Pokédex : Échange
+- presence-pokedex-seul : Gravalanch d’Alola (75-alola) → Grolem d’Alola (76-alola) @sw — Pokédex : Échange
+- presence-pokedex-seul : Ponyta (77) → Galopa (78) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta (77) → Galopa (78) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta (77) → Galopa (78) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta (77) → Galopa (78) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta (77) → Galopa (78) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta de Galar (77-galar) → Galopa de Galar (78-galar) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta de Galar (77-galar) → Galopa de Galar (78-galar) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta de Galar (77-galar) → Galopa de Galar (78-galar) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta de Galar (77-galar) → Galopa de Galar (78-galar) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta de Galar (77-galar) → Galopa de Galar (78-galar) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Ponyta de Galar (77-galar) → Galopa de Galar (78-galar) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramoloss (79) → Flagadoss (80) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Ramoloss de Galar (79-galar) → Flagadoss de Galar (80-galar) @la — Pokédex : Utiliser Bracelet Galanoa
+- presence-pokedata-seul : Ramoloss de Galar (79-galar) → Flagadoss de Galar (80-galar) @sw — pokedata : use-item Bracelet Galanoa
+- presence-pokedex-seul : Ramoloss (79) → Roigada (199) @la — Pokédex : Échange, en tenant Roche Royale
+- presence-pokedex-seul : Ramoloss (79) → Roigada (199) @lgpe — Pokédex : Échange, en tenant Roche Royale
+- methode : Ramoloss (79) → Roigada (199) @c — objet tenu Pokédex roche royale / pokedata — || Pokédex : Échange, en tenant Roche Royale || pokedata : trade
+- methode : Ramoloss (79) → Roigada (199) @gs — objet tenu Pokédex roche royale / pokedata — || Pokédex : Échange, en tenant Roche Royale || pokedata : trade
+- presence-pokedex-seul : Ramoloss de Galar (79-galar) → Roigada de Galar (199-galar) @la — Pokédex : Utiliser Couronne Galanoa
+- presence-pokedata-seul : Ramoloss de Galar (79-galar) → Roigada de Galar (199-galar) @sw — pokedata : use-item Couronne Galanoa
+- presence-pokedex-seul : Magnéti (81) → Magnéton (82) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Magnéti (81) → Magnéton (82) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Magnéton (82) → Magnézone (462) @zadlc — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Magnéton (82) → Magnézone (462) @za — Pokédex : Utiliser Pierre Foudre
+- methode : Magnéton (82) → Magnézone (462) @bdsp — objet Pokédex — / pokedata pierre foudre || Pokédex : Montée de niveau à : Mont Couronné || pokedata : use-item Pierre Foudre | level-up {"location":"magnetic-field"}
+- presence-pokedex-seul : Magnéton (82) → Magnézone (462) @lgpe — Pokédex : Montée de niveau à : Mont Ardent | Montée de niveau à : Grand Canyon de Poni
+- presence-pokedex-seul : Canarticho de Galar (83-galar) → Palarticho (865) @svdisk — Pokédex : Réussir 3 coups critiques lors d’un même combat
+- presence-pokedex-seul : Canarticho de Galar (83-galar) → Palarticho (865) @svmask — Pokédex : Réussir 3 coups critiques lors d’un même combat
+- presence-pokedex-seul : Canarticho de Galar (83-galar) → Palarticho (865) @sv — Pokédex : Réussir 3 coups critiques lors d’un même combat
+- presence-pokedex-seul : Canarticho de Galar (83-galar) → Palarticho (865) @la — Pokédex : Réussir 3 coups critiques lors d’un même combat
+- presence-pokedex-seul : Doduo (84) → Dodrio (85) @zadlc — Pokédex : Niv. 31
+- presence-pokedex-seul : Doduo (84) → Dodrio (85) @za — Pokédex : Niv. 31
+- presence-pokedex-seul : Doduo (84) → Dodrio (85) @la — Pokédex : Niv. 31
+- presence-pokedex-seul : Doduo (84) → Dodrio (85) @swcrown — Pokédex : Niv. 31
+- presence-pokedex-seul : Doduo (84) → Dodrio (85) @swisle — Pokédex : Niv. 31
+- presence-pokedex-seul : Doduo (84) → Dodrio (85) @sw — Pokédex : Niv. 31
+- presence-pokedex-seul : Otaria (86) → Lamantine (87) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Otaria (86) → Lamantine (87) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Otaria (86) → Lamantine (87) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Otaria (86) → Lamantine (87) @swcrown — Pokédex : Niv. 34
+- presence-pokedex-seul : Otaria (86) → Lamantine (87) @swisle — Pokédex : Niv. 34
+- presence-pokedex-seul : Otaria (86) → Lamantine (87) @sw — Pokédex : Niv. 34
+- presence-pokedex-seul : Tadmorv (88) → Grotadmorv (89) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv (88) → Grotadmorv (89) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv (88) → Grotadmorv (89) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv (88) → Grotadmorv (89) @swcrown — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv (88) → Grotadmorv (89) @swisle — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv (88) → Grotadmorv (89) @sw — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv d’Alola (88-alola) → Grotadmorv d’Alola (89-alola) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv d’Alola (88-alola) → Grotadmorv d’Alola (89-alola) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv d’Alola (88-alola) → Grotadmorv d’Alola (89-alola) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv d’Alola (88-alola) → Grotadmorv d’Alola (89-alola) @swcrown — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv d’Alola (88-alola) → Grotadmorv d’Alola (89-alola) @swisle — Pokédex : Niv. 38
+- presence-pokedex-seul : Tadmorv d’Alola (88-alola) → Grotadmorv d’Alola (89-alola) @sw — Pokédex : Niv. 38
+- presence-pokedex-seul : Kokiyas (90) → Crustabri (91) @zadlc — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Kokiyas (90) → Crustabri (91) @za — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Kokiyas (90) → Crustabri (91) @la — Pokédex : Utiliser Pierre Eau
+- methode : Spectrum (93) → Ectoplasma (94) @la — objet Pokédex — / pokedata fil de liaison || Pokédex : Échange || pokedata : trade | use-item Fil de Liaison
+- presence-pokedex-seul : Onix (95) → Steelix (208) @svdisk — Pokédex : Échange, en tenant Peau Métal
+- presence-pokedex-seul : Onix (95) → Steelix (208) @svmask — Pokédex : Échange, en tenant Peau Métal
+- presence-pokedex-seul : Onix (95) → Steelix (208) @sv — Pokédex : Échange, en tenant Peau Métal
+- methode : Onix (95) → Steelix (208) @la — objet Pokédex — / pokedata peau metal ; objet tenu Pokédex peau metal / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Peau Métal || pokedata : use-item Peau Métal
+- presence-pokedex-seul : Onix (95) → Steelix (208) @lgpe — Pokédex : Échange, en tenant Peau Métal
+- methode : Onix (95) → Steelix (208) @c — objet tenu Pokédex peau metal / pokedata — || Pokédex : Échange, en tenant Peau Métal || pokedata : trade
+- methode : Onix (95) → Steelix (208) @gs — objet tenu Pokédex peau metal / pokedata — || Pokédex : Échange, en tenant Peau Métal || pokedata : trade
+- presence-pokedex-seul : Soporifik (96) → Hypnomade (97) @zadlc — Pokédex : Niv. 26
+- presence-pokedex-seul : Soporifik (96) → Hypnomade (97) @za — Pokédex : Niv. 26
+- presence-pokedex-seul : Soporifik (96) → Hypnomade (97) @la — Pokédex : Niv. 26
+- presence-pokedex-seul : Soporifik (96) → Hypnomade (97) @swcrown — Pokédex : Niv. 26
+- presence-pokedex-seul : Soporifik (96) → Hypnomade (97) @swisle — Pokédex : Niv. 26
+- presence-pokedex-seul : Soporifik (96) → Hypnomade (97) @sw — Pokédex : Niv. 26
+- presence-pokedex-seul : Krabby (98) → Krabboss (99) @zadlc — Pokédex : Niv. 28
+- presence-pokedex-seul : Krabby (98) → Krabboss (99) @za — Pokédex : Niv. 28
+- presence-pokedex-seul : Krabby (98) → Krabboss (99) @svdisk — Pokédex : Niv. 28
+- presence-pokedex-seul : Krabby (98) → Krabboss (99) @svmask — Pokédex : Niv. 28
+- presence-pokedex-seul : Krabby (98) → Krabboss (99) @sv — Pokédex : Niv. 28
+- presence-pokedex-seul : Krabby (98) → Krabboss (99) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Voltorbe (100) → Électrode (101) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Voltorbe (100) → Électrode (101) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Voltorbe (100) → Électrode (101) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Voltorbe (100) → Électrode (101) @swcrown — Pokédex : Niv. 30
+- presence-pokedex-seul : Voltorbe (100) → Électrode (101) @swisle — Pokédex : Niv. 30
+- presence-pokedex-seul : Voltorbe (100) → Électrode (101) @sw — Pokédex : Niv. 30
+- presence-pokedex-seul : Voltorbe de Hisui (100-hisui) → Électrode de Hisui (101-hisui) @zadlc — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Voltorbe de Hisui (100-hisui) → Électrode de Hisui (101-hisui) @za — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko (103) @zadlc — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko (103) @za — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko (103) @la — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @zadlc — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @za — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @svdisk — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @svmask — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @sv — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @la — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @swcrown — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @swisle — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @sw — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Noeunoeuf (102) → Noadkoko d’Alola (103-alola) @lgpe — Pokédex : Utiliser Pierre Plante, à Alola
+- presence-pokedex-seul : Osselait (104) → Ossatueur (105) @svdisk — Pokédex : Niv. 28
+- presence-pokedex-seul : Osselait (104) → Ossatueur (105) @svmask — Pokédex : Niv. 28
+- presence-pokedex-seul : Osselait (104) → Ossatueur (105) @sv — Pokédex : Niv. 28
+- presence-pokedex-seul : Osselait (104) → Ossatueur (105) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @zadlc — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @za — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @svdisk — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @svmask — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @sv — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @la — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @swcrown — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @swisle — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @sw — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Osselait (104) → Ossatueur d’Alola (105-alola) @lgpe — Pokédex : Niv. 28, à Alola, de nuit
+- presence-pokedex-seul : Debugant (236) → Kicklee (106) @zadlc — Pokédex : Niv. 20, Attaque > Défense
+- presence-pokedex-seul : Debugant (236) → Kicklee (106) @za — Pokédex : Niv. 20, Attaque > Défense
+- presence-pokedex-seul : Debugant (236) → Kicklee (106) @la — Pokédex : Niv. 20, Attaque > Défense
+- presence-pokedex-seul : Debugant (236) → Kicklee (106) @lgpe — Pokédex : Niv. 20, Attaque > Défense
+- presence-pokedex-seul : Debugant (236) → Tygnon (107) @zadlc — Pokédex : Niv. 20, Attaque < Défense
+- presence-pokedex-seul : Debugant (236) → Tygnon (107) @za — Pokédex : Niv. 20, Attaque < Défense
+- presence-pokedex-seul : Debugant (236) → Tygnon (107) @la — Pokédex : Niv. 20, Attaque < Défense
+- presence-pokedex-seul : Debugant (236) → Tygnon (107) @lgpe — Pokédex : Niv. 20, Attaque < Défense
+- presence-pokedex-seul : Debugant (236) → Kapoera (237) @zadlc — Pokédex : Niv. 20, Attaque = Défense
+- presence-pokedex-seul : Debugant (236) → Kapoera (237) @za — Pokédex : Niv. 20, Attaque = Défense
+- presence-pokedex-seul : Debugant (236) → Kapoera (237) @la — Pokédex : Niv. 20, Attaque = Défense
+- presence-pokedex-seul : Debugant (236) → Kapoera (237) @lgpe — Pokédex : Niv. 20, Attaque = Défense
+- presence-pokedex-seul : Excelangue (108) → Coudlangue (463) @zadlc — Pokédex : Montée de niveau en connaissant Roulade
+- presence-pokedex-seul : Excelangue (108) → Coudlangue (463) @za — Pokédex : Montée de niveau en connaissant Roulade
+- presence-pokedex-seul : Excelangue (108) → Coudlangue (463) @svdisk — Pokédex : Montée de niveau en connaissant Roulade
+- presence-pokedex-seul : Excelangue (108) → Coudlangue (463) @svmask — Pokédex : Montée de niveau en connaissant Roulade
+- presence-pokedex-seul : Excelangue (108) → Coudlangue (463) @sv — Pokédex : Montée de niveau en connaissant Roulade
+- presence-pokedex-seul : Excelangue (108) → Coudlangue (463) @lgpe — Pokédex : Montée de niveau en connaissant Roulade
+- presence-pokedex-seul : Smogo (109) → Smogogo (110) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Smogo (109) → Smogogo (110) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Smogo (109) → Smogogo (110) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Smogo (109) → Smogogo (110) @swcrown — Pokédex : Niv. 35
+- presence-pokedex-seul : Smogo (109) → Smogogo (110) @swisle — Pokédex : Niv. 35
+- presence-pokedex-seul : Smogo (109) → Smogogo (110) @sw — Pokédex : Niv. 35
+- presence-pokedex-seul : Smogo (109) → Smogogo de Galar (110-galar) @zadlc — Pokédex : Niv. 35, à Galar
+- presence-pokedex-seul : Smogo (109) → Smogogo de Galar (110-galar) @za — Pokédex : Niv. 35, à Galar
+- presence-pokedex-seul : Smogo (109) → Smogogo de Galar (110-galar) @svdisk — Pokédex : Niv. 35, à Galar
+- presence-pokedex-seul : Smogo (109) → Smogogo de Galar (110-galar) @svmask — Pokédex : Niv. 35, à Galar
+- presence-pokedex-seul : Smogo (109) → Smogogo de Galar (110-galar) @sv — Pokédex : Niv. 35, à Galar
+- presence-pokedex-seul : Smogo (109) → Smogogo de Galar (110-galar) @la — Pokédex : Niv. 35, à Galar
+- presence-pokedex-seul : Rhinocorne (111) → Rhinoféros (112) @zadlc — Pokédex : Niv. 42
+- presence-pokedex-seul : Rhinocorne (111) → Rhinoféros (112) @za — Pokédex : Niv. 42
+- presence-pokedex-seul : Rhinoféros (112) → Rhinastoc (464) @zadlc — Pokédex : Échange, en tenant Protecteur
+- presence-pokedex-seul : Rhinoféros (112) → Rhinastoc (464) @za — Pokédex : Échange, en tenant Protecteur
+- methode : Rhinoféros (112) → Rhinastoc (464) @la — objet Pokédex — / pokedata protecteur ; objet tenu Pokédex protecteur / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Protecteur || pokedata : use-item Protecteur
+- presence-pokedex-seul : Rhinoféros (112) → Rhinastoc (464) @lgpe — Pokédex : Échange, en tenant Protecteur
+- presence-pokedex-seul : Ptiravi (440) → Leveinard (113) @zadlc — Pokédex : Montée de niveau en tenant Pierre Ovale, de jour
+- presence-pokedex-seul : Ptiravi (440) → Leveinard (113) @za — Pokédex : Montée de niveau en tenant Pierre Ovale, de jour
+- methode : Ptiravi (440) → Leveinard (113) @la — objet tenu Pokédex pierre ovale / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Montée de niveau en tenant Pierre Ovale, de jour || pokedata : tower {"tower":"darkness"}
+- presence-pokedex-seul : Ptiravi (440) → Leveinard (113) @lgpe — Pokédex : Montée de niveau en tenant Pierre Ovale, de jour
+- presence-pokedex-seul : Leveinard (113) → Leuphorie (242) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Leveinard (113) → Leuphorie (242) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Leveinard (113) → Leuphorie (242) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- methode : Leveinard (113) → Leuphorie (242) @c — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- methode : Leveinard (113) → Leuphorie (242) @gs — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- presence-pokedex-seul : Saquedeneu (114) → Bouldeneu (465) @zadlc — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Saquedeneu (114) → Bouldeneu (465) @za — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Saquedeneu (114) → Bouldeneu (465) @svdisk — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Saquedeneu (114) → Bouldeneu (465) @svmask — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Saquedeneu (114) → Bouldeneu (465) @sv — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Saquedeneu (114) → Bouldeneu (465) @lgpe — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Hypotrempe (116) → Hypocéan (117) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Hypotrempe (116) → Hypocéan (117) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Hypotrempe (116) → Hypocéan (117) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Hypocéan (117) → Hyporoi (230) @zadlc — Pokédex : Échange, en tenant Écaille Draco
+- presence-pokedex-seul : Hypocéan (117) → Hyporoi (230) @za — Pokédex : Échange, en tenant Écaille Draco
+- presence-pokedex-seul : Hypocéan (117) → Hyporoi (230) @la — Pokédex : Échange, en tenant Écaille Draco
+- presence-pokedex-seul : Hypocéan (117) → Hyporoi (230) @lgpe — Pokédex : Échange, en tenant Écaille Draco
+- methode : Hypocéan (117) → Hyporoi (230) @c — objet tenu Pokédex ecaille draco / pokedata — || Pokédex : Échange, en tenant Écaille Draco || pokedata : trade
+- methode : Hypocéan (117) → Hyporoi (230) @gs — objet tenu Pokédex ecaille draco / pokedata — || Pokédex : Échange, en tenant Écaille Draco || pokedata : trade
+- presence-pokedex-seul : Poissirène (118) → Poissoroy (119) @zadlc — Pokédex : Niv. 33
+- presence-pokedex-seul : Poissirène (118) → Poissoroy (119) @za — Pokédex : Niv. 33
+- presence-pokedex-seul : Poissirène (118) → Poissoroy (119) @svdisk — Pokédex : Niv. 33
+- presence-pokedex-seul : Poissirène (118) → Poissoroy (119) @svmask — Pokédex : Niv. 33
+- presence-pokedex-seul : Poissirène (118) → Poissoroy (119) @sv — Pokédex : Niv. 33
+- presence-pokedex-seul : Poissirène (118) → Poissoroy (119) @la — Pokédex : Niv. 33
+- presence-pokedex-seul : Stari (120) → Staross (121) @svdisk — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Stari (120) → Staross (121) @svmask — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Stari (120) → Staross (121) @sv — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Stari (120) → Staross (121) @la — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @svdisk — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @svmask — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @sv — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @swcrown — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @swisle — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @sw — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime (122) @lgpe — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime de Galar (122-galar) @zadlc — Pokédex : Montée de niveau en connaissant Copie, à Galar
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime de Galar (122-galar) @za — Pokédex : Montée de niveau en connaissant Copie, à Galar
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime de Galar (122-galar) @svdisk — Pokédex : Montée de niveau en connaissant Copie, à Galar
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime de Galar (122-galar) @svmask — Pokédex : Montée de niveau en connaissant Copie, à Galar
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime de Galar (122-galar) @sv — Pokédex : Montée de niveau en connaissant Copie, à Galar
+- presence-pokedex-seul : Mime Jr. (439) → M. Mime de Galar (122-galar) @la — Pokédex : Montée de niveau en connaissant Copie, à Galar
+- presence-pokedex-seul : M. Mime de Galar (122-galar) → M. Glaquette (866) @svdisk — Pokédex : Niv. 42
+- presence-pokedex-seul : M. Mime de Galar (122-galar) → M. Glaquette (866) @svmask — Pokédex : Niv. 42
+- presence-pokedex-seul : M. Mime de Galar (122-galar) → M. Glaquette (866) @sv — Pokédex : Niv. 42
+- presence-pokedex-seul : M. Mime de Galar (122-galar) → M. Glaquette (866) @la — Pokédex : Niv. 42
+- methode : Insécateur (123) → Cizayox (212) @la — objet Pokédex — / pokedata peau metal ; objet tenu Pokédex peau metal / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Peau Métal || pokedata : use-item Peau Métal
+- presence-pokedex-seul : Insécateur (123) → Cizayox (212) @lgpe — Pokédex : Échange, en tenant Peau Métal
+- methode : Insécateur (123) → Cizayox (212) @c — objet tenu Pokédex peau metal / pokedata — || Pokédex : Échange, en tenant Peau Métal || pokedata : trade
+- methode : Insécateur (123) → Cizayox (212) @gs — objet tenu Pokédex peau metal / pokedata — || Pokédex : Échange, en tenant Peau Métal || pokedata : trade
+- presence-pokedex-seul : Insécateur (123) → Hachécateur (900) @svdisk — Pokédex : Utiliser Obsidienne
+- presence-pokedex-seul : Insécateur (123) → Hachécateur (900) @svmask — Pokédex : Utiliser Obsidienne
+- presence-pokedex-seul : Insécateur (123) → Hachécateur (900) @sv — Pokédex : Utiliser Obsidienne
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @svdisk — Pokédex : Niv. 30
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @svmask — Pokédex : Niv. 30
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @sv — Pokédex : Niv. 30
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Lippouti (238) → Lippoutou (124) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Élekid (239) → Élektek (125) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Élekid (239) → Élektek (125) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Élekid (239) → Élektek (125) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Élektek (125) → Élekable (466) @zadlc — Pokédex : Échange, en tenant Électriseur
+- presence-pokedex-seul : Élektek (125) → Élekable (466) @za — Pokédex : Échange, en tenant Électriseur
+- methode : Élektek (125) → Élekable (466) @la — objet Pokédex — / pokedata electriseur ; objet tenu Pokédex electriseur / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Électriseur || pokedata : use-item Électriseur
+- presence-pokedex-seul : Élektek (125) → Élekable (466) @lgpe — Pokédex : Échange, en tenant Électriseur
+- presence-pokedex-seul : Magby (240) → Magmar (126) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Magby (240) → Magmar (126) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Magby (240) → Magmar (126) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Magmar (126) → Maganon (467) @zadlc — Pokédex : Échange, en tenant Magmariseur
+- presence-pokedex-seul : Magmar (126) → Maganon (467) @za — Pokédex : Échange, en tenant Magmariseur
+- methode : Magmar (126) → Maganon (467) @la — objet Pokédex — / pokedata magmariseur ; objet tenu Pokédex magmariseur / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Magmariseur || pokedata : use-item Magmariseur
+- presence-pokedex-seul : Magmar (126) → Maganon (467) @lgpe — Pokédex : Échange, en tenant Magmariseur
+- presence-pokedex-seul : Évoli (133) → Mentali (196) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour
+- methode : Évoli (133) → Mentali (196) @c — moment Pokédex day / pokedata — ; amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour || pokedata : level-up
+- methode : Évoli (133) → Mentali (196) @gs — moment Pokédex day / pokedata — ; amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour || pokedata : level-up
+- presence-pokedex-seul : Évoli (133) → Noctali (197) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de nuit
+- methode : Évoli (133) → Noctali (197) @c — moment Pokédex night / pokedata — ; amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de nuit || pokedata : level-up
+- methode : Évoli (133) → Noctali (197) @gs — moment Pokédex night / pokedata — ; amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de nuit || pokedata : level-up
+- methode : Évoli (133) → Phyllali (470) @bdsp — objet Pokédex — / pokedata pierre plante || Pokédex : Montée de niveau à : Forêt Vestigion, près d’un rocher spécial (Roche Moussue / Glacée) || pokedata : use-item Pierre Plante | level-up {"location":"moss-rock"}
+- presence-pokedex-seul : Évoli (133) → Phyllali (470) @lgpe — Pokédex : Montée de niveau à : Jungle Sombrefeuille, près d’un rocher spécial (Roche Moussue / Glacée)
+- presence-pokedex-seul : Évoli (133) → Givrali (471) @lgpe — Pokédex : Montée de niveau à : Mont Lanakila, près d’un rocher spécial (Roche Moussue / Glacée)
+- presence-pokedex-seul : Évoli (133) → Nymphali (700) @lgpe — Pokédex : Montée de niveau avec 2 cœurs d’affection minimum (Pokémon-Amie), en connaissant une capacité de type Fée
+- methode : Porygon (137) → Porygon2 (233) @la — objet Pokédex — / pokedata ameliorator ; objet tenu Pokédex ameliorator / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Améliorator || pokedata : use-item Améliorator
+- presence-pokedex-seul : Porygon (137) → Porygon2 (233) @lgpe — Pokédex : Échange, en tenant Améliorator
+- methode : Porygon (137) → Porygon2 (233) @c — objet tenu Pokédex ameliorator / pokedata — || Pokédex : Échange, en tenant Améliorator || pokedata : trade
+- methode : Porygon (137) → Porygon2 (233) @gs — objet tenu Pokédex ameliorator / pokedata — || Pokédex : Échange, en tenant Améliorator || pokedata : trade
+- methode : Porygon2 (233) → Porygon-Z (474) @la — objet Pokédex — / pokedata cd douteux ; objet tenu Pokédex cd douteux / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant CD Douteux || pokedata : use-item CD Douteux
+- presence-pokedex-seul : Porygon2 (233) → Porygon-Z (474) @lgpe — Pokédex : Échange, en tenant CD Douteux
+- presence-pokedex-seul : Amonita (138) → Amonistar (139) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Amonita (138) → Amonistar (139) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Amonita (138) → Amonistar (139) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Amonita (138) → Amonistar (139) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Amonita (138) → Amonistar (139) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Amonita (138) → Amonistar (139) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Kabuto (140) → Kabutops (141) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Kabuto (140) → Kabutops (141) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Kabuto (140) → Kabutops (141) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Kabuto (140) → Kabutops (141) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Kabuto (140) → Kabutops (141) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Kabuto (140) → Kabutops (141) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Goinfrex (446) → Ronflex (143) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Goinfrex (446) → Ronflex (143) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Goinfrex (446) → Ronflex (143) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Minidraco (147) → Draco (148) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Draco (148) → Dracolosse (149) @la — Pokédex : Niv. 55
+- presence-pokedex-seul : Germignon (152) → Macronium (153) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Germignon (152) → Macronium (153) @swcrown — Pokédex : Niv. 16
+- presence-pokedex-seul : Germignon (152) → Macronium (153) @swisle — Pokédex : Niv. 16
+- presence-pokedex-seul : Germignon (152) → Macronium (153) @sw — Pokédex : Niv. 16
+- presence-pokedex-seul : Germignon (152) → Macronium (153) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Macronium (153) → Méganium (154) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Macronium (153) → Méganium (154) @swcrown — Pokédex : Niv. 32
+- presence-pokedex-seul : Macronium (153) → Méganium (154) @swisle — Pokédex : Niv. 32
+- presence-pokedex-seul : Macronium (153) → Méganium (154) @sw — Pokédex : Niv. 32
+- presence-pokedex-seul : Macronium (153) → Méganium (154) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Héricendre (155) → Feurisson (156) @zadlc — Pokédex : Niv. 17, à Hisui
+- presence-pokedex-seul : Héricendre (155) → Feurisson (156) @za — Pokédex : Niv. 17, à Hisui
+- methode : Héricendre (155) → Feurisson (156) @svdisk — niveau Pokédex 17 / pokedata 14 || Pokédex : Niv. 17, à Hisui || pokedata : level-up 14
+- methode : Héricendre (155) → Feurisson (156) @svmask — niveau Pokédex 17 / pokedata 14 || Pokédex : Niv. 17, à Hisui || pokedata : level-up 14
+- methode : Héricendre (155) → Feurisson (156) @sv — niveau Pokédex 17 / pokedata 14 || Pokédex : Niv. 17, à Hisui || pokedata : level-up 14
+- presence-pokedex-seul : Héricendre (155) → Feurisson (156) @swcrown — Pokédex : Niv. 14
+- presence-pokedex-seul : Héricendre (155) → Feurisson (156) @swisle — Pokédex : Niv. 14
+- presence-pokedex-seul : Héricendre (155) → Feurisson (156) @sw — Pokédex : Niv. 14
+- presence-pokedex-seul : Héricendre (155) → Feurisson (156) @lgpe — Pokédex : Niv. 14
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion (157) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Feurisson (156) → Typhlosion de Hisui (157-hisui) @zadlc — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Feurisson (156) → Typhlosion de Hisui (157-hisui) @za — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Feurisson (156) → Typhlosion de Hisui (157-hisui) @svdisk — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Feurisson (156) → Typhlosion de Hisui (157-hisui) @svmask — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Feurisson (156) → Typhlosion de Hisui (157-hisui) @sv — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Kaiminus (158) → Crocrodil (159) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Kaiminus (158) → Crocrodil (159) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Kaiminus (158) → Crocrodil (159) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Kaiminus (158) → Crocrodil (159) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Kaiminus (158) → Crocrodil (159) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Crocrodil (159) → Aligatueur (160) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Crocrodil (159) → Aligatueur (160) @swcrown — Pokédex : Niv. 30
+- presence-pokedex-seul : Crocrodil (159) → Aligatueur (160) @swisle — Pokédex : Niv. 30
+- presence-pokedex-seul : Crocrodil (159) → Aligatueur (160) @sw — Pokédex : Niv. 30
+- presence-pokedex-seul : Crocrodil (159) → Aligatueur (160) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @zadlc — Pokédex : Niv. 15
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @za — Pokédex : Niv. 15
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @la — Pokédex : Niv. 15
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @swcrown — Pokédex : Niv. 15
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @swisle — Pokédex : Niv. 15
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @sw — Pokédex : Niv. 15
+- presence-pokedex-seul : Fouinette (161) → Fouinar (162) @lgpe — Pokédex : Niv. 15
+- presence-pokedex-seul : Hoothoot (163) → Noarfang (164) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Hoothoot (163) → Noarfang (164) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Hoothoot (163) → Noarfang (164) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Hoothoot (163) → Noarfang (164) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @svdisk — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @svmask — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @sv — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Coxy (165) → Coxyclaque (166) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Mimigal (167) → Migalos (168) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Mimigal (167) → Migalos (168) @swcrown — Pokédex : Niv. 22
+- presence-pokedex-seul : Mimigal (167) → Migalos (168) @swisle — Pokédex : Niv. 22
+- presence-pokedex-seul : Mimigal (167) → Migalos (168) @sw — Pokédex : Niv. 22
+- presence-pokedex-seul : Mimigal (167) → Migalos (168) @lgpe — Pokédex : Niv. 22
+- presence-pokedex-seul : Loupio (170) → Lanturn (171) @zadlc — Pokédex : Niv. 27
+- presence-pokedex-seul : Loupio (170) → Lanturn (171) @za — Pokédex : Niv. 27
+- presence-pokedex-seul : Loupio (170) → Lanturn (171) @la — Pokédex : Niv. 27
+- presence-pokedex-seul : Loupio (170) → Lanturn (171) @lgpe — Pokédex : Niv. 27
+- presence-pokedex-seul : Togepi (175) → Togetic (176) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Togepi (175) → Togetic (176) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Togepi (175) → Togetic (176) @svdisk — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Togepi (175) → Togetic (176) @svmask — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Togepi (175) → Togetic (176) @sv — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Togepi (175) → Togetic (176) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- methode : Togepi (175) → Togetic (176) @c — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- methode : Togepi (175) → Togetic (176) @gs — amitié/affection Pokédex oui / pokedata non || Pokédex : Montée de niveau avec un bonheur élevé (≥ 160) || pokedata : level-up
+- presence-pokedex-seul : Togetic (176) → Togekiss (468) @zadlc — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Togetic (176) → Togekiss (468) @za — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Togetic (176) → Togekiss (468) @svdisk — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Togetic (176) → Togekiss (468) @svmask — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Togetic (176) → Togekiss (468) @sv — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Togetic (176) → Togekiss (468) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Natu (177) → Xatu (178) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Natu (177) → Xatu (178) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Natu (177) → Xatu (178) @svdisk — Pokédex : Niv. 25
+- presence-pokedex-seul : Natu (177) → Xatu (178) @svmask — Pokédex : Niv. 25
+- presence-pokedex-seul : Natu (177) → Xatu (178) @sv — Pokédex : Niv. 25
+- presence-pokedex-seul : Natu (177) → Xatu (178) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Natu (177) → Xatu (178) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Wattouat (179) → Lainergie (180) @la — Pokédex : Niv. 15
+- presence-pokedex-seul : Wattouat (179) → Lainergie (180) @swcrown — Pokédex : Niv. 15
+- presence-pokedex-seul : Wattouat (179) → Lainergie (180) @swisle — Pokédex : Niv. 15
+- presence-pokedex-seul : Wattouat (179) → Lainergie (180) @sw — Pokédex : Niv. 15
+- presence-pokedex-seul : Wattouat (179) → Lainergie (180) @lgpe — Pokédex : Niv. 15
+- presence-pokedex-seul : Lainergie (180) → Pharamp (181) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Lainergie (180) → Pharamp (181) @swcrown — Pokédex : Niv. 30
+- presence-pokedex-seul : Lainergie (180) → Pharamp (181) @swisle — Pokédex : Niv. 30
+- presence-pokedex-seul : Lainergie (180) → Pharamp (181) @sw — Pokédex : Niv. 30
+- presence-pokedex-seul : Lainergie (180) → Pharamp (181) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Azurill (298) → Marill (183) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Azurill (298) → Marill (183) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Azurill (298) → Marill (183) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Azurill (298) → Marill (183) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Marill (183) → Azumarill (184) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Marill (183) → Azumarill (184) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Marill (183) → Azumarill (184) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Marill (183) → Azumarill (184) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Manzaï (438) → Simularbre (185) @zadlc — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Manzaï (438) → Simularbre (185) @za — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Manzaï (438) → Simularbre (185) @lgpe — Pokédex : Montée de niveau en connaissant Copie
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Granivol (187) → Floravol (188) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @zadlc — Pokédex : Niv. 27
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @za — Pokédex : Niv. 27
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @la — Pokédex : Niv. 27
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @swcrown — Pokédex : Niv. 27
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @swisle — Pokédex : Niv. 27
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @sw — Pokédex : Niv. 27
+- presence-pokedex-seul : Floravol (188) → Cotovol (189) @lgpe — Pokédex : Niv. 27
+- presence-pokedex-seul : Capumain (190) → Capidextre (424) @zadlc — Pokédex : Montée de niveau en connaissant Coup Double
+- presence-pokedex-seul : Capumain (190) → Capidextre (424) @za — Pokédex : Montée de niveau en connaissant Coup Double
+- presence-pokedex-seul : Capumain (190) → Capidextre (424) @swcrown — Pokédex : Montée de niveau en connaissant Coup Double
+- presence-pokedex-seul : Capumain (190) → Capidextre (424) @swisle — Pokédex : Montée de niveau en connaissant Coup Double
+- presence-pokedex-seul : Capumain (190) → Capidextre (424) @sw — Pokédex : Montée de niveau en connaissant Coup Double
+- presence-pokedex-seul : Capumain (190) → Capidextre (424) @lgpe — Pokédex : Montée de niveau en connaissant Coup Double
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @zadlc — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @za — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @la — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @swcrown — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @swisle — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @sw — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Tournegrin (191) → Héliatronc (192) @lgpe — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Yanma (193) → Yanmega (469) @zadlc — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Yanma (193) → Yanmega (469) @za — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Yanma (193) → Yanmega (469) @swcrown — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Yanma (193) → Yanmega (469) @swisle — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Yanma (193) → Yanmega (469) @sw — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Yanma (193) → Yanmega (469) @lgpe — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Axoloto (194) → Maraiste (195) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Axoloto (194) → Maraiste (195) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Axoloto (194) → Maraiste (195) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Axoloto (194) → Maraiste (195) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Axoloto de Paldea (194-paldea) → Terraiste (980) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Axoloto de Paldea (194-paldea) → Terraiste (980) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Cornèbre (198) → Corboss (430) @zadlc — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Cornèbre (198) → Corboss (430) @za — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Cornèbre (198) → Corboss (430) @swcrown — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Cornèbre (198) → Corboss (430) @swisle — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Cornèbre (198) → Corboss (430) @sw — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Cornèbre (198) → Corboss (430) @lgpe — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Feuforêve (200) → Magirêve (429) @zadlc — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Feuforêve (200) → Magirêve (429) @za — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Feuforêve (200) → Magirêve (429) @swcrown — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Feuforêve (200) → Magirêve (429) @swisle — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Feuforêve (200) → Magirêve (429) @sw — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Feuforêve (200) → Magirêve (429) @lgpe — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @zadlc — Pokédex : Niv. 15
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @za — Pokédex : Niv. 15
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @svdisk — Pokédex : Niv. 15
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @svmask — Pokédex : Niv. 15
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @sv — Pokédex : Niv. 15
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @la — Pokédex : Niv. 15
+- presence-pokedex-seul : Okéoké (360) → Qulbutoké (202) @lgpe — Pokédex : Niv. 15
+- presence-pokedex-seul : Girafarig (203) → Farigiraf (981) @zadlc — Pokédex : Montée de niveau en connaissant Double Laser
+- presence-pokedex-seul : Girafarig (203) → Farigiraf (981) @za — Pokédex : Montée de niveau en connaissant Double Laser
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @zadlc — Pokédex : Niv. 31
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @za — Pokédex : Niv. 31
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @la — Pokédex : Niv. 31
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @swcrown — Pokédex : Niv. 31
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @swisle — Pokédex : Niv. 31
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @sw — Pokédex : Niv. 31
+- presence-pokedex-seul : Pomdepik (204) → Foretress (205) @lgpe — Pokédex : Niv. 31
+- presence-pokedex-seul : Insolourdo (206) → Deusolourdo (982) @zadlc — Pokédex : Montée de niveau en connaissant Hyperceuse, aléatoire (≈ 99 %)
+- presence-pokedex-seul : Insolourdo (206) → Deusolourdo (982) @za — Pokédex : Montée de niveau en connaissant Hyperceuse, aléatoire (≈ 99 %)
+- presence-pokedex-seul : Insolourdo (206) → Deusolourdo Forme Triple (982-three-segment) @zadlc — Pokédex : Montée de niveau en connaissant Hyperceuse, aléatoire (≈ 1 %)
+- presence-pokedex-seul : Insolourdo (206) → Deusolourdo Forme Triple (982-three-segment) @za — Pokédex : Montée de niveau en connaissant Hyperceuse, aléatoire (≈ 1 %)
+- presence-pokedex-seul : Scorplane (207) → Scorvol (472) @zadlc — Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit
+- presence-pokedex-seul : Scorplane (207) → Scorvol (472) @za — Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit
+- methode : Scorplane (207) → Scorvol (472) @la — objet tenu Pokédex croc rasoir / pokedata — ; moment Pokédex night / pokedata — || Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit || pokedata : tower {"tower":"waters"}
+- presence-pokedex-seul : Scorplane (207) → Scorvol (472) @swcrown — Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit
+- presence-pokedex-seul : Scorplane (207) → Scorvol (472) @swisle — Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit
+- presence-pokedex-seul : Scorplane (207) → Scorvol (472) @sw — Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit
+- presence-pokedex-seul : Scorplane (207) → Scorvol (472) @lgpe — Pokédex : Montée de niveau en tenant Croc Rasoir, de nuit
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @zadlc — Pokédex : Niv. 23
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @za — Pokédex : Niv. 23
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @la — Pokédex : Niv. 23
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @swcrown — Pokédex : Niv. 23
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @swisle — Pokédex : Niv. 23
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @sw — Pokédex : Niv. 23
+- presence-pokedex-seul : Snubbull (209) → Granbull (210) @lgpe — Pokédex : Niv. 23
+- methode : Qwilfish de Hisui (211-hisui) → Qwilpik (904) @zadlc — objet Pokédex multitoxik 20 fois / pokedata — || Pokédex : Utiliser Multitoxik 20 fois || pokedata : strong-style {"times":20,"use_move":20}
+- methode : Qwilfish de Hisui (211-hisui) → Qwilpik (904) @za — objet Pokédex multitoxik 20 fois / pokedata — || Pokédex : Utiliser Multitoxik 20 fois || pokedata : strong-style {"times":20,"use_move":20}
+- methode : Qwilfish de Hisui (211-hisui) → Qwilpik (904) @la — objet Pokédex multitoxik 20 fois (style puissant) / pokedata — || Pokédex : Utiliser Multitoxik 20 fois (style Puissant) || pokedata : strong-style {"times":20,"use_move":0}
+- presence-pokedex-seul : Farfuret (215) → Dimoret (461) @zadlc — Pokédex : Montée de niveau en tenant Griffe Rasoir, de nuit
+- presence-pokedex-seul : Farfuret (215) → Dimoret (461) @za — Pokédex : Montée de niveau en tenant Griffe Rasoir, de nuit
+- methode : Farfuret (215) → Dimoret (461) @la — objet tenu Pokédex griffe rasoir / pokedata — ; moment Pokédex night / pokedata — || Pokédex : Montée de niveau en tenant Griffe Rasoir, de nuit || pokedata : tower {"tower":"waters"}
+- presence-pokedex-seul : Farfuret (215) → Dimoret (461) @lgpe — Pokédex : Montée de niveau en tenant Griffe Rasoir, de nuit
+- presence-pokedex-seul : Farfuret de Hisui (215-hisui) → Farfurex (903) @zadlc — Pokédex : Montée de niveau en tenant Griffe Rasoir, de jour
+- presence-pokedex-seul : Farfuret de Hisui (215-hisui) → Farfurex (903) @za — Pokédex : Montée de niveau en tenant Griffe Rasoir, de jour
+- methode : Farfuret de Hisui (215-hisui) → Farfurex (903) @la — objet tenu Pokédex griffe rasoir / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Montée de niveau en tenant Griffe Rasoir, de jour || pokedata : tower {"tower":"darkness"}
+- presence-pokedex-seul : Teddiursa (216) → Ursaring (217) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Teddiursa (216) → Ursaring (217) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Teddiursa (216) → Ursaring (217) @swcrown — Pokédex : Niv. 30
+- presence-pokedex-seul : Teddiursa (216) → Ursaring (217) @swisle — Pokédex : Niv. 30
+- presence-pokedex-seul : Teddiursa (216) → Ursaring (217) @sw — Pokédex : Niv. 30
+- presence-pokedex-seul : Teddiursa (216) → Ursaring (217) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Ursaring (217) → Ursaking (901) @zadlc — Pokédex : Utiliser Bloc de Tourbe, full-moon
+- presence-pokedex-seul : Ursaring (217) → Ursaking (901) @za — Pokédex : Utiliser Bloc de Tourbe, full-moon
+- presence-pokedex-seul : Ursaring (217) → Ursaking (901) @svdisk — Pokédex : Utiliser Bloc de Tourbe, full-moon
+- presence-pokedex-seul : Ursaring (217) → Ursaking (901) @svmask — Pokédex : Utiliser Bloc de Tourbe, full-moon
+- presence-pokedex-seul : Ursaring (217) → Ursaking (901) @sv — Pokédex : Utiliser Bloc de Tourbe, full-moon
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @swcrown — Pokédex : Niv. 38
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @swisle — Pokédex : Niv. 38
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @sw — Pokédex : Niv. 38
+- presence-pokedex-seul : Limagma (218) → Volcaropod (219) @lgpe — Pokédex : Niv. 38
+- presence-pokedex-seul : Marcacrin (220) → Cochignon (221) @zadlc — Pokédex : Niv. 33
+- presence-pokedex-seul : Marcacrin (220) → Cochignon (221) @za — Pokédex : Niv. 33
+- presence-pokedex-seul : Marcacrin (220) → Cochignon (221) @lgpe — Pokédex : Niv. 33
+- presence-pokedex-seul : Cochignon (221) → Mammochon (473) @zadlc — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Cochignon (221) → Mammochon (473) @za — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Cochignon (221) → Mammochon (473) @lgpe — Pokédex : Montée de niveau en connaissant Pouvoir Antique
+- presence-pokedex-seul : Corayon de Galar (222-galar) → Corayôme (864) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Corayon de Galar (222-galar) → Corayôme (864) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Corayon de Galar (222-galar) → Corayôme (864) @svdisk — Pokédex : Niv. 38
+- presence-pokedex-seul : Corayon de Galar (222-galar) → Corayôme (864) @svmask — Pokédex : Niv. 38
+- presence-pokedex-seul : Corayon de Galar (222-galar) → Corayôme (864) @sv — Pokédex : Niv. 38
+- presence-pokedex-seul : Corayon de Galar (222-galar) → Corayôme (864) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Rémoraid (223) → Octillery (224) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Rémoraid (223) → Octillery (224) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Rémoraid (223) → Octillery (224) @svdisk — Pokédex : Niv. 25
+- presence-pokedex-seul : Rémoraid (223) → Octillery (224) @svmask — Pokédex : Niv. 25
+- presence-pokedex-seul : Rémoraid (223) → Octillery (224) @sv — Pokédex : Niv. 25
+- presence-pokedex-seul : Rémoraid (223) → Octillery (224) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Babimanta (458) → Démanta (226) @zadlc — Pokédex : Montée de niveau avec Rémoraid dans l’équipe
+- presence-pokedex-seul : Babimanta (458) → Démanta (226) @za — Pokédex : Montée de niveau avec Rémoraid dans l’équipe
+- presence-pokedex-seul : Babimanta (458) → Démanta (226) @svdisk — Pokédex : Montée de niveau avec Rémoraid dans l’équipe
+- presence-pokedex-seul : Babimanta (458) → Démanta (226) @svmask — Pokédex : Montée de niveau avec Rémoraid dans l’équipe
+- presence-pokedex-seul : Babimanta (458) → Démanta (226) @sv — Pokédex : Montée de niveau avec Rémoraid dans l’équipe
+- presence-pokedex-seul : Babimanta (458) → Démanta (226) @lgpe — Pokédex : Montée de niveau avec Rémoraid dans l’équipe
+- presence-pokedex-seul : Malosse (228) → Démolosse (229) @la — Pokédex : Niv. 24
+- presence-pokedex-seul : Malosse (228) → Démolosse (229) @swcrown — Pokédex : Niv. 24
+- presence-pokedex-seul : Malosse (228) → Démolosse (229) @swisle — Pokédex : Niv. 24
+- presence-pokedex-seul : Malosse (228) → Démolosse (229) @sw — Pokédex : Niv. 24
+- presence-pokedex-seul : Malosse (228) → Démolosse (229) @lgpe — Pokédex : Niv. 24
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @swcrown — Pokédex : Niv. 25
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @swisle — Pokédex : Niv. 25
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @sw — Pokédex : Niv. 25
+- presence-pokedex-seul : Phanpy (231) → Donphan (232) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Cerfrousse (234) → Cerbyllin (899) @zadlc — Pokédex : Utiliser Sprint Bouclier 20 fois (style Rapide)
+- presence-pokedex-seul : Cerfrousse (234) → Cerbyllin (899) @za — Pokédex : Utiliser Sprint Bouclier 20 fois (style Rapide)
+- presence-pokedex-seul : Cerfrousse (234) → Cerbyllin (899) @svdisk — Pokédex : Utiliser Sprint Bouclier 20 fois (style Rapide)
+- presence-pokedex-seul : Cerfrousse (234) → Cerbyllin (899) @svmask — Pokédex : Utiliser Sprint Bouclier 20 fois (style Rapide)
+- presence-pokedex-seul : Cerfrousse (234) → Cerbyllin (899) @sv — Pokédex : Utiliser Sprint Bouclier 20 fois (style Rapide)
+- methode : Cerfrousse (234) → Cerbyllin (899) @la — objet Pokédex sprint bouclier 20 fois (style rapide) / pokedata — || Pokédex : Utiliser Sprint Bouclier 20 fois (style Rapide) || pokedata : agile-style {"times":20,"use_move":0}
+- presence-pokedex-seul : Embrylex (246) → Ymphect (247) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Embrylex (246) → Ymphect (247) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Ymphect (247) → Tyranocif (248) @la — Pokédex : Niv. 55
+- presence-pokedex-seul : Ymphect (247) → Tyranocif (248) @lgpe — Pokédex : Niv. 55
+- presence-pokedex-seul : Arcko (252) → Massko (253) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Arcko (252) → Massko (253) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Massko (253) → Jungko (254) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Massko (253) → Jungko (254) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Poussifeu (255) → Galifeu (256) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Poussifeu (255) → Galifeu (256) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Galifeu (256) → Braségali (257) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Galifeu (256) → Braségali (257) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Gobou (258) → Flobio (259) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Gobou (258) → Flobio (259) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Flobio (259) → Laggron (260) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Flobio (259) → Laggron (260) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Medhyèna (261) → Grahyèna (262) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton (263) → Linéon (264) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton de Galar (263-galar) → Linéon de Galar (264-galar) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton de Galar (263-galar) → Linéon de Galar (264-galar) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton de Galar (263-galar) → Linéon de Galar (264-galar) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton de Galar (263-galar) → Linéon de Galar (264-galar) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton de Galar (263-galar) → Linéon de Galar (264-galar) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Zigzaton de Galar (263-galar) → Linéon de Galar (264-galar) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Linéon de Galar (264-galar) → Ixon (862) @zadlc — Pokédex : Niv. 35, de nuit
+- presence-pokedex-seul : Linéon de Galar (264-galar) → Ixon (862) @za — Pokédex : Niv. 35, de nuit
+- presence-pokedex-seul : Linéon de Galar (264-galar) → Ixon (862) @svdisk — Pokédex : Niv. 35, de nuit
+- presence-pokedex-seul : Linéon de Galar (264-galar) → Ixon (862) @svmask — Pokédex : Niv. 35, de nuit
+- presence-pokedex-seul : Linéon de Galar (264-galar) → Ixon (862) @sv — Pokédex : Niv. 35, de nuit
+- presence-pokedex-seul : Linéon de Galar (264-galar) → Ixon (862) @la — Pokédex : Niv. 35, de nuit
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @zadlc — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @za — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @svdisk — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @svmask — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @sv — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @swcrown — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @swisle — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @sw — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Armulys (266) @lgpe — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @zadlc — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @za — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @svdisk — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @svmask — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @sv — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @swcrown — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @swisle — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @sw — Pokédex : Niv. 10
+- presence-pokedex-seul : Armulys (266) → Charmillon (267) @lgpe — Pokédex : Niv. 10
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @zadlc — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @za — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @svdisk — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @svmask — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @sv — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @swcrown — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @swisle — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @sw — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Chenipotte (265) → Blindalys (268) @lgpe — Pokédex : Niv. 7, aléatoire (≈ 50 %)
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @zadlc — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @za — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @svdisk — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @svmask — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @sv — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @swcrown — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @swisle — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @sw — Pokédex : Niv. 10
+- presence-pokedex-seul : Blindalys (268) → Papinox (269) @lgpe — Pokédex : Niv. 10
+- presence-pokedex-seul : Nénupiot (270) → Lombre (271) @zadlc — Pokédex : Niv. 14
+- presence-pokedex-seul : Nénupiot (270) → Lombre (271) @za — Pokédex : Niv. 14
+- presence-pokedex-seul : Nénupiot (270) → Lombre (271) @la — Pokédex : Niv. 14
+- presence-pokedex-seul : Nénupiot (270) → Lombre (271) @lgpe — Pokédex : Niv. 14
+- presence-pokedex-seul : Lombre (271) → Ludicolo (272) @zadlc — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Lombre (271) → Ludicolo (272) @za — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Lombre (271) → Ludicolo (272) @la — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Lombre (271) → Ludicolo (272) @lgpe — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Grainipiot (273) → Pifeuil (274) @zadlc — Pokédex : Niv. 14
+- presence-pokedex-seul : Grainipiot (273) → Pifeuil (274) @za — Pokédex : Niv. 14
+- presence-pokedex-seul : Grainipiot (273) → Pifeuil (274) @la — Pokédex : Niv. 14
+- presence-pokedex-seul : Grainipiot (273) → Pifeuil (274) @lgpe — Pokédex : Niv. 14
+- presence-pokedex-seul : Pifeuil (274) → Tengalice (275) @zadlc — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Pifeuil (274) → Tengalice (275) @za — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Pifeuil (274) → Tengalice (275) @la — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Pifeuil (274) → Tengalice (275) @lgpe — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @zadlc — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @za — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @svdisk — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @svmask — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @sv — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @swcrown — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @swisle — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @sw — Pokédex : Niv. 22
+- presence-pokedex-seul : Nirondelle (276) → Hélédelle (277) @lgpe — Pokédex : Niv. 22
+- presence-pokedex-seul : Goélise (278) → Bekipan (279) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Goélise (278) → Bekipan (279) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Goélise (278) → Bekipan (279) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Goélise (278) → Bekipan (279) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Tarsal (280) → Kirlia (281) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Kirlia (281) → Gardevoir (282) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Kirlia (281) → Gallame (475) @lgpe — Pokédex : Utiliser Pierre Aube, mâle uniquement
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @zadlc — Pokédex : Niv. 22
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @za — Pokédex : Niv. 22
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @swcrown — Pokédex : Niv. 22
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @swisle — Pokédex : Niv. 22
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @sw — Pokédex : Niv. 22
+- presence-pokedex-seul : Arakdo (283) → Maskadra (284) @lgpe — Pokédex : Niv. 22
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @zadlc — Pokédex : Niv. 23
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @za — Pokédex : Niv. 23
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @la — Pokédex : Niv. 23
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @swcrown — Pokédex : Niv. 23
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @swisle — Pokédex : Niv. 23
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @sw — Pokédex : Niv. 23
+- presence-pokedex-seul : Balignon (285) → Chapignon (286) @lgpe — Pokédex : Niv. 23
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Parecool (287) → Vigoroth (288) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Vigoroth (288) → Monaflèmit (289) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Ninjask (291) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Ningale (290) → Munja (292) @zadlc — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Ningale (290) → Munja (292) @za — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Ningale (290) → Munja (292) @svdisk — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Ningale (290) → Munja (292) @svmask — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Ningale (290) → Munja (292) @sv — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Ningale (290) → Munja (292) @la — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Ningale (290) → Munja (292) @lgpe — Pokédex : Niv. 20 avec une place libre dans l’équipe et une Poké Ball dans le sac
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Chuchmur (293) → Ramboum (294) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Ramboum (294) → Brouhabam (295) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @zadlc — Pokédex : Niv. 24
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @za — Pokédex : Niv. 24
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @la — Pokédex : Niv. 24
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @swcrown — Pokédex : Niv. 24
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @swisle — Pokédex : Niv. 24
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @sw — Pokédex : Niv. 24
+- presence-pokedex-seul : Makuhita (296) → Hariyama (297) @lgpe — Pokédex : Niv. 24
+- presence-pokedex-seul : Tarinor (299) → Tarinorme (476) @zadlc — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Tarinor (299) → Tarinorme (476) @za — Pokédex : Utiliser Pierre Foudre
+- methode : Tarinor (299) → Tarinorme (476) @la — objet Pokédex — / pokedata pierre foudre || Pokédex : Montée de niveau à : Mont Ardent | Montée de niveau à : Grand Canyon de Poni || pokedata : level-up {"location":"magnetic-field"} | use-item Pierre Foudre
+- presence-pokedex-seul : Tarinor (299) → Tarinorme (476) @swcrown — Pokédex : Montée de niveau à : Mont Ardent | Montée de niveau à : Grand Canyon de Poni
+- presence-pokedex-seul : Tarinor (299) → Tarinorme (476) @swisle — Pokédex : Montée de niveau à : Mont Ardent | Montée de niveau à : Grand Canyon de Poni
+- presence-pokedex-seul : Tarinor (299) → Tarinorme (476) @sw — Pokédex : Montée de niveau à : Mont Ardent | Montée de niveau à : Grand Canyon de Poni
+- presence-pokedex-seul : Tarinor (299) → Tarinorme (476) @lgpe — Pokédex : Montée de niveau à : Mont Ardent | Montée de niveau à : Grand Canyon de Poni
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @zadlc — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @za — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @svdisk — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @svmask — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @sv — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @la — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @swcrown — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @swisle — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @sw — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Skitty (300) → Delcatty (301) @lgpe — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Galekid (304) → Galegon (305) @svdisk — Pokédex : Niv. 32
+- presence-pokedex-seul : Galekid (304) → Galegon (305) @svmask — Pokédex : Niv. 32
+- presence-pokedex-seul : Galekid (304) → Galegon (305) @sv — Pokédex : Niv. 32
+- presence-pokedex-seul : Galekid (304) → Galegon (305) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Galekid (304) → Galegon (305) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Galegon (305) → Galeking (306) @svdisk — Pokédex : Niv. 42
+- presence-pokedex-seul : Galegon (305) → Galeking (306) @svmask — Pokédex : Niv. 42
+- presence-pokedex-seul : Galegon (305) → Galeking (306) @sv — Pokédex : Niv. 42
+- presence-pokedex-seul : Galegon (305) → Galeking (306) @la — Pokédex : Niv. 42
+- presence-pokedex-seul : Galegon (305) → Galeking (306) @lgpe — Pokédex : Niv. 42
+- presence-pokedex-seul : Méditikka (307) → Charmina (308) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Méditikka (307) → Charmina (308) @swcrown — Pokédex : Niv. 37
+- presence-pokedex-seul : Méditikka (307) → Charmina (308) @swisle — Pokédex : Niv. 37
+- presence-pokedex-seul : Méditikka (307) → Charmina (308) @sw — Pokédex : Niv. 37
+- presence-pokedex-seul : Méditikka (307) → Charmina (308) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Dynavolt (309) → Élecsprint (310) @svdisk — Pokédex : Niv. 26
+- presence-pokedex-seul : Dynavolt (309) → Élecsprint (310) @svmask — Pokédex : Niv. 26
+- presence-pokedex-seul : Dynavolt (309) → Élecsprint (310) @sv — Pokédex : Niv. 26
+- presence-pokedex-seul : Dynavolt (309) → Élecsprint (310) @la — Pokédex : Niv. 26
+- presence-pokedex-seul : Dynavolt (309) → Élecsprint (310) @lgpe — Pokédex : Niv. 26
+- presence-pokedex-seul : Rozbouton (406) → Rosélia (315) @svdisk — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour
+- presence-pokedex-seul : Rozbouton (406) → Rosélia (315) @svmask — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour
+- presence-pokedex-seul : Rozbouton (406) → Rosélia (315) @sv — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour
+- presence-pokedex-seul : Rozbouton (406) → Rosélia (315) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour
+- presence-pokedex-seul : Rosélia (315) → Roserade (407) @svdisk — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Rosélia (315) → Roserade (407) @svmask — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Rosélia (315) → Roserade (407) @sv — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Rosélia (315) → Roserade (407) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Gloupti (316) → Avaltout (317) @la — Pokédex : Niv. 26
+- presence-pokedex-seul : Gloupti (316) → Avaltout (317) @swcrown — Pokédex : Niv. 26
+- presence-pokedex-seul : Gloupti (316) → Avaltout (317) @swisle — Pokédex : Niv. 26
+- presence-pokedex-seul : Gloupti (316) → Avaltout (317) @sw — Pokédex : Niv. 26
+- presence-pokedex-seul : Gloupti (316) → Avaltout (317) @lgpe — Pokédex : Niv. 26
+- presence-pokedex-seul : Carvanha (318) → Sharpedo (319) @svdisk — Pokédex : Niv. 30
+- presence-pokedex-seul : Carvanha (318) → Sharpedo (319) @svmask — Pokédex : Niv. 30
+- presence-pokedex-seul : Carvanha (318) → Sharpedo (319) @sv — Pokédex : Niv. 30
+- presence-pokedex-seul : Carvanha (318) → Sharpedo (319) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Carvanha (318) → Sharpedo (319) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Wailmer (320) → Wailord (321) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Chamallot (322) → Camérupt (323) @la — Pokédex : Niv. 33
+- presence-pokedex-seul : Chamallot (322) → Camérupt (323) @swcrown — Pokédex : Niv. 33
+- presence-pokedex-seul : Chamallot (322) → Camérupt (323) @swisle — Pokédex : Niv. 33
+- presence-pokedex-seul : Chamallot (322) → Camérupt (323) @sw — Pokédex : Niv. 33
+- presence-pokedex-seul : Chamallot (322) → Camérupt (323) @lgpe — Pokédex : Niv. 33
+- presence-pokedex-seul : Spoink (325) → Groret (326) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Spoink (325) → Groret (326) @swcrown — Pokédex : Niv. 32
+- presence-pokedex-seul : Spoink (325) → Groret (326) @swisle — Pokédex : Niv. 32
+- presence-pokedex-seul : Spoink (325) → Groret (326) @sw — Pokédex : Niv. 32
+- presence-pokedex-seul : Spoink (325) → Groret (326) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Kraknoix (328) → Vibraninf (329) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Kraknoix (328) → Vibraninf (329) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Kraknoix (328) → Vibraninf (329) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Kraknoix (328) → Vibraninf (329) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Vibraninf (329) → Libégon (330) @zadlc — Pokédex : Niv. 45
+- presence-pokedex-seul : Vibraninf (329) → Libégon (330) @za — Pokédex : Niv. 45
+- presence-pokedex-seul : Vibraninf (329) → Libégon (330) @la — Pokédex : Niv. 45
+- presence-pokedex-seul : Vibraninf (329) → Libégon (330) @lgpe — Pokédex : Niv. 45
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @swcrown — Pokédex : Niv. 32
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @swisle — Pokédex : Niv. 32
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @sw — Pokédex : Niv. 32
+- presence-pokedex-seul : Cacnea (331) → Cacturne (332) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Tylton (333) → Altaria (334) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Tylton (333) → Altaria (334) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Barloche (339) → Barbicha (340) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Barloche (339) → Barbicha (340) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Barloche (339) → Barbicha (340) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Écrapince (341) → Colhomard (342) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Écrapince (341) → Colhomard (342) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Écrapince (341) → Colhomard (342) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Écrapince (341) → Colhomard (342) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @svdisk — Pokédex : Niv. 36
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @svmask — Pokédex : Niv. 36
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @sv — Pokédex : Niv. 36
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Balbuto (343) → Kaorine (344) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Lilia (345) → Vacilys (346) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Anorith (347) → Armaldo (348) @lgpe — Pokédex : Niv. 40
+- methode : Barpau (349) → Milobellus (350) @zadlc — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @za — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @svdisk — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @svmask — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @sv — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- presence-pokedex-seul : Barpau (349) → Milobellus (350) @la — Pokédex : Montée de niveau avec une beauté ≥ 170
+- methode : Barpau (349) → Milobellus (350) @swcrown — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @swisle — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @sw — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- presence-pokedex-seul : Barpau (349) → Milobellus (350) @lgpe — Pokédex : Montée de niveau avec une beauté ≥ 170
+- methode : Barpau (349) → Milobellus (350) @usum — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @sm — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- methode : Barpau (349) → Milobellus (350) @oras — objet tenu Pokédex — / pokedata bel'ecaille ; échange Pokédex non / pokedata oui || Pokédex : Montée de niveau avec une beauté ≥ 170 || pokedata : trade Bel’Écaille | level-up {"min_beauty":170}
+- presence-pokedex-seul : Polichombr (353) → Branette (354) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Polichombr (353) → Branette (354) @swcrown — Pokédex : Niv. 37
+- presence-pokedex-seul : Polichombr (353) → Branette (354) @swisle — Pokédex : Niv. 37
+- presence-pokedex-seul : Polichombr (353) → Branette (354) @sw — Pokédex : Niv. 37
+- presence-pokedex-seul : Polichombr (353) → Branette (354) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Skelénox (355) → Téraclope (356) @zadlc — Pokédex : Niv. 37
+- presence-pokedex-seul : Skelénox (355) → Téraclope (356) @za — Pokédex : Niv. 37
+- presence-pokedex-seul : Skelénox (355) → Téraclope (356) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Téraclope (356) → Noctunoir (477) @zadlc — Pokédex : Échange, en tenant Tissu Fauche
+- presence-pokedex-seul : Téraclope (356) → Noctunoir (477) @za — Pokédex : Échange, en tenant Tissu Fauche
+- methode : Téraclope (356) → Noctunoir (477) @la — objet Pokédex — / pokedata tissu fauche ; objet tenu Pokédex tissu fauche / pokedata — ; échange Pokédex oui / pokedata non || Pokédex : Échange, en tenant Tissu Fauche || pokedata : use-item Tissu Fauche
+- presence-pokedex-seul : Téraclope (356) → Noctunoir (477) @lgpe — Pokédex : Échange, en tenant Tissu Fauche
+- presence-pokedex-seul : Korillon (433) → Éoko (358) @swcrown — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220), de nuit
+- presence-pokedex-seul : Korillon (433) → Éoko (358) @swisle — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220), de nuit
+- presence-pokedex-seul : Korillon (433) → Éoko (358) @sw — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220), de nuit
+- presence-pokedex-seul : Korillon (433) → Éoko (358) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220), de nuit
+- presence-pokedex-seul : Stalgamin (361) → Oniglali (362) @lgpe — Pokédex : Niv. 42
+- presence-pokedex-seul : Stalgamin (361) → Momartik (478) @lgpe — Pokédex : Utiliser Pierre Aube, femelle uniquement
+- presence-pokedex-seul : Obalie (363) → Phogleur (364) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Obalie (363) → Phogleur (364) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Obalie (363) → Phogleur (364) @svdisk — Pokédex : Niv. 32
+- presence-pokedex-seul : Obalie (363) → Phogleur (364) @svmask — Pokédex : Niv. 32
+- presence-pokedex-seul : Obalie (363) → Phogleur (364) @sv — Pokédex : Niv. 32
+- presence-pokedex-seul : Obalie (363) → Phogleur (364) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Phogleur (364) → Kaimorse (365) @zadlc — Pokédex : Niv. 44
+- presence-pokedex-seul : Phogleur (364) → Kaimorse (365) @za — Pokédex : Niv. 44
+- presence-pokedex-seul : Phogleur (364) → Kaimorse (365) @svdisk — Pokédex : Niv. 44
+- presence-pokedex-seul : Phogleur (364) → Kaimorse (365) @svmask — Pokédex : Niv. 44
+- presence-pokedex-seul : Phogleur (364) → Kaimorse (365) @sv — Pokédex : Niv. 44
+- presence-pokedex-seul : Phogleur (364) → Kaimorse (365) @lgpe — Pokédex : Niv. 44
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @zadlc — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @za — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @svdisk — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @svmask — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @sv — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @la — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @swcrown — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @swisle — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @sw — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Serpang (367) @lgpe — Pokédex : Échange, en tenant Dent Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @zadlc — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @za — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @svdisk — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @svmask — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @sv — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @la — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @swcrown — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @swisle — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @sw — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Coquiperl (366) → Rosabyss (368) @lgpe — Pokédex : Échange, en tenant Écaille Océan
+- presence-pokedex-seul : Draby (371) → Drackhaus (372) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Draby (371) → Drackhaus (372) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Drackhaus (372) → Drattak (373) @la — Pokédex : Niv. 50
+- presence-pokedex-seul : Drackhaus (372) → Drattak (373) @lgpe — Pokédex : Niv. 50
+- presence-pokedex-seul : Terhal (374) → Métang (375) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Terhal (374) → Métang (375) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Métang (375) → Métalosse (376) @la — Pokédex : Niv. 45
+- presence-pokedex-seul : Métang (375) → Métalosse (376) @lgpe — Pokédex : Niv. 45
+- presence-pokedex-seul : Tortipouss (387) → Boskara (388) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Tortipouss (387) → Boskara (388) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Tortipouss (387) → Boskara (388) @swcrown — Pokédex : Niv. 18
+- presence-pokedex-seul : Tortipouss (387) → Boskara (388) @swisle — Pokédex : Niv. 18
+- presence-pokedex-seul : Tortipouss (387) → Boskara (388) @sw — Pokédex : Niv. 18
+- presence-pokedex-seul : Tortipouss (387) → Boskara (388) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Boskara (388) → Torterra (389) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Boskara (388) → Torterra (389) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Boskara (388) → Torterra (389) @swcrown — Pokédex : Niv. 32
+- presence-pokedex-seul : Boskara (388) → Torterra (389) @swisle — Pokédex : Niv. 32
+- presence-pokedex-seul : Boskara (388) → Torterra (389) @sw — Pokédex : Niv. 32
+- presence-pokedex-seul : Boskara (388) → Torterra (389) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Ouisticram (390) → Chimpenfeu (391) @zadlc — Pokédex : Niv. 14
+- presence-pokedex-seul : Ouisticram (390) → Chimpenfeu (391) @za — Pokédex : Niv. 14
+- presence-pokedex-seul : Ouisticram (390) → Chimpenfeu (391) @swcrown — Pokédex : Niv. 14
+- presence-pokedex-seul : Ouisticram (390) → Chimpenfeu (391) @swisle — Pokédex : Niv. 14
+- presence-pokedex-seul : Ouisticram (390) → Chimpenfeu (391) @sw — Pokédex : Niv. 14
+- presence-pokedex-seul : Ouisticram (390) → Chimpenfeu (391) @lgpe — Pokédex : Niv. 14
+- presence-pokedex-seul : Chimpenfeu (391) → Simiabraz (392) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Chimpenfeu (391) → Simiabraz (392) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Chimpenfeu (391) → Simiabraz (392) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Chimpenfeu (391) → Simiabraz (392) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Chimpenfeu (391) → Simiabraz (392) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Chimpenfeu (391) → Simiabraz (392) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Tiplouf (393) → Prinplouf (394) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Tiplouf (393) → Prinplouf (394) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Tiplouf (393) → Prinplouf (394) @swcrown — Pokédex : Niv. 16
+- presence-pokedex-seul : Tiplouf (393) → Prinplouf (394) @swisle — Pokédex : Niv. 16
+- presence-pokedex-seul : Tiplouf (393) → Prinplouf (394) @sw — Pokédex : Niv. 16
+- presence-pokedex-seul : Tiplouf (393) → Prinplouf (394) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Prinplouf (394) → Pingoléon (395) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Prinplouf (394) → Pingoléon (395) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Prinplouf (394) → Pingoléon (395) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Prinplouf (394) → Pingoléon (395) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Prinplouf (394) → Pingoléon (395) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Prinplouf (394) → Pingoléon (395) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Étourmi (396) → Étourvol (397) @swcrown — Pokédex : Niv. 14
+- presence-pokedex-seul : Étourmi (396) → Étourvol (397) @swisle — Pokédex : Niv. 14
+- presence-pokedex-seul : Étourmi (396) → Étourvol (397) @sw — Pokédex : Niv. 14
+- presence-pokedex-seul : Étourmi (396) → Étourvol (397) @lgpe — Pokédex : Niv. 14
+- presence-pokedex-seul : Étourvol (397) → Étouraptor (398) @swcrown — Pokédex : Niv. 34
+- presence-pokedex-seul : Étourvol (397) → Étouraptor (398) @swisle — Pokédex : Niv. 34
+- presence-pokedex-seul : Étourvol (397) → Étouraptor (398) @sw — Pokédex : Niv. 34
+- presence-pokedex-seul : Étourvol (397) → Étouraptor (398) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @zadlc — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @za — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @svdisk — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @svmask — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @sv — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @swcrown — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @swisle — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @sw — Pokédex : Niv. 15
+- presence-pokedex-seul : Keunotor (399) → Castorno (400) @lgpe — Pokédex : Niv. 15
+- presence-pokedex-seul : Crikzik (401) → Mélokrik (402) @zadlc — Pokédex : Niv. 10
+- presence-pokedex-seul : Crikzik (401) → Mélokrik (402) @za — Pokédex : Niv. 10
+- presence-pokedex-seul : Crikzik (401) → Mélokrik (402) @swcrown — Pokédex : Niv. 10
+- presence-pokedex-seul : Crikzik (401) → Mélokrik (402) @swisle — Pokédex : Niv. 10
+- presence-pokedex-seul : Crikzik (401) → Mélokrik (402) @sw — Pokédex : Niv. 10
+- presence-pokedex-seul : Crikzik (401) → Mélokrik (402) @lgpe — Pokédex : Niv. 10
+- presence-pokedex-seul : Lixy (403) → Luxio (404) @zadlc — Pokédex : Niv. 15
+- presence-pokedex-seul : Lixy (403) → Luxio (404) @za — Pokédex : Niv. 15
+- presence-pokedex-seul : Lixy (403) → Luxio (404) @lgpe — Pokédex : Niv. 15
+- presence-pokedex-seul : Luxio (404) → Luxray (405) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Luxio (404) → Luxray (405) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Luxio (404) → Luxray (405) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Kranidos (408) → Charkos (409) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Kranidos (408) → Charkos (409) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Kranidos (408) → Charkos (409) @swcrown — Pokédex : Niv. 30
+- presence-pokedex-seul : Kranidos (408) → Charkos (409) @swisle — Pokédex : Niv. 30
+- presence-pokedex-seul : Kranidos (408) → Charkos (409) @sw — Pokédex : Niv. 30
+- presence-pokedex-seul : Kranidos (408) → Charkos (409) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Dinoclier (410) → Bastiodon (411) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Dinoclier (410) → Bastiodon (411) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Dinoclier (410) → Bastiodon (411) @swcrown — Pokédex : Niv. 30
+- presence-pokedex-seul : Dinoclier (410) → Bastiodon (411) @swisle — Pokédex : Niv. 30
+- presence-pokedex-seul : Dinoclier (410) → Bastiodon (411) @sw — Pokédex : Niv. 30
+- presence-pokedex-seul : Dinoclier (410) → Bastiodon (411) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @zadlc — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @za — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @svdisk — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @svmask — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @sv — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @swcrown — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @swisle — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @sw — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Cheniselle (413) @lgpe — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @zadlc — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @za — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @svdisk — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @svmask — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @sv — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @swcrown — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @swisle — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @sw — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Sable (412-sandy) → Cheniselle Sable (413-sandy) @lgpe — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @zadlc — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @za — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @svdisk — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @svmask — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @sv — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @swcrown — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @swisle — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @sw — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti Déchet (412-trash) → Cheniselle Déchet (413-trash) @lgpe — Pokédex : Niv. 20, femelle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @zadlc — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @za — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @svdisk — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @svmask — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @sv — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @swcrown — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @swisle — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @sw — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Cheniti (412) → Papilord (414) @lgpe — Pokédex : Niv. 20, mâle uniquement
+- presence-pokedex-seul : Apitrini (415) → Apireine (416) @zadlc — Pokédex : Niv. 21, femelle uniquement
+- presence-pokedex-seul : Apitrini (415) → Apireine (416) @za — Pokédex : Niv. 21, femelle uniquement
+- presence-pokedex-seul : Apitrini (415) → Apireine (416) @lgpe — Pokédex : Niv. 21, femelle uniquement
+- presence-pokedex-seul : Mustébouée (418) → Mustéflott (419) @zadlc — Pokédex : Niv. 26
+- presence-pokedex-seul : Mustébouée (418) → Mustéflott (419) @za — Pokédex : Niv. 26
+- presence-pokedex-seul : Mustébouée (418) → Mustéflott (419) @swcrown — Pokédex : Niv. 26
+- presence-pokedex-seul : Mustébouée (418) → Mustéflott (419) @swisle — Pokédex : Niv. 26
+- presence-pokedex-seul : Mustébouée (418) → Mustéflott (419) @sw — Pokédex : Niv. 26
+- presence-pokedex-seul : Mustébouée (418) → Mustéflott (419) @lgpe — Pokédex : Niv. 26
+- presence-pokedex-seul : Ceribou (420) → Ceriflor (421) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Ceribou (420) → Ceriflor (421) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Ceribou (420) → Ceriflor (421) @svdisk — Pokédex : Niv. 25
+- presence-pokedex-seul : Ceribou (420) → Ceriflor (421) @svmask — Pokédex : Niv. 25
+- presence-pokedex-seul : Ceribou (420) → Ceriflor (421) @sv — Pokédex : Niv. 25
+- presence-pokedex-seul : Ceribou (420) → Ceriflor (421) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Sancoki (422) → Tritosor (423) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Sancoki (422) → Tritosor (423) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Sancoki (422) → Tritosor (423) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Sancoki Mer Orient (422-east) → Tritosor Mer Orient (423-east) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Sancoki Mer Orient (422-east) → Tritosor Mer Orient (423-east) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Sancoki Mer Orient (422-east) → Tritosor Mer Orient (423-east) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Baudrive (425) → Grodrive (426) @zadlc — Pokédex : Niv. 28
+- presence-pokedex-seul : Baudrive (425) → Grodrive (426) @za — Pokédex : Niv. 28
+- presence-pokedex-seul : Baudrive (425) → Grodrive (426) @lgpe — Pokédex : Niv. 28
+- presence-pokedex-seul : Laporeille (427) → Lockpin (428) @svdisk — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Laporeille (427) → Lockpin (428) @svmask — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Laporeille (427) → Lockpin (428) @sv — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Laporeille (427) → Lockpin (428) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @svdisk — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @svmask — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @sv — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @swcrown — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @swisle — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @sw — Pokédex : Niv. 38
+- presence-pokedex-seul : Chaglam (431) → Chaffreux (432) @lgpe — Pokédex : Niv. 38
+- presence-pokedex-seul : Moufouette (434) → Moufflair (435) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Moufouette (434) → Moufflair (435) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Moufouette (434) → Moufflair (435) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Archéomire (436) → Archéodong (437) @zadlc — Pokédex : Niv. 33
+- presence-pokedex-seul : Archéomire (436) → Archéodong (437) @za — Pokédex : Niv. 33
+- presence-pokedex-seul : Archéomire (436) → Archéodong (437) @lgpe — Pokédex : Niv. 33
+- presence-pokedex-seul : Griknot (443) → Carmache (444) @lgpe — Pokédex : Niv. 24
+- presence-pokedex-seul : Carmache (444) → Carchacrok (445) @lgpe — Pokédex : Niv. 48
+- presence-pokedex-seul : Riolu (447) → Lucario (448) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de jour
+- presence-pokedex-seul : Hippopotas (449) → Hippodocus (450) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Rapion (451) → Drascore (452) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Rapion (451) → Drascore (452) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Rapion (451) → Drascore (452) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Rapion (451) → Drascore (452) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Rapion (451) → Drascore (452) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Rapion (451) → Drascore (452) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Cradopaud (453) → Coatox (454) @zadlc — Pokédex : Niv. 37
+- presence-pokedex-seul : Cradopaud (453) → Coatox (454) @za — Pokédex : Niv. 37
+- presence-pokedex-seul : Cradopaud (453) → Coatox (454) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Écayon (456) → Luminéon (457) @zadlc — Pokédex : Niv. 31
+- presence-pokedex-seul : Écayon (456) → Luminéon (457) @za — Pokédex : Niv. 31
+- presence-pokedex-seul : Écayon (456) → Luminéon (457) @swcrown — Pokédex : Niv. 31
+- presence-pokedex-seul : Écayon (456) → Luminéon (457) @swisle — Pokédex : Niv. 31
+- presence-pokedex-seul : Écayon (456) → Luminéon (457) @sw — Pokédex : Niv. 31
+- presence-pokedex-seul : Écayon (456) → Luminéon (457) @lgpe — Pokédex : Niv. 31
+- presence-pokedex-seul : Blizzi (459) → Blizzaroi (460) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @zadlc — Pokédex : Niv. 17
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @za — Pokédex : Niv. 17
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @la — Pokédex : Niv. 17
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @swcrown — Pokédex : Niv. 17
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @swisle — Pokédex : Niv. 17
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @sw — Pokédex : Niv. 17
+- presence-pokedex-seul : Vipélierre (495) → Lianaja (496) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Lianaja (496) → Majaspic (497) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Gruikui (498) → Grotichon (499) @la — Pokédex : Niv. 17
+- presence-pokedex-seul : Gruikui (498) → Grotichon (499) @swcrown — Pokédex : Niv. 17
+- presence-pokedex-seul : Gruikui (498) → Grotichon (499) @swisle — Pokédex : Niv. 17
+- presence-pokedex-seul : Gruikui (498) → Grotichon (499) @sw — Pokédex : Niv. 17
+- presence-pokedex-seul : Gruikui (498) → Grotichon (499) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Grotichon (499) → Roitiflam (500) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Grotichon (499) → Roitiflam (500) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Grotichon (499) → Roitiflam (500) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Grotichon (499) → Roitiflam (500) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Grotichon (499) → Roitiflam (500) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Moustillon (501) → Mateloutre (502) @zadlc — Pokédex : Niv. 17
+- presence-pokedex-seul : Moustillon (501) → Mateloutre (502) @za — Pokédex : Niv. 17
+- presence-pokedex-seul : Moustillon (501) → Mateloutre (502) @swcrown — Pokédex : Niv. 17
+- presence-pokedex-seul : Moustillon (501) → Mateloutre (502) @swisle — Pokédex : Niv. 17
+- presence-pokedex-seul : Moustillon (501) → Mateloutre (502) @sw — Pokédex : Niv. 17
+- presence-pokedex-seul : Moustillon (501) → Mateloutre (502) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral (503) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Mateloutre (502) → Clamiral de Hisui (503-hisui) @zadlc — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Mateloutre (502) → Clamiral de Hisui (503-hisui) @za — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Mateloutre (502) → Clamiral de Hisui (503-hisui) @svdisk — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Mateloutre (502) → Clamiral de Hisui (503-hisui) @svmask — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Mateloutre (502) → Clamiral de Hisui (503-hisui) @sv — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @swcrown — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @swisle — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @sw — Pokédex : Niv. 20
+- presence-pokedex-seul : Ratentif (504) → Miradar (505) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @svdisk — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @svmask — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @sv — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchiot (506) → Ponchien (507) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @svdisk — Pokédex : Niv. 32
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @svmask — Pokédex : Niv. 32
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @sv — Pokédex : Niv. 32
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Ponchien (507) → Mastouffe (508) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Chacripan (509) → Léopardus (510) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Chacripan (509) → Léopardus (510) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Chacripan (509) → Léopardus (510) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Chacripan (509) → Léopardus (510) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Chacripan (509) → Léopardus (510) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @svdisk — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @svmask — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @sv — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @la — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @swcrown — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @swisle — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @sw — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Feuillajou (511) → Feuiloutan (512) @lgpe — Pokédex : Utiliser Pierre Plante
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @svdisk — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @svmask — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @sv — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @la — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @swcrown — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @swisle — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @sw — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flamajou (513) → Flamoutan (514) @lgpe — Pokédex : Utiliser Pierre Feu
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @svdisk — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @svmask — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @sv — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @la — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @swcrown — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @swisle — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @sw — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Flotajou (515) → Flotoutan (516) @lgpe — Pokédex : Utiliser Pierre Eau
+- presence-pokedex-seul : Munna (517) → Mushana (518) @svdisk — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Munna (517) → Mushana (518) @svmask — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Munna (517) → Mushana (518) @sv — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Munna (517) → Mushana (518) @la — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Munna (517) → Mushana (518) @lgpe — Pokédex : Utiliser Pierre Lune
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @zadlc — Pokédex : Niv. 21
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @za — Pokédex : Niv. 21
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @svdisk — Pokédex : Niv. 21
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @svmask — Pokédex : Niv. 21
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @sv — Pokédex : Niv. 21
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @la — Pokédex : Niv. 21
+- presence-pokedex-seul : Poichigeon (519) → Colombeau (520) @lgpe — Pokédex : Niv. 21
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @svdisk — Pokédex : Niv. 32
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @svmask — Pokédex : Niv. 32
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @sv — Pokédex : Niv. 32
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Colombeau (520) → Déflaisan (521) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @zadlc — Pokédex : Niv. 27
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @za — Pokédex : Niv. 27
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @la — Pokédex : Niv. 27
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @swcrown — Pokédex : Niv. 27
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @swisle — Pokédex : Niv. 27
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @sw — Pokédex : Niv. 27
+- presence-pokedex-seul : Zébibron (522) → Zéblitz (523) @lgpe — Pokédex : Niv. 27
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @svdisk — Pokédex : Niv. 25
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @svmask — Pokédex : Niv. 25
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @sv — Pokédex : Niv. 25
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Nodulithe (524) → Géolithe (525) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @zadlc — Pokédex : Échange
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @za — Pokédex : Échange
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @sv — Pokédex : Échange
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @la — Pokédex : Échange
+- presence-pokedex-seul : Géolithe (525) → Gigalithe (526) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @svdisk — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @svmask — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @sv — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Chovsourir (527) → Rhinolove (528) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Rototaupe (529) → Minotaupe (530) @la — Pokédex : Niv. 31
+- presence-pokedex-seul : Rototaupe (529) → Minotaupe (530) @lgpe — Pokédex : Niv. 31
+- presence-pokedex-seul : Charpenti (532) → Ouvrifier (533) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Charpenti (532) → Ouvrifier (533) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Charpenti (532) → Ouvrifier (533) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Charpenti (532) → Ouvrifier (533) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Ouvrifier (533) → Bétochef (534) @zadlc — Pokédex : Échange
+- presence-pokedex-seul : Ouvrifier (533) → Bétochef (534) @za — Pokédex : Échange
+- presence-pokedex-seul : Ouvrifier (533) → Bétochef (534) @la — Pokédex : Échange
+- presence-pokedex-seul : Ouvrifier (533) → Bétochef (534) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @svdisk — Pokédex : Niv. 25
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @svmask — Pokédex : Niv. 25
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @sv — Pokédex : Niv. 25
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Tritonde (535) → Batracné (536) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @svdisk — Pokédex : Niv. 36
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @svmask — Pokédex : Niv. 36
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @sv — Pokédex : Niv. 36
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Batracné (536) → Crapustule (537) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @swcrown — Pokédex : Niv. 20
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @swisle — Pokédex : Niv. 20
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @sw — Pokédex : Niv. 20
+- presence-pokedex-seul : Larveyette (540) → Couverdure (541) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @swcrown — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @swisle — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @sw — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Couverdure (541) → Manternel (542) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 220)
+- presence-pokedex-seul : Venipatte (543) → Scobolide (544) @svdisk — Pokédex : Niv. 22
+- presence-pokedex-seul : Venipatte (543) → Scobolide (544) @svmask — Pokédex : Niv. 22
+- presence-pokedex-seul : Venipatte (543) → Scobolide (544) @sv — Pokédex : Niv. 22
+- presence-pokedex-seul : Venipatte (543) → Scobolide (544) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Venipatte (543) → Scobolide (544) @lgpe — Pokédex : Niv. 22
+- presence-pokedex-seul : Scobolide (544) → Brutapode (545) @svdisk — Pokédex : Niv. 30
+- presence-pokedex-seul : Scobolide (544) → Brutapode (545) @svmask — Pokédex : Niv. 30
+- presence-pokedex-seul : Scobolide (544) → Brutapode (545) @sv — Pokédex : Niv. 30
+- presence-pokedex-seul : Scobolide (544) → Brutapode (545) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Scobolide (544) → Brutapode (545) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Doudouvet (546) → Farfaduvet (547) @zadlc — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Doudouvet (546) → Farfaduvet (547) @za — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Doudouvet (546) → Farfaduvet (547) @la — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Doudouvet (546) → Farfaduvet (547) @lgpe — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Chlorobule (548) → Fragilady (549) @zadlc — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Chlorobule (548) → Fragilady (549) @za — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Chlorobule (548) → Fragilady (549) @la — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Chlorobule (548) → Fragilady (549) @lgpe — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Chlorobule (548) → Fragilady de Hisui (549-hisui) @zadlc — Pokédex : Utiliser Pierre Soleil, à Hisui
+- presence-pokedex-seul : Chlorobule (548) → Fragilady de Hisui (549-hisui) @za — Pokédex : Utiliser Pierre Soleil, à Hisui
+- presence-pokedex-seul : Chlorobule (548) → Fragilady de Hisui (549-hisui) @svdisk — Pokédex : Utiliser Pierre Soleil, à Hisui
+- presence-pokedex-seul : Chlorobule (548) → Fragilady de Hisui (549-hisui) @svmask — Pokédex : Utiliser Pierre Soleil, à Hisui
+- presence-pokedex-seul : Chlorobule (548) → Fragilady de Hisui (549-hisui) @sv — Pokédex : Utiliser Pierre Soleil, à Hisui
+- presence-pokedex-seul : Bargantua Motif Blanc (550-white-striped) → Paragruel (902) @zadlc — Pokédex : Subir au moins 294 PV de dégâts de contrecoup, mâle uniquement
+- presence-pokedex-seul : Bargantua Motif Blanc (550-white-striped) → Paragruel (902) @za — Pokédex : Subir au moins 294 PV de dégâts de contrecoup, mâle uniquement
+- presence-pokedex-seul : Bargantua Motif Blanc (550-white-striped) → Paragruel femelle (902-female) @zadlc — Pokédex : Subir au moins 294 PV de dégâts de contrecoup, femelle uniquement
+- presence-pokedex-seul : Bargantua Motif Blanc (550-white-striped) → Paragruel femelle (902-female) @za — Pokédex : Subir au moins 294 PV de dégâts de contrecoup, femelle uniquement
+- presence-pokedex-seul : Mascaïman (551) → Escroco (552) @la — Pokédex : Niv. 29
+- presence-pokedex-seul : Mascaïman (551) → Escroco (552) @lgpe — Pokédex : Niv. 29
+- presence-pokedex-seul : Escroco (552) → Crocorible (553) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Escroco (552) → Crocorible (553) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @svdisk — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @svmask — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @sv — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond (554) → Darumacho (555) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Darumarond de Galar (554-galar) → Darumacho de Galar Mode Normal (555-galar-standard) @zadlc — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Darumarond de Galar (554-galar) → Darumacho de Galar Mode Normal (555-galar-standard) @za — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Darumarond de Galar (554-galar) → Darumacho de Galar Mode Normal (555-galar-standard) @svdisk — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Darumarond de Galar (554-galar) → Darumacho de Galar Mode Normal (555-galar-standard) @svmask — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Darumarond de Galar (554-galar) → Darumacho de Galar Mode Normal (555-galar-standard) @sv — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Darumarond de Galar (554-galar) → Darumacho de Galar Mode Normal (555-galar-standard) @la — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @svdisk — Pokédex : Niv. 34
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @svmask — Pokédex : Niv. 34
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @sv — Pokédex : Niv. 34
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Crabicoque (557) → Crabaraque (558) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Baggiguane (559) → Baggaïd (560) @la — Pokédex : Niv. 39
+- presence-pokedex-seul : Baggiguane (559) → Baggaïd (560) @lgpe — Pokédex : Niv. 39
+- presence-pokedex-seul : Tutafeh (562) → Tutankafer (563) @svdisk — Pokédex : Niv. 34
+- presence-pokedex-seul : Tutafeh (562) → Tutankafer (563) @svmask — Pokédex : Niv. 34
+- presence-pokedex-seul : Tutafeh (562) → Tutankafer (563) @sv — Pokédex : Niv. 34
+- presence-pokedex-seul : Tutafeh (562) → Tutankafer (563) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Tutafeh (562) → Tutankafer (563) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Tutafeh de Galar (562-galar) → Tutétékri (867) @svdisk — Pokédex : Subir au moins 49 PV de dégâts dans un combat, puis passer sous l’arche de pierre, à : Fosse des Sables
+- presence-pokedex-seul : Tutafeh de Galar (562-galar) → Tutétékri (867) @svmask — Pokédex : Subir au moins 49 PV de dégâts dans un combat, puis passer sous l’arche de pierre, à : Fosse des Sables
+- presence-pokedex-seul : Tutafeh de Galar (562-galar) → Tutétékri (867) @sv — Pokédex : Subir au moins 49 PV de dégâts dans un combat, puis passer sous l’arche de pierre, à : Fosse des Sables
+- presence-pokedex-seul : Tutafeh de Galar (562-galar) → Tutétékri (867) @la — Pokédex : Subir au moins 49 PV de dégâts dans un combat, puis passer sous l’arche de pierre, à : Fosse des Sables
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @zadlc — Pokédex : Niv. 37
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @za — Pokédex : Niv. 37
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @svdisk — Pokédex : Niv. 37
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @svmask — Pokédex : Niv. 37
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @sv — Pokédex : Niv. 37
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Carapagos (564) → Mégapagos (565) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @zadlc — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @za — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @svdisk — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @svmask — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @sv — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Arkéapti (566) → Aéroptéryx (567) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Miamiasme (568) → Miasmax (569) @svdisk — Pokédex : Niv. 36
+- presence-pokedex-seul : Miamiasme (568) → Miasmax (569) @svmask — Pokédex : Niv. 36
+- presence-pokedex-seul : Miamiasme (568) → Miasmax (569) @sv — Pokédex : Niv. 36
+- presence-pokedex-seul : Miamiasme (568) → Miasmax (569) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Miamiasme (568) → Miasmax (569) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Zorua (570) → Zoroark (571) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Zorua (570) → Zoroark (571) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Zorua (570) → Zoroark (571) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Zorua (570) → Zoroark (571) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Zorua de Hisui (570-hisui) → Zoroark de Hisui (571-hisui) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Zorua de Hisui (570-hisui) → Zoroark de Hisui (571-hisui) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Chinchidou (572) → Pashmilla (573) @zadlc — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Chinchidou (572) → Pashmilla (573) @za — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Chinchidou (572) → Pashmilla (573) @la — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Chinchidou (572) → Pashmilla (573) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Scrutella (574) → Mesmérella (575) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Scrutella (574) → Mesmérella (575) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Scrutella (574) → Mesmérella (575) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Scrutella (574) → Mesmérella (575) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Mesmérella (575) → Sidérella (576) @zadlc — Pokédex : Niv. 41
+- presence-pokedex-seul : Mesmérella (575) → Sidérella (576) @za — Pokédex : Niv. 41
+- presence-pokedex-seul : Mesmérella (575) → Sidérella (576) @la — Pokédex : Niv. 41
+- presence-pokedex-seul : Mesmérella (575) → Sidérella (576) @lgpe — Pokédex : Niv. 41
+- presence-pokedex-seul : Nucléos (577) → Méios (578) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Nucléos (577) → Méios (578) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Nucléos (577) → Méios (578) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Nucléos (577) → Méios (578) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Méios (578) → Symbios (579) @zadlc — Pokédex : Niv. 41
+- presence-pokedex-seul : Méios (578) → Symbios (579) @za — Pokédex : Niv. 41
+- presence-pokedex-seul : Méios (578) → Symbios (579) @la — Pokédex : Niv. 41
+- presence-pokedex-seul : Méios (578) → Symbios (579) @lgpe — Pokédex : Niv. 41
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @swcrown — Pokédex : Niv. 35
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @swisle — Pokédex : Niv. 35
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @sw — Pokédex : Niv. 35
+- presence-pokedex-seul : Couaneton (580) → Lakmécygne (581) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Sorbébé (582) → Sorboul (583) @svdisk — Pokédex : Niv. 35
+- presence-pokedex-seul : Sorbébé (582) → Sorboul (583) @svmask — Pokédex : Niv. 35
+- presence-pokedex-seul : Sorbébé (582) → Sorboul (583) @sv — Pokédex : Niv. 35
+- presence-pokedex-seul : Sorbébé (582) → Sorboul (583) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Sorbébé (582) → Sorboul (583) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Sorboul (583) → Sorbouboul (584) @svdisk — Pokédex : Niv. 47
+- presence-pokedex-seul : Sorboul (583) → Sorbouboul (584) @svmask — Pokédex : Niv. 47
+- presence-pokedex-seul : Sorboul (583) → Sorbouboul (584) @sv — Pokédex : Niv. 47
+- presence-pokedex-seul : Sorboul (583) → Sorbouboul (584) @la — Pokédex : Niv. 47
+- presence-pokedex-seul : Sorboul (583) → Sorbouboul (584) @lgpe — Pokédex : Niv. 47
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @swcrown — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @swisle — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @sw — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim (585) → Haydaim (586) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @swcrown — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @swisle — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @sw — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Été (585-summer) → Haydaim Forme Été (586-summer) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @swcrown — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @swisle — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @sw — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Automne (585-autumn) → Haydaim Forme Automne (586-autumn) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @swcrown — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @swisle — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @sw — Pokédex : Niv. 34
+- presence-pokedex-seul : Vivaldaim Forme Hiver (585-winter) → Haydaim Forme Hiver (586-winter) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @zadlc — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @za — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @svdisk — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @svmask — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @sv — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @la — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Carabing (588) → Lançargot (589) @lgpe — Pokédex : Échange contre Escargaume
+- presence-pokedex-seul : Trompignon (590) → Gaulet (591) @la — Pokédex : Niv. 39
+- presence-pokedex-seul : Trompignon (590) → Gaulet (591) @lgpe — Pokédex : Niv. 39
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Viskuse (592) → Moyade (593) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Statitik (595) → Mygavolt (596) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Statitik (595) → Mygavolt (596) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Statitik (595) → Mygavolt (596) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Statitik (595) → Mygavolt (596) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @svdisk — Pokédex : Niv. 40
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @svmask — Pokédex : Niv. 40
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @sv — Pokédex : Niv. 40
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Grindur (597) → Noacier (598) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Tic (599) → Clic (600) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Tic (599) → Clic (600) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Tic (599) → Clic (600) @svdisk — Pokédex : Niv. 38
+- presence-pokedex-seul : Tic (599) → Clic (600) @svmask — Pokédex : Niv. 38
+- presence-pokedex-seul : Tic (599) → Clic (600) @sv — Pokédex : Niv. 38
+- presence-pokedex-seul : Tic (599) → Clic (600) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Tic (599) → Clic (600) @lgpe — Pokédex : Niv. 38
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @zadlc — Pokédex : Niv. 49
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @za — Pokédex : Niv. 49
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @svdisk — Pokédex : Niv. 49
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @svmask — Pokédex : Niv. 49
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @sv — Pokédex : Niv. 49
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @la — Pokédex : Niv. 49
+- presence-pokedex-seul : Clic (600) → Cliticlic (601) @lgpe — Pokédex : Niv. 49
+- presence-pokedex-seul : Anchwatt (602) → Lampéroie (603) @la — Pokédex : Niv. 39
+- presence-pokedex-seul : Anchwatt (602) → Lampéroie (603) @swcrown — Pokédex : Niv. 39
+- presence-pokedex-seul : Anchwatt (602) → Lampéroie (603) @swisle — Pokédex : Niv. 39
+- presence-pokedex-seul : Anchwatt (602) → Lampéroie (603) @sw — Pokédex : Niv. 39
+- presence-pokedex-seul : Anchwatt (602) → Lampéroie (603) @lgpe — Pokédex : Niv. 39
+- presence-pokedex-seul : Lampéroie (603) → Ohmassacre (604) @la — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Lampéroie (603) → Ohmassacre (604) @swcrown — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Lampéroie (603) → Ohmassacre (604) @swisle — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Lampéroie (603) → Ohmassacre (604) @sw — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Lampéroie (603) → Ohmassacre (604) @lgpe — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @zadlc — Pokédex : Niv. 42
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @za — Pokédex : Niv. 42
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @svdisk — Pokédex : Niv. 42
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @svmask — Pokédex : Niv. 42
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @sv — Pokédex : Niv. 42
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @la — Pokédex : Niv. 42
+- presence-pokedex-seul : Lewsor (605) → Neitram (606) @lgpe — Pokédex : Niv. 42
+- presence-pokedex-seul : Funécire (607) → Mélancolux (608) @la — Pokédex : Niv. 41
+- presence-pokedex-seul : Funécire (607) → Mélancolux (608) @lgpe — Pokédex : Niv. 41
+- presence-pokedex-seul : Mélancolux (608) → Lugulabre (609) @la — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Mélancolux (608) → Lugulabre (609) @lgpe — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Coupenotte (610) → Incisache (611) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Coupenotte (610) → Incisache (611) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Coupenotte (610) → Incisache (611) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Coupenotte (610) → Incisache (611) @lgpe — Pokédex : Niv. 38
+- presence-pokedex-seul : Incisache (611) → Tranchodon (612) @zadlc — Pokédex : Niv. 48
+- presence-pokedex-seul : Incisache (611) → Tranchodon (612) @za — Pokédex : Niv. 48
+- presence-pokedex-seul : Incisache (611) → Tranchodon (612) @la — Pokédex : Niv. 48
+- presence-pokedex-seul : Incisache (611) → Tranchodon (612) @lgpe — Pokédex : Niv. 48
+- presence-pokedex-seul : Polarhume (613) → Polagriffe (614) @zadlc — Pokédex : Niv. 37
+- presence-pokedex-seul : Polarhume (613) → Polagriffe (614) @za — Pokédex : Niv. 37
+- presence-pokedex-seul : Polarhume (613) → Polagriffe (614) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Polarhume (613) → Polagriffe (614) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @zadlc — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @za — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @svdisk — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @svmask — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @sv — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @la — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Escargaume (616) → Limaspeed (617) @lgpe — Pokédex : Échange contre Carabing
+- presence-pokedex-seul : Kungfouine (619) → Shaofouine (620) @zadlc — Pokédex : Niv. 50
+- presence-pokedex-seul : Kungfouine (619) → Shaofouine (620) @za — Pokédex : Niv. 50
+- presence-pokedex-seul : Kungfouine (619) → Shaofouine (620) @la — Pokédex : Niv. 50
+- presence-pokedex-seul : Kungfouine (619) → Shaofouine (620) @lgpe — Pokédex : Niv. 50
+- presence-pokedex-seul : Gringolem (622) → Golemastoc (623) @la — Pokédex : Niv. 43
+- presence-pokedex-seul : Gringolem (622) → Golemastoc (623) @lgpe — Pokédex : Niv. 43
+- presence-pokedex-seul : Scalpion (624) → Scalproie (625) @zadlc — Pokédex : Niv. 52
+- presence-pokedex-seul : Scalpion (624) → Scalproie (625) @za — Pokédex : Niv. 52
+- presence-pokedex-seul : Scalpion (624) → Scalproie (625) @la — Pokédex : Niv. 52
+- presence-pokedex-seul : Scalpion (624) → Scalproie (625) @lgpe — Pokédex : Niv. 52
+- presence-pokedex-seul : Scalproie (625) → Scalpereur (983) @zadlc — Pokédex : Vaincre 3 Scalproie chefs, puis monter de niveau
+- presence-pokedex-seul : Scalproie (625) → Scalpereur (983) @za — Pokédex : Vaincre 3 Scalproie chefs, puis monter de niveau
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle (628) @zadlc — Pokédex : Niv. 54
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle (628) @za — Pokédex : Niv. 54
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle (628) @la — Pokédex : Niv. 54
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle (628) @lgpe — Pokédex : Niv. 54
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle de Hisui (628-hisui) @zadlc — Pokédex : Niv. 54, à Hisui
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle de Hisui (628-hisui) @za — Pokédex : Niv. 54, à Hisui
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle de Hisui (628-hisui) @svdisk — Pokédex : Niv. 54, à Hisui
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle de Hisui (628-hisui) @svmask — Pokédex : Niv. 54, à Hisui
+- presence-pokedex-seul : Furaiglon (627) → Gueriaigle de Hisui (628-hisui) @sv — Pokédex : Niv. 54, à Hisui
+- presence-pokedex-seul : Vostourno (629) → Vaututrice (630) @zadlc — Pokédex : Niv. 54
+- presence-pokedex-seul : Vostourno (629) → Vaututrice (630) @za — Pokédex : Niv. 54
+- presence-pokedex-seul : Vostourno (629) → Vaututrice (630) @la — Pokédex : Niv. 54
+- presence-pokedex-seul : Vostourno (629) → Vaututrice (630) @lgpe — Pokédex : Niv. 54
+- presence-pokedex-seul : Solochi (633) → Diamat (634) @zadlc — Pokédex : Niv. 50
+- presence-pokedex-seul : Solochi (633) → Diamat (634) @za — Pokédex : Niv. 50
+- presence-pokedex-seul : Solochi (633) → Diamat (634) @la — Pokédex : Niv. 50
+- presence-pokedex-seul : Solochi (633) → Diamat (634) @lgpe — Pokédex : Niv. 50
+- presence-pokedex-seul : Diamat (634) → Trioxhydre (635) @zadlc — Pokédex : Niv. 64
+- presence-pokedex-seul : Diamat (634) → Trioxhydre (635) @za — Pokédex : Niv. 64
+- presence-pokedex-seul : Diamat (634) → Trioxhydre (635) @la — Pokédex : Niv. 64
+- presence-pokedex-seul : Diamat (634) → Trioxhydre (635) @lgpe — Pokédex : Niv. 64
+- presence-pokedex-seul : Pyronille (636) → Pyrax (637) @zadlc — Pokédex : Niv. 59
+- presence-pokedex-seul : Pyronille (636) → Pyrax (637) @za — Pokédex : Niv. 59
+- presence-pokedex-seul : Pyronille (636) → Pyrax (637) @la — Pokédex : Niv. 59
+- presence-pokedex-seul : Pyronille (636) → Pyrax (637) @lgpe — Pokédex : Niv. 59
+- presence-pokedex-seul : Marisson (650) → Boguérisse (651) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Marisson (650) → Boguérisse (651) @swcrown — Pokédex : Niv. 16
+- presence-pokedex-seul : Marisson (650) → Boguérisse (651) @swisle — Pokédex : Niv. 16
+- presence-pokedex-seul : Marisson (650) → Boguérisse (651) @sw — Pokédex : Niv. 16
+- presence-pokedex-seul : Marisson (650) → Boguérisse (651) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Boguérisse (651) → Blindépique (652) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Boguérisse (651) → Blindépique (652) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Boguérisse (651) → Blindépique (652) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Boguérisse (651) → Blindépique (652) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Boguérisse (651) → Blindépique (652) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Feunnec (653) → Roussil (654) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Feunnec (653) → Roussil (654) @swcrown — Pokédex : Niv. 16
+- presence-pokedex-seul : Feunnec (653) → Roussil (654) @swisle — Pokédex : Niv. 16
+- presence-pokedex-seul : Feunnec (653) → Roussil (654) @sw — Pokédex : Niv. 16
+- presence-pokedex-seul : Feunnec (653) → Roussil (654) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Roussil (654) → Goupelin (655) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Roussil (654) → Goupelin (655) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Roussil (654) → Goupelin (655) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Roussil (654) → Goupelin (655) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Roussil (654) → Goupelin (655) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Grenousse (656) → Croâporal (657) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Grenousse (656) → Croâporal (657) @swcrown — Pokédex : Niv. 16
+- presence-pokedex-seul : Grenousse (656) → Croâporal (657) @swisle — Pokédex : Niv. 16
+- presence-pokedex-seul : Grenousse (656) → Croâporal (657) @sw — Pokédex : Niv. 16
+- presence-pokedex-seul : Grenousse (656) → Croâporal (657) @lgpe — Pokédex : Niv. 16
+- presence-pokedex-seul : Croâporal (657) → Amphinobi (658) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Croâporal (657) → Amphinobi (658) @swcrown — Pokédex : Niv. 36
+- presence-pokedex-seul : Croâporal (657) → Amphinobi (658) @swisle — Pokédex : Niv. 36
+- presence-pokedex-seul : Croâporal (657) → Amphinobi (658) @sw — Pokédex : Niv. 36
+- presence-pokedex-seul : Croâporal (657) → Amphinobi (658) @lgpe — Pokédex : Niv. 36
+- presence-pokedex-seul : Sapereau (659) → Excavarenne (660) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Sapereau (659) → Excavarenne (660) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Sapereau (659) → Excavarenne (660) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Sapereau (659) → Excavarenne (660) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Sapereau (659) → Excavarenne (660) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Passerouge (661) → Braisillon (662) @la — Pokédex : Niv. 17
+- presence-pokedex-seul : Passerouge (661) → Braisillon (662) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Braisillon (662) → Flambusard (663) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Braisillon (662) → Flambusard (663) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Lépidonille (664) → Pérégrain (665) @la — Pokédex : Niv. 9
+- presence-pokedex-seul : Lépidonille (664) → Pérégrain (665) @swcrown — Pokédex : Niv. 9
+- presence-pokedex-seul : Lépidonille (664) → Pérégrain (665) @swisle — Pokédex : Niv. 9
+- presence-pokedex-seul : Lépidonille (664) → Pérégrain (665) @sw — Pokédex : Niv. 9
+- presence-pokedex-seul : Lépidonille (664) → Pérégrain (665) @lgpe — Pokédex : Niv. 9
+- presence-pokedex-seul : Hélionceau (667) → Némélios (668) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Hélionceau (667) → Némélios (668) @swcrown — Pokédex : Niv. 35
+- presence-pokedex-seul : Hélionceau (667) → Némélios (668) @swisle — Pokédex : Niv. 35
+- presence-pokedex-seul : Hélionceau (667) → Némélios (668) @sw — Pokédex : Niv. 35
+- presence-pokedex-seul : Hélionceau (667) → Némélios (668) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Flabébé (669) → Floette (670) @la — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé (669) → Floette (670) @swcrown — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé (669) → Floette (670) @swisle — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé (669) → Floette (670) @sw — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé (669) → Floette (670) @lgpe — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Jaune (669-yellow) → Floette Fleur Jaune (670-yellow) @la — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Jaune (669-yellow) → Floette Fleur Jaune (670-yellow) @swcrown — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Jaune (669-yellow) → Floette Fleur Jaune (670-yellow) @swisle — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Jaune (669-yellow) → Floette Fleur Jaune (670-yellow) @sw — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Jaune (669-yellow) → Floette Fleur Jaune (670-yellow) @lgpe — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Orange (669-orange) → Floette Fleur Orange (670-orange) @la — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Orange (669-orange) → Floette Fleur Orange (670-orange) @swcrown — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Orange (669-orange) → Floette Fleur Orange (670-orange) @swisle — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Orange (669-orange) → Floette Fleur Orange (670-orange) @sw — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Orange (669-orange) → Floette Fleur Orange (670-orange) @lgpe — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Bleue (669-blue) → Floette Fleur Bleue (670-blue) @la — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Bleue (669-blue) → Floette Fleur Bleue (670-blue) @swcrown — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Bleue (669-blue) → Floette Fleur Bleue (670-blue) @swisle — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Bleue (669-blue) → Floette Fleur Bleue (670-blue) @sw — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Bleue (669-blue) → Floette Fleur Bleue (670-blue) @lgpe — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Blanche (669-white) → Floette Fleur Blanche (670-white) @la — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Blanche (669-white) → Floette Fleur Blanche (670-white) @swcrown — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Blanche (669-white) → Floette Fleur Blanche (670-white) @swisle — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Blanche (669-white) → Floette Fleur Blanche (670-white) @sw — Pokédex : Niv. 19
+- presence-pokedex-seul : Flabébé Fleur Blanche (669-white) → Floette Fleur Blanche (670-white) @lgpe — Pokédex : Niv. 19
+- presence-pokedex-seul : Floette (670) → Florges (671) @la — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette (670) → Florges (671) @swcrown — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette (670) → Florges (671) @swisle — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette (670) → Florges (671) @sw — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette (670) → Florges (671) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Jaune (670-yellow) → Florges Fleur Jaune (671-yellow) @la — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Jaune (670-yellow) → Florges Fleur Jaune (671-yellow) @swcrown — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Jaune (670-yellow) → Florges Fleur Jaune (671-yellow) @swisle — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Jaune (670-yellow) → Florges Fleur Jaune (671-yellow) @sw — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Jaune (670-yellow) → Florges Fleur Jaune (671-yellow) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Orange (670-orange) → Florges Fleur Orange (671-orange) @la — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Orange (670-orange) → Florges Fleur Orange (671-orange) @swcrown — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Orange (670-orange) → Florges Fleur Orange (671-orange) @swisle — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Orange (670-orange) → Florges Fleur Orange (671-orange) @sw — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Orange (670-orange) → Florges Fleur Orange (671-orange) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Bleue (670-blue) → Florges Fleur Bleue (671-blue) @la — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Bleue (670-blue) → Florges Fleur Bleue (671-blue) @swcrown — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Bleue (670-blue) → Florges Fleur Bleue (671-blue) @swisle — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Bleue (670-blue) → Florges Fleur Bleue (671-blue) @sw — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Bleue (670-blue) → Florges Fleur Bleue (671-blue) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Blanche (670-white) → Florges Fleur Blanche (671-white) @la — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Blanche (670-white) → Florges Fleur Blanche (671-white) @swcrown — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Blanche (670-white) → Florges Fleur Blanche (671-white) @swisle — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Blanche (670-white) → Florges Fleur Blanche (671-white) @sw — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Floette Fleur Blanche (670-white) → Florges Fleur Blanche (671-white) @lgpe — Pokédex : Utiliser Pierre Éclat
+- presence-pokedex-seul : Cabriolaine (672) → Chevroum (673) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Cabriolaine (672) → Chevroum (673) @swcrown — Pokédex : Niv. 32
+- presence-pokedex-seul : Cabriolaine (672) → Chevroum (673) @swisle — Pokédex : Niv. 32
+- presence-pokedex-seul : Cabriolaine (672) → Chevroum (673) @sw — Pokédex : Niv. 32
+- presence-pokedex-seul : Cabriolaine (672) → Chevroum (673) @lgpe — Pokédex : Niv. 32
+- presence-pokedex-seul : Pandespiègle (674) → Pandarbare (675) @svdisk — Pokédex : Niv. 32, avec un Pokémon de type Ténèbres dans l’équipe
+- presence-pokedex-seul : Pandespiègle (674) → Pandarbare (675) @svmask — Pokédex : Niv. 32, avec un Pokémon de type Ténèbres dans l’équipe
+- presence-pokedex-seul : Pandespiègle (674) → Pandarbare (675) @sv — Pokédex : Niv. 32, avec un Pokémon de type Ténèbres dans l’équipe
+- presence-pokedex-seul : Pandespiègle (674) → Pandarbare (675) @la — Pokédex : Niv. 32, avec un Pokémon de type Ténèbres dans l’équipe
+- presence-pokedex-seul : Pandespiègle (674) → Pandarbare (675) @lgpe — Pokédex : Niv. 32, avec un Pokémon de type Ténèbres dans l’équipe
+- presence-pokedex-seul : Psystigri (677) → Mistigrix (678) @la — Pokédex : Niv. 25, mâle uniquement
+- presence-pokedex-seul : Psystigri (677) → Mistigrix (678) @lgpe — Pokédex : Niv. 25, mâle uniquement
+- presence-pokedex-seul : Psystigri (677) → Mistigrix femelle (678-female) @la — Pokédex : Niv. 25, femelle uniquement
+- presence-pokedex-seul : Psystigri (677) → Mistigrix femelle (678-female) @lgpe — Pokédex : Niv. 25, femelle uniquement
+- presence-pokedex-seul : Monorpale (679) → Dimoclès (680) @svdisk — Pokédex : Niv. 35
+- presence-pokedex-seul : Monorpale (679) → Dimoclès (680) @svmask — Pokédex : Niv. 35
+- presence-pokedex-seul : Monorpale (679) → Dimoclès (680) @sv — Pokédex : Niv. 35
+- presence-pokedex-seul : Monorpale (679) → Dimoclès (680) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Monorpale (679) → Dimoclès (680) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Dimoclès (680) → Exagide (681) @svdisk — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Dimoclès (680) → Exagide (681) @svmask — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Dimoclès (680) → Exagide (681) @sv — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Dimoclès (680) → Exagide (681) @la — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Dimoclès (680) → Exagide (681) @lgpe — Pokédex : Utiliser Pierre Nuit
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @svdisk — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @svmask — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @sv — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @la — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @lgpe — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @b2w2 — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Fluvetin (682) → Cocotine (683) @bw — Pokédex : Échange, en tenant Sachet Senteur
+- presence-pokedex-seul : Sucroquin (684) → Cupcanaille (685) @svdisk — Pokédex : Échange, en tenant Chantibonbon
+- presence-pokedex-seul : Sucroquin (684) → Cupcanaille (685) @svmask — Pokédex : Échange, en tenant Chantibonbon
+- presence-pokedex-seul : Sucroquin (684) → Cupcanaille (685) @sv — Pokédex : Échange, en tenant Chantibonbon
+- presence-pokedex-seul : Sucroquin (684) → Cupcanaille (685) @la — Pokédex : Échange, en tenant Chantibonbon
+- presence-pokedex-seul : Sucroquin (684) → Cupcanaille (685) @lgpe — Pokédex : Échange, en tenant Chantibonbon
+- presence-pokedex-seul : Sepiatop (686) → Sepiatroce (687) @la — Pokédex : Niv. 30, en retournant la console
+- presence-pokedex-seul : Sepiatop (686) → Sepiatroce (687) @lgpe — Pokédex : Niv. 30, en retournant la console
+- presence-pokedex-seul : Opermine (688) → Golgopathe (689) @svdisk — Pokédex : Niv. 39
+- presence-pokedex-seul : Opermine (688) → Golgopathe (689) @svmask — Pokédex : Niv. 39
+- presence-pokedex-seul : Opermine (688) → Golgopathe (689) @sv — Pokédex : Niv. 39
+- presence-pokedex-seul : Opermine (688) → Golgopathe (689) @la — Pokédex : Niv. 39
+- presence-pokedex-seul : Opermine (688) → Golgopathe (689) @lgpe — Pokédex : Niv. 39
+- presence-pokedex-seul : Venalgue (690) → Kravarech (691) @la — Pokédex : Niv. 48
+- presence-pokedex-seul : Venalgue (690) → Kravarech (691) @lgpe — Pokédex : Niv. 48
+- presence-pokedex-seul : Flingouste (692) → Gamblast (693) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Flingouste (692) → Gamblast (693) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Galvaran (694) → Iguolta (695) @svdisk — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Galvaran (694) → Iguolta (695) @svmask — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Galvaran (694) → Iguolta (695) @sv — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Galvaran (694) → Iguolta (695) @la — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Galvaran (694) → Iguolta (695) @lgpe — Pokédex : Utiliser Pierre Soleil
+- presence-pokedex-seul : Ptyranidur (696) → Rexillius (697) @svdisk — Pokédex : Niv. 39, de jour
+- presence-pokedex-seul : Ptyranidur (696) → Rexillius (697) @svmask — Pokédex : Niv. 39, de jour
+- presence-pokedex-seul : Ptyranidur (696) → Rexillius (697) @sv — Pokédex : Niv. 39, de jour
+- presence-pokedex-seul : Ptyranidur (696) → Rexillius (697) @la — Pokédex : Niv. 39, de jour
+- presence-pokedex-seul : Ptyranidur (696) → Rexillius (697) @lgpe — Pokédex : Niv. 39, de jour
+- presence-pokedex-seul : Amagara (698) → Dragmara (699) @svdisk — Pokédex : Niv. 39, de nuit
+- presence-pokedex-seul : Amagara (698) → Dragmara (699) @svmask — Pokédex : Niv. 39, de nuit
+- presence-pokedex-seul : Amagara (698) → Dragmara (699) @sv — Pokédex : Niv. 39, de nuit
+- presence-pokedex-seul : Amagara (698) → Dragmara (699) @la — Pokédex : Niv. 39, de nuit
+- presence-pokedex-seul : Amagara (698) → Dragmara (699) @lgpe — Pokédex : Niv. 39, de nuit
+- presence-pokedex-seul : Mucuscule (704) → Colimucus (705) @la — Pokédex : Niv. 40
+- presence-pokedex-seul : Mucuscule (704) → Colimucus (705) @lgpe — Pokédex : Niv. 40
+- presence-pokedex-seul : Mucuscule (704) → Colimucus de Hisui (705-hisui) @zadlc — Pokédex : Niv. 40, à Hisui
+- presence-pokedex-seul : Mucuscule (704) → Colimucus de Hisui (705-hisui) @za — Pokédex : Niv. 40, à Hisui
+- presence-pokedex-seul : Mucuscule (704) → Colimucus de Hisui (705-hisui) @svdisk — Pokédex : Niv. 40, à Hisui
+- presence-pokedex-seul : Mucuscule (704) → Colimucus de Hisui (705-hisui) @svmask — Pokédex : Niv. 40, à Hisui
+- presence-pokedex-seul : Mucuscule (704) → Colimucus de Hisui (705-hisui) @sv — Pokédex : Niv. 40, à Hisui
+- presence-pokedex-seul : Colimucus (705) → Muplodocus (706) @la — Pokédex : Niv. 50, sous la pluie
+- presence-pokedex-seul : Colimucus (705) → Muplodocus (706) @lgpe — Pokédex : Niv. 50, sous la pluie
+- presence-pokedex-seul : Brocélôme (708) → Desséliande (709) @la — Pokédex : Échange
+- presence-pokedex-seul : Brocélôme (708) → Desséliande (709) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille (710) → Banshitrouye (711) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille (710) → Banshitrouye (711) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille (710) → Banshitrouye (711) @sv — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille (710) → Banshitrouye (711) @la — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille (710) → Banshitrouye (711) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Mini (710-small) → Banshitrouye Mini (711-small) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Mini (710-small) → Banshitrouye Mini (711-small) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Mini (710-small) → Banshitrouye Mini (711-small) @sv — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Mini (710-small) → Banshitrouye Mini (711-small) @la — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Mini (710-small) → Banshitrouye Mini (711-small) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Maxi (710-large) → Banshitrouye Maxi (711-large) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Maxi (710-large) → Banshitrouye Maxi (711-large) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Maxi (710-large) → Banshitrouye Maxi (711-large) @sv — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Maxi (710-large) → Banshitrouye Maxi (711-large) @la — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Maxi (710-large) → Banshitrouye Maxi (711-large) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Ultra (710-super) → Banshitrouye Ultra (711-super) @svdisk — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Ultra (710-super) → Banshitrouye Ultra (711-super) @svmask — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Ultra (710-super) → Banshitrouye Ultra (711-super) @sv — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Ultra (710-super) → Banshitrouye Ultra (711-super) @la — Pokédex : Échange
+- presence-pokedex-seul : Pitrouille Ultra (710-super) → Banshitrouye Ultra (711-super) @lgpe — Pokédex : Échange
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl (713) @la — Pokédex : Niv. 37
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl (713) @lgpe — Pokédex : Niv. 37
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl de Hisui (713-hisui) @zadlc — Pokédex : Niv. 37, à Hisui
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl de Hisui (713-hisui) @za — Pokédex : Niv. 37, à Hisui
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl de Hisui (713-hisui) @svdisk — Pokédex : Niv. 37, à Hisui
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl de Hisui (713-hisui) @svmask — Pokédex : Niv. 37, à Hisui
+- presence-pokedex-seul : Grelaçon (712) → Séracrawl de Hisui (713-hisui) @sv — Pokédex : Niv. 37, à Hisui
+- presence-pokedex-seul : Sonistrelle (714) → Bruyverne (715) @la — Pokédex : Niv. 48
+- presence-pokedex-seul : Sonistrelle (714) → Bruyverne (715) @lgpe — Pokédex : Niv. 48
+- presence-pokedex-seul : Brindibou (722) → Efflèche (723) @zadlc — Pokédex : Niv. 17
+- presence-pokedex-seul : Brindibou (722) → Efflèche (723) @za — Pokédex : Niv. 17
+- presence-pokedex-seul : Brindibou (722) → Efflèche (723) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Efflèche (723) → Archéduc (724) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Efflèche (723) → Archéduc (724) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Efflèche (723) → Archéduc (724) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Efflèche (723) → Archéduc (724) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Efflèche (723) → Archéduc de Hisui (724-hisui) @zadlc — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Efflèche (723) → Archéduc de Hisui (724-hisui) @za — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Efflèche (723) → Archéduc de Hisui (724-hisui) @svdisk — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Efflèche (723) → Archéduc de Hisui (724-hisui) @svmask — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Efflèche (723) → Archéduc de Hisui (724-hisui) @sv — Pokédex : Niv. 36, à Hisui
+- presence-pokedex-seul : Flamiaou (725) → Matoufeu (726) @zadlc — Pokédex : Niv. 17
+- presence-pokedex-seul : Flamiaou (725) → Matoufeu (726) @za — Pokédex : Niv. 17
+- presence-pokedex-seul : Flamiaou (725) → Matoufeu (726) @la — Pokédex : Niv. 17
+- presence-pokedex-seul : Flamiaou (725) → Matoufeu (726) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Matoufeu (726) → Félinferno (727) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Matoufeu (726) → Félinferno (727) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Matoufeu (726) → Félinferno (727) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Matoufeu (726) → Félinferno (727) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Otaquin (728) → Otarlette (729) @zadlc — Pokédex : Niv. 17
+- presence-pokedex-seul : Otaquin (728) → Otarlette (729) @za — Pokédex : Niv. 17
+- presence-pokedex-seul : Otaquin (728) → Otarlette (729) @la — Pokédex : Niv. 17
+- presence-pokedex-seul : Otaquin (728) → Otarlette (729) @lgpe — Pokédex : Niv. 17
+- presence-pokedex-seul : Otarlette (729) → Oratoria (730) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Otarlette (729) → Oratoria (730) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Otarlette (729) → Oratoria (730) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Otarlette (729) → Oratoria (730) @lgpe — Pokédex : Niv. 34
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @zadlc — Pokédex : Niv. 14
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @za — Pokédex : Niv. 14
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @la — Pokédex : Niv. 14
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @swcrown — Pokédex : Niv. 14
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @swisle — Pokédex : Niv. 14
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @sw — Pokédex : Niv. 14
+- presence-pokedex-seul : Picassaut (731) → Piclairon (732) @lgpe — Pokédex : Niv. 14
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @zadlc — Pokédex : Niv. 28
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @za — Pokédex : Niv. 28
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @swcrown — Pokédex : Niv. 28
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @swisle — Pokédex : Niv. 28
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @sw — Pokédex : Niv. 28
+- presence-pokedex-seul : Piclairon (732) → Bazoucan (733) @lgpe — Pokédex : Niv. 28
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @zadlc — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @za — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @la — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @swcrown — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @swisle — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @sw — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Manglouton (734) → Argouste (735) @lgpe — Pokédex : Niv. 20, de jour
+- presence-pokedex-seul : Larvibule (736) → Chrysapile (737) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Larvibule (736) → Chrysapile (737) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Larvibule (736) → Chrysapile (737) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Larvibule (736) → Chrysapile (737) @lgpe — Pokédex : Niv. 20
+- presence-pokedex-seul : Chrysapile (737) → Lucanon (738) @zadlc — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Chrysapile (737) → Lucanon (738) @za — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Chrysapile (737) → Lucanon (738) @la — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Chrysapile (737) → Lucanon (738) @lgpe — Pokédex : Montée de niveau à : Grand Canyon de Poni | Montée de niveau à : Mont Ardent
+- presence-pokedex-seul : Crabagarre (739) → Crabominable (740) @la — Pokédex : Montée de niveau à : Mont Lanakila
+- presence-pokedex-seul : Crabagarre (739) → Crabominable (740) @swcrown — Pokédex : Montée de niveau à : Mont Lanakila
+- presence-pokedex-seul : Crabagarre (739) → Crabominable (740) @swisle — Pokédex : Montée de niveau à : Mont Lanakila
+- presence-pokedex-seul : Crabagarre (739) → Crabominable (740) @sw — Pokédex : Montée de niveau à : Mont Lanakila
+- presence-pokedex-seul : Crabagarre (739) → Crabominable (740) @lgpe — Pokédex : Montée de niveau à : Mont Lanakila
+- presence-pokedex-seul : Bombydou (742) → Rubombelle (743) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Bombydou (742) → Rubombelle (743) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Bombydou (742) → Rubombelle (743) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Bombydou (742) → Rubombelle (743) @lgpe — Pokédex : Niv. 25
+- presence-pokedex-seul : Rocabot (744) → Lougaroc (745) @zadlc — Pokédex : Niv. 25, de jour
+- presence-pokedex-seul : Rocabot (744) → Lougaroc (745) @za — Pokédex : Niv. 25, de jour
+- presence-pokedex-seul : Rocabot (744) → Lougaroc (745) @la — Pokédex : Niv. 25, de jour
+- presence-pokedex-seul : Rocabot (744) → Lougaroc (745) @lgpe — Pokédex : Niv. 25, de jour
+- presence-pokedex-seul : Rocabot (744) → Lougaroc Forme Nocturne (745-midnight) @zadlc — Pokédex : Niv. 25, de nuit
+- presence-pokedex-seul : Rocabot (744) → Lougaroc Forme Nocturne (745-midnight) @za — Pokédex : Niv. 25, de nuit
+- presence-pokedex-seul : Rocabot (744) → Lougaroc Forme Nocturne (745-midnight) @la — Pokédex : Niv. 25, de nuit
+- presence-pokedex-seul : Rocabot (744) → Lougaroc Forme Nocturne (745-midnight) @lgpe — Pokédex : Niv. 25, de nuit
+- presence-pokedex-seul : Vorastérie (747) → Prédastérie (748) @zadlc — Pokédex : Niv. 38
+- presence-pokedex-seul : Vorastérie (747) → Prédastérie (748) @za — Pokédex : Niv. 38
+- presence-pokedex-seul : Vorastérie (747) → Prédastérie (748) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Vorastérie (747) → Prédastérie (748) @lgpe — Pokédex : Niv. 38
+- presence-pokedex-seul : Tiboudet (749) → Bourrinos (750) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Tiboudet (749) → Bourrinos (750) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Tiboudet (749) → Bourrinos (750) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Tiboudet (749) → Bourrinos (750) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Araqua (751) → Tarenbulle (752) @zadlc — Pokédex : Niv. 22
+- presence-pokedex-seul : Araqua (751) → Tarenbulle (752) @za — Pokédex : Niv. 22
+- presence-pokedex-seul : Araqua (751) → Tarenbulle (752) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Araqua (751) → Tarenbulle (752) @lgpe — Pokédex : Niv. 22
+- presence-pokedex-seul : Mimantis (753) → Floramantis (754) @zadlc — Pokédex : Niv. 34, de jour
+- presence-pokedex-seul : Mimantis (753) → Floramantis (754) @za — Pokédex : Niv. 34, de jour
+- presence-pokedex-seul : Mimantis (753) → Floramantis (754) @la — Pokédex : Niv. 34, de jour
+- presence-pokedex-seul : Mimantis (753) → Floramantis (754) @lgpe — Pokédex : Niv. 34, de jour
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @zadlc — Pokédex : Niv. 24
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @za — Pokédex : Niv. 24
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @svdisk — Pokédex : Niv. 24
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @svmask — Pokédex : Niv. 24
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @sv — Pokédex : Niv. 24
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @la — Pokédex : Niv. 24
+- presence-pokedex-seul : Spododo (755) → Lampignon (756) @lgpe — Pokédex : Niv. 24
+- presence-pokedex-seul : Tritox (757) → Malamandre (758) @zadlc — Pokédex : Niv. 33, femelle uniquement
+- presence-pokedex-seul : Tritox (757) → Malamandre (758) @za — Pokédex : Niv. 33, femelle uniquement
+- presence-pokedex-seul : Tritox (757) → Malamandre (758) @la — Pokédex : Niv. 33, femelle uniquement
+- presence-pokedex-seul : Tritox (757) → Malamandre (758) @lgpe — Pokédex : Niv. 33, femelle uniquement
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @zadlc — Pokédex : Niv. 27
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @za — Pokédex : Niv. 27
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @svdisk — Pokédex : Niv. 27
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @svmask — Pokédex : Niv. 27
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @sv — Pokédex : Niv. 27
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @la — Pokédex : Niv. 27
+- presence-pokedex-seul : Nounourson (759) → Chelours (760) @lgpe — Pokédex : Niv. 27
+- presence-pokedex-seul : Croquine (761) → Candine (762) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Croquine (761) → Candine (762) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Croquine (761) → Candine (762) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Croquine (761) → Candine (762) @lgpe — Pokédex : Niv. 18
+- presence-pokedex-seul : Candine (762) → Sucreine (763) @zadlc — Pokédex : Montée de niveau en connaissant Écrasement
+- presence-pokedex-seul : Candine (762) → Sucreine (763) @za — Pokédex : Montée de niveau en connaissant Écrasement
+- presence-pokedex-seul : Candine (762) → Sucreine (763) @la — Pokédex : Montée de niveau en connaissant Écrasement
+- presence-pokedex-seul : Candine (762) → Sucreine (763) @lgpe — Pokédex : Montée de niveau en connaissant Écrasement
+- presence-pokedex-seul : Sovkipou (767) → Sarmuraï (768) @svdisk — Pokédex : Niv. 30
+- presence-pokedex-seul : Sovkipou (767) → Sarmuraï (768) @svmask — Pokédex : Niv. 30
+- presence-pokedex-seul : Sovkipou (767) → Sarmuraï (768) @sv — Pokédex : Niv. 30
+- presence-pokedex-seul : Sovkipou (767) → Sarmuraï (768) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Sovkipou (767) → Sarmuraï (768) @lgpe — Pokédex : Niv. 30
+- presence-pokedex-seul : Bacabouh (769) → Trépassable (770) @la — Pokédex : Niv. 42
+- presence-pokedex-seul : Bacabouh (769) → Trépassable (770) @lgpe — Pokédex : Niv. 42
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @svdisk — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @svmask — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @sv — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Type:0 (772) → Silvallié (773) @lgpe — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160)
+- presence-pokedex-seul : Bébécaille (782) → Écaïd (783) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Bébécaille (782) → Écaïd (783) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Bébécaille (782) → Écaïd (783) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Bébécaille (782) → Écaïd (783) @lgpe — Pokédex : Niv. 35
+- presence-pokedex-seul : Écaïd (783) → Ékaïser (784) @zadlc — Pokédex : Niv. 45
+- presence-pokedex-seul : Écaïd (783) → Ékaïser (784) @za — Pokédex : Niv. 45
+- presence-pokedex-seul : Écaïd (783) → Ékaïser (784) @la — Pokédex : Niv. 45
+- presence-pokedex-seul : Écaïd (783) → Ékaïser (784) @lgpe — Pokédex : Niv. 45
+- presence-pokedex-seul : Cosmog (789) → Cosmovum (790) @zadlc — Pokédex : Niv. 43
+- presence-pokedex-seul : Cosmog (789) → Cosmovum (790) @za — Pokédex : Niv. 43
+- presence-pokedex-seul : Cosmog (789) → Cosmovum (790) @la — Pokédex : Niv. 43
+- presence-pokedex-seul : Cosmog (789) → Cosmovum (790) @lgpe — Pokédex : Niv. 43
+- presence-pokedex-seul : Cosmovum (790) → Solgaleo (791) @zadlc — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Solgaleo (791) @za — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Solgaleo (791) @la — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Solgaleo (791) @lgpe — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Lunala (792) @zadlc — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Lunala (792) @za — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Lunala (792) @la — Pokédex : Niv. 53
+- presence-pokedex-seul : Cosmovum (790) → Lunala (792) @lgpe — Pokédex : Niv. 53
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @zadlc — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @za — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @svdisk — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @svmask — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @sv — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @la — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Vémini (803) → Mandrillon (804) @lgpe — Pokédex : Montée de niveau en connaissant Draco-Choc
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @zadlc — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @za — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @svdisk — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @svmask — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @sv — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @la — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @swcrown — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @swisle — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @sw — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Meltan (808) → Melmetal (809) @lgpe — Pokédex : Donner 400 Bonbons Meltan
+- presence-pokedex-seul : Ouistempo (810) → Badabouin (811) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Ouistempo (810) → Badabouin (811) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Ouistempo (810) → Badabouin (811) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Badabouin (811) → Gorythmic (812) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Badabouin (811) → Gorythmic (812) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Badabouin (811) → Gorythmic (812) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Flambino (813) → Lapyro (814) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Flambino (813) → Lapyro (814) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Flambino (813) → Lapyro (814) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Lapyro (814) → Pyrobut (815) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Lapyro (814) → Pyrobut (815) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Lapyro (814) → Pyrobut (815) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Larméléon (816) → Arrozard (817) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Larméléon (816) → Arrozard (817) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Larméléon (816) → Arrozard (817) @la — Pokédex : Niv. 16
+- presence-pokedex-seul : Arrozard (817) → Lézargus (818) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Arrozard (817) → Lézargus (818) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Arrozard (817) → Lézargus (818) @la — Pokédex : Niv. 35
+- presence-pokedex-seul : Rongourmand (819) → Rongrigou (820) @zadlc — Pokédex : Niv. 24
+- presence-pokedex-seul : Rongourmand (819) → Rongrigou (820) @za — Pokédex : Niv. 24
+- presence-pokedex-seul : Rongourmand (819) → Rongrigou (820) @la — Pokédex : Niv. 24
+- presence-pokedex-seul : Minisange (821) → Bleuseille (822) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Bleuseille (822) → Corvaillus (823) @la — Pokédex : Niv. 38
+- presence-pokedex-seul : Larvadar (824) → Coléodôme (825) @zadlc — Pokédex : Niv. 10
+- presence-pokedex-seul : Larvadar (824) → Coléodôme (825) @za — Pokédex : Niv. 10
+- presence-pokedex-seul : Larvadar (824) → Coléodôme (825) @svdisk — Pokédex : Niv. 10
+- presence-pokedex-seul : Larvadar (824) → Coléodôme (825) @svmask — Pokédex : Niv. 10
+- presence-pokedex-seul : Larvadar (824) → Coléodôme (825) @sv — Pokédex : Niv. 10
+- presence-pokedex-seul : Larvadar (824) → Coléodôme (825) @la — Pokédex : Niv. 10
+- presence-pokedex-seul : Coléodôme (825) → Astronelle (826) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Coléodôme (825) → Astronelle (826) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Coléodôme (825) → Astronelle (826) @svdisk — Pokédex : Niv. 30
+- presence-pokedex-seul : Coléodôme (825) → Astronelle (826) @svmask — Pokédex : Niv. 30
+- presence-pokedex-seul : Coléodôme (825) → Astronelle (826) @sv — Pokédex : Niv. 30
+- presence-pokedex-seul : Coléodôme (825) → Astronelle (826) @la — Pokédex : Niv. 30
+- presence-pokedex-seul : Goupilou (827) → Roublenard (828) @svdisk — Pokédex : Niv. 18
+- presence-pokedex-seul : Goupilou (827) → Roublenard (828) @svmask — Pokédex : Niv. 18
+- presence-pokedex-seul : Goupilou (827) → Roublenard (828) @sv — Pokédex : Niv. 18
+- presence-pokedex-seul : Goupilou (827) → Roublenard (828) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Tournicoton (829) → Blancoton (830) @zadlc — Pokédex : Niv. 20
+- presence-pokedex-seul : Tournicoton (829) → Blancoton (830) @za — Pokédex : Niv. 20
+- presence-pokedex-seul : Tournicoton (829) → Blancoton (830) @svdisk — Pokédex : Niv. 20
+- presence-pokedex-seul : Tournicoton (829) → Blancoton (830) @svmask — Pokédex : Niv. 20
+- presence-pokedex-seul : Tournicoton (829) → Blancoton (830) @sv — Pokédex : Niv. 20
+- presence-pokedex-seul : Tournicoton (829) → Blancoton (830) @la — Pokédex : Niv. 20
+- presence-pokedex-seul : Moumouton (831) → Moumouflon (832) @zadlc — Pokédex : Niv. 24
+- presence-pokedex-seul : Moumouton (831) → Moumouflon (832) @za — Pokédex : Niv. 24
+- presence-pokedex-seul : Moumouton (831) → Moumouflon (832) @svdisk — Pokédex : Niv. 24
+- presence-pokedex-seul : Moumouton (831) → Moumouflon (832) @svmask — Pokédex : Niv. 24
+- presence-pokedex-seul : Moumouton (831) → Moumouflon (832) @sv — Pokédex : Niv. 24
+- presence-pokedex-seul : Moumouton (831) → Moumouflon (832) @la — Pokédex : Niv. 24
+- presence-pokedex-seul : Khélocrok (833) → Torgamord (834) @zadlc — Pokédex : Niv. 22
+- presence-pokedex-seul : Khélocrok (833) → Torgamord (834) @za — Pokédex : Niv. 22
+- presence-pokedex-seul : Khélocrok (833) → Torgamord (834) @la — Pokédex : Niv. 22
+- presence-pokedex-seul : Voltoutou (835) → Fulgudog (836) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Voltoutou (835) → Fulgudog (836) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Voltoutou (835) → Fulgudog (836) @svdisk — Pokédex : Niv. 25
+- presence-pokedex-seul : Voltoutou (835) → Fulgudog (836) @svmask — Pokédex : Niv. 25
+- presence-pokedex-seul : Voltoutou (835) → Fulgudog (836) @sv — Pokédex : Niv. 25
+- presence-pokedex-seul : Voltoutou (835) → Fulgudog (836) @la — Pokédex : Niv. 25
+- presence-pokedex-seul : Charbi (837) → Wagomine (838) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Charbi (837) → Wagomine (838) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Charbi (837) → Wagomine (838) @la — Pokédex : Niv. 18
+- presence-pokedex-seul : Wagomine (838) → Monthracite (839) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Wagomine (838) → Monthracite (839) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Wagomine (838) → Monthracite (839) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Verpom (840) → Pomdrapi (841) @zadlc — Pokédex : Utiliser Pomme Acidulée
+- presence-pokedex-seul : Verpom (840) → Pomdrapi (841) @za — Pokédex : Utiliser Pomme Acidulée
+- presence-pokedex-seul : Verpom (840) → Pomdrapi (841) @la — Pokédex : Utiliser Pomme Acidulée
+- presence-pokedex-seul : Verpom (840) → Dratatin (842) @zadlc — Pokédex : Utiliser Pomme Sucrée
+- presence-pokedex-seul : Verpom (840) → Dratatin (842) @za — Pokédex : Utiliser Pomme Sucrée
+- presence-pokedex-seul : Verpom (840) → Dratatin (842) @la — Pokédex : Utiliser Pomme Sucrée
+- presence-pokedex-seul : Verpom (840) → Pomdramour (1011) @zadlc — Pokédex : Utiliser Pomme Nectar
+- presence-pokedex-seul : Verpom (840) → Pomdramour (1011) @za — Pokédex : Utiliser Pomme Nectar
+- presence-pokedata-seul : Verpom (840) → Pomdramour (1011) @sv — pokedata : use-item Pomme Nectar
+- presence-pokedex-seul : Pomdramour (1011) → Pomdorochi (1019) @zadlc — Pokédex : Montée de niveau en connaissant Cri Draconique
+- presence-pokedex-seul : Pomdramour (1011) → Pomdorochi (1019) @za — Pokédex : Montée de niveau en connaissant Cri Draconique
+- presence-pokedata-seul : Pomdramour (1011) → Pomdorochi (1019) @svmask — pokedata : level-up Cri Draconique
+- presence-pokedata-seul : Pomdramour (1011) → Pomdorochi (1019) @sv — pokedata : level-up Cri Draconique
+- presence-pokedex-seul : Dunaja (843) → Dunaconda (844) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Dunaja (843) → Dunaconda (844) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Dunaja (843) → Dunaconda (844) @la — Pokédex : Niv. 36
+- presence-pokedex-seul : Embrochet (846) → Hastacuda (847) @zadlc — Pokédex : Niv. 26
+- presence-pokedex-seul : Embrochet (846) → Hastacuda (847) @za — Pokédex : Niv. 26
+- presence-pokedex-seul : Embrochet (846) → Hastacuda (847) @la — Pokédex : Niv. 26
+- presence-pokedex-seul : Toxizap (848) → Salarsen (849) @la — Pokédex : Niv. 30, nature : Hardi, Docile, Pressé, Rigide, Malin, Foufou, Jovial, Mauvais, Lâche, Bizarre, Naïf, Brave, Malpoli
+- presence-pokedex-seul : Toxizap (848) → Salarsen Forme Grave (849-low-key) @la — Pokédex : Niv. 30, nature : Assuré, Modeste, Calme, Timide, Solo, Doux, Gentil, Pudique, Prudent, Relax, Discret, Sérieux
+- presence-pokedex-seul : Grillepattes (850) → Scolocendre (851) @zadlc — Pokédex : Niv. 28
+- presence-pokedex-seul : Grillepattes (850) → Scolocendre (851) @za — Pokédex : Niv. 28
+- presence-pokedex-seul : Grillepattes (850) → Scolocendre (851) @svdisk — Pokédex : Niv. 28
+- presence-pokedex-seul : Grillepattes (850) → Scolocendre (851) @svmask — Pokédex : Niv. 28
+- presence-pokedex-seul : Grillepattes (850) → Scolocendre (851) @sv — Pokédex : Niv. 28
+- presence-pokedex-seul : Grillepattes (850) → Scolocendre (851) @la — Pokédex : Niv. 28
+- presence-pokedex-seul : Poulpaf (852) → Krakos (853) @svdisk — Pokédex : Montée de niveau en connaissant Provoc
+- presence-pokedex-seul : Poulpaf (852) → Krakos (853) @svmask — Pokédex : Montée de niveau en connaissant Provoc
+- presence-pokedex-seul : Poulpaf (852) → Krakos (853) @sv — Pokédex : Montée de niveau en connaissant Provoc
+- presence-pokedex-seul : Poulpaf (852) → Krakos (853) @la — Pokédex : Montée de niveau en connaissant Provoc
+- presence-pokedex-seul : Théffroi (854) → Polthégeist (855) @zadlc — Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée
+- presence-pokedex-seul : Théffroi (854) → Polthégeist (855) @za — Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée
+- methode : Théffroi (854) → Polthégeist (855) @svdisk — objet Pokédex theiere felee/theiere ebrechee / pokedata theiere felee || Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée || pokedata : use-item Théière Fêlée
+- methode : Théffroi (854) → Polthégeist (855) @svmask — objet Pokédex theiere felee/theiere ebrechee / pokedata theiere felee || Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée || pokedata : use-item Théière Fêlée
+- methode : Théffroi (854) → Polthégeist (855) @sv — objet Pokédex theiere felee/theiere ebrechee / pokedata theiere felee || Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée || pokedata : use-item Théière Fêlée
+- presence-pokedex-seul : Théffroi (854) → Polthégeist (855) @la — Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée
+- methode : Théffroi (854) → Polthégeist (855) @swcrown — objet Pokédex theiere felee/theiere ebrechee / pokedata theiere felee || Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée || pokedata : use-item Théière Fêlée
+- methode : Théffroi (854) → Polthégeist (855) @swisle — objet Pokédex theiere felee/theiere ebrechee / pokedata theiere felee || Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée || pokedata : use-item Théière Fêlée
+- methode : Théffroi (854) → Polthégeist (855) @sw — objet Pokédex theiere felee/theiere ebrechee / pokedata theiere felee || Pokédex : Utiliser Théière Fêlée | Utiliser Théière Ébréchée || pokedata : use-item Théière Fêlée
+- presence-pokedex-seul : Bibichut (856) → Chapotus (857) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Bibichut (856) → Chapotus (857) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Bibichut (856) → Chapotus (857) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Chapotus (857) → Sorcilence (858) @zadlc — Pokédex : Niv. 42
+- presence-pokedex-seul : Chapotus (857) → Sorcilence (858) @za — Pokédex : Niv. 42
+- presence-pokedex-seul : Chapotus (857) → Sorcilence (858) @la — Pokédex : Niv. 42
+- presence-pokedex-seul : Grimalin (859) → Fourbelin (860) @zadlc — Pokédex : Niv. 32
+- presence-pokedex-seul : Grimalin (859) → Fourbelin (860) @za — Pokédex : Niv. 32
+- presence-pokedex-seul : Grimalin (859) → Fourbelin (860) @la — Pokédex : Niv. 32
+- presence-pokedex-seul : Fourbelin (860) → Angoliath (861) @zadlc — Pokédex : Niv. 42
+- presence-pokedex-seul : Fourbelin (860) → Angoliath (861) @za — Pokédex : Niv. 42
+- presence-pokedex-seul : Fourbelin (860) → Angoliath (861) @la — Pokédex : Niv. 42
+- presence-pokedex-seul : Crèmy (868) → Charmilly (869) @zadlc — Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour
+- presence-pokedex-seul : Crèmy (868) → Charmilly (869) @za — Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour
+- methode : Crèmy (868) → Charmilly (869) @svdisk — objet tenu Pokédex un bonbon (la forme depend du bonbon et du moment) / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour || pokedata : spin {"spin":0}
+- methode : Crèmy (868) → Charmilly (869) @svmask — objet tenu Pokédex un bonbon (la forme depend du bonbon et du moment) / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour || pokedata : spin {"spin":0}
+- methode : Crèmy (868) → Charmilly (869) @sv — objet tenu Pokédex un bonbon (la forme depend du bonbon et du moment) / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour || pokedata : spin {"spin":0}
+- presence-pokedex-seul : Crèmy (868) → Charmilly (869) @la — Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour
+- methode : Crèmy (868) → Charmilly (869) @swcrown — objet tenu Pokédex un bonbon (la forme depend du bonbon et du moment) / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour || pokedata : spin {"spin":0}
+- methode : Crèmy (868) → Charmilly (869) @swisle — objet tenu Pokédex un bonbon (la forme depend du bonbon et du moment) / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour || pokedata : spin {"spin":0}
+- methode : Crèmy (868) → Charmilly (869) @sw — objet tenu Pokédex un bonbon (la forme depend du bonbon et du moment) / pokedata — ; moment Pokédex day / pokedata — || Pokédex : Tourner sur soi-même en tenant un Bonbon (la forme dépend du Bonbon et du moment), en tenant Fraise en Sucre, de jour || pokedata : spin {"spin":0}
+- presence-pokedex-seul : Frissonille (872) → Beldeneige (873) @zadlc — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de nuit
+- presence-pokedex-seul : Frissonille (872) → Beldeneige (873) @za — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de nuit
+- presence-pokedex-seul : Frissonille (872) → Beldeneige (873) @la — Pokédex : Montée de niveau avec un bonheur élevé (≥ 160), de nuit
+- presence-pokedex-seul : Charibari (878) → Pachyradjah (879) @zadlc — Pokédex : Niv. 34
+- presence-pokedex-seul : Charibari (878) → Pachyradjah (879) @za — Pokédex : Niv. 34
+- presence-pokedex-seul : Charibari (878) → Pachyradjah (879) @la — Pokédex : Niv. 34
+- presence-pokedex-seul : Duralugon (884) → Pondralugon (1018) @zadlc — Pokédex : Utiliser Métal Composite
+- presence-pokedex-seul : Duralugon (884) → Pondralugon (1018) @za — Pokédex : Utiliser Métal Composite
+- presence-pokedata-seul : Duralugon (884) → Pondralugon (1018) @svmask — pokedata : use-item Métal Composite
+- presence-pokedata-seul : Duralugon (884) → Pondralugon (1018) @sv — pokedata : use-item Métal Composite
+- presence-pokedex-seul : Fantyrm (885) → Dispareptil (886) @zadlc — Pokédex : Niv. 50
+- presence-pokedex-seul : Fantyrm (885) → Dispareptil (886) @za — Pokédex : Niv. 50
+- presence-pokedex-seul : Fantyrm (885) → Dispareptil (886) @la — Pokédex : Niv. 50
+- presence-pokedex-seul : Dispareptil (886) → Lanssorien (887) @zadlc — Pokédex : Niv. 60
+- presence-pokedex-seul : Dispareptil (886) → Lanssorien (887) @za — Pokédex : Niv. 60
+- presence-pokedex-seul : Dispareptil (886) → Lanssorien (887) @la — Pokédex : Niv. 60
+- presence-pokedex-seul : Wushours (891) → Shifours (892) @zadlc — Pokédex : Utiliser Rouleau des Ténèbres
+- presence-pokedex-seul : Wushours (891) → Shifours (892) @za — Pokédex : Utiliser Rouleau des Ténèbres
+- presence-pokedex-seul : Wushours (891) → Shifours (892) @la — Pokédex : Visiter la Tour des Ténèbres
+- presence-pokedata-seul : Wushours (891) → Shifours (892) @sw — pokedata : tower {"tower":"darkness"}
+- presence-pokedex-seul : Wushours (891) → Shifours Style Mille Poings (892-rapid-strike) @zadlc — Pokédex : Utiliser Rouleau de l'Eau
+- presence-pokedex-seul : Wushours (891) → Shifours Style Mille Poings (892-rapid-strike) @za — Pokédex : Utiliser Rouleau de l'Eau
+- presence-pokedex-seul : Wushours (891) → Shifours Style Mille Poings (892-rapid-strike) @la — Pokédex : Visiter la Tour des Eaux
+- presence-pokedata-seul : Wushours (891) → Shifours Style Mille Poings (892-rapid-strike) @sw — pokedata : tower {"tower":"waters"}
+- presence-pokedex-seul : Poussacha (906) → Matourgeon (907) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Poussacha (906) → Matourgeon (907) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Matourgeon (907) → Miascarade (908) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Matourgeon (907) → Miascarade (908) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Chochodile (909) → Crocogril (910) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Chochodile (909) → Crocogril (910) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Crocogril (910) → Flâmigator (911) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Crocogril (910) → Flâmigator (911) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Coiffeton (912) → Canarbello (913) @zadlc — Pokédex : Niv. 16
+- presence-pokedex-seul : Coiffeton (912) → Canarbello (913) @za — Pokédex : Niv. 16
+- presence-pokedex-seul : Canarbello (913) → Palmaval (914) @zadlc — Pokédex : Niv. 36
+- presence-pokedex-seul : Canarbello (913) → Palmaval (914) @za — Pokédex : Niv. 36
+- presence-pokedex-seul : Gourmelet (915) → Fragroin (916) @zadlc — Pokédex : Niv. 18, mâle uniquement
+- presence-pokedex-seul : Gourmelet (915) → Fragroin (916) @za — Pokédex : Niv. 18, mâle uniquement
+- presence-pokedex-seul : Gourmelet (915) → Fragroin femelle (916-female) @zadlc — Pokédex : Niv. 18, femelle uniquement
+- presence-pokedex-seul : Gourmelet (915) → Fragroin femelle (916-female) @za — Pokédex : Niv. 18, femelle uniquement
+- presence-pokedex-seul : Tissenboule (917) → Filentrappe (918) @zadlc — Pokédex : Niv. 15
+- presence-pokedex-seul : Tissenboule (917) → Filentrappe (918) @za — Pokédex : Niv. 15
+- presence-pokedex-seul : Lilliterelle (919) → Gambex (920) @zadlc — Pokédex : Niv. 24
+- presence-pokedex-seul : Lilliterelle (919) → Gambex (920) @za — Pokédex : Niv. 24
+- presence-pokedex-seul : Pohm (921) → Pohmotte (922) @zadlc — Pokédex : Niv. 18
+- presence-pokedex-seul : Pohm (921) → Pohmotte (922) @za — Pokédex : Niv. 18
+- presence-pokedex-seul : Pohmotte (922) → Pohmarmotte (923) @zadlc — Pokédex : Montée de niveau après 1000 pas en mode « Go ! » (Écarlate / Violet)
+- presence-pokedex-seul : Pohmotte (922) → Pohmarmotte (923) @za — Pokédex : Montée de niveau après 1000 pas en mode « Go ! » (Écarlate / Violet)
+- presence-pokedex-seul : Compagnol (924) → Famignol (925) @zadlc — Pokédex : Niv. 25, Monter de niveau pendant un combat, aléatoire (≈ 99 %)
+- presence-pokedex-seul : Compagnol (924) → Famignol (925) @za — Pokédex : Niv. 25, Monter de niveau pendant un combat, aléatoire (≈ 99 %)
+- presence-pokedex-seul : Compagnol (924) → Famignol Famille de Trois (925-family-of-three) @zadlc — Pokédex : Niv. 25, Monter de niveau pendant un combat, aléatoire (≈ 1 %)
+- presence-pokedex-seul : Compagnol (924) → Famignol Famille de Trois (925-family-of-three) @za — Pokédex : Niv. 25, Monter de niveau pendant un combat, aléatoire (≈ 1 %)
+- presence-pokedex-seul : Olivini (928) → Olivado (929) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Olivini (928) → Olivado (929) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Olivado (929) → Arboliva (930) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Olivado (929) → Arboliva (930) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Têtampoule (938) → Ampibidou (939) @zadlc — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Têtampoule (938) → Ampibidou (939) @za — Pokédex : Utiliser Pierre Foudre
+- presence-pokedex-seul : Zapétrel (940) → Fulgulairo (941) @zadlc — Pokédex : Niv. 25
+- presence-pokedex-seul : Zapétrel (940) → Fulgulairo (941) @za — Pokédex : Niv. 25
+- presence-pokedex-seul : Virovent (946) → Virevorreur (947) @zadlc — Pokédex : Montée de niveau après 1000 pas en mode « Go ! » (Écarlate / Violet)
+- presence-pokedex-seul : Virovent (946) → Virevorreur (947) @za — Pokédex : Montée de niveau après 1000 pas en mode « Go ! » (Écarlate / Violet)
+- presence-pokedex-seul : Terracool (948) → Terracruel (949) @zadlc — Pokédex : Niv. 30
+- presence-pokedex-seul : Terracool (948) → Terracruel (949) @za — Pokédex : Niv. 30
+- presence-pokedex-seul : Léboulérou (953) → Bérasca (954) @zadlc — Pokédex : Montée de niveau après 1000 pas en mode « Go ! » (Écarlate / Violet)
+- presence-pokedex-seul : Léboulérou (953) → Bérasca (954) @za — Pokédex : Montée de niveau après 1000 pas en mode « Go ! » (Écarlate / Violet)
+- presence-pokedex-seul : Flotillon (955) → Cléopsytra (956) @zadlc — Pokédex : Niv. 35
+- presence-pokedex-seul : Flotillon (955) → Cléopsytra (956) @za — Pokédex : Niv. 35
+- presence-pokedex-seul : Taupikeau (960) → Triopikeau (961) @zadlc — Pokédex : Niv. 26
+- presence-pokedex-seul : Taupikeau (960) → Triopikeau (961) @za — Pokédex : Niv. 26
+- presence-pokedex-seul : Dofin (963) → Superdofin (964) @zadlc — Pokédex : Niv. 38, avec un autre joueur (Cercle Union)
+- presence-pokedex-seul : Dofin (963) → Superdofin (964) @za — Pokédex : Niv. 38, avec un autre joueur (Cercle Union)
+- presence-pokedex-seul : Vrombi (965) → Vrombotor (966) @zadlc — Pokédex : Niv. 40
+- presence-pokedex-seul : Vrombi (965) → Vrombotor (966) @za — Pokédex : Niv. 40
+- presence-pokedex-seul : Piétacé (974) → Balbalèze (975) @zadlc — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Piétacé (974) → Balbalèze (975) @za — Pokédex : Utiliser Pierre Glace
+- presence-pokedex-seul : Poltchageist (1012) → Théffroyable (1013) @zadlc — Pokédex : Utiliser Bol Médiocre
+- presence-pokedex-seul : Poltchageist (1012) → Théffroyable (1013) @za — Pokédex : Utiliser Bol Médiocre
+- presence-pokedata-seul : Poltchageist (1012) → Théffroyable (1013) @sv — pokedata : use-item Bol Médiocre
+- presence-pokedex-seul : Poltchageist Forme Onéreuse (1012-artisan) → Théffroyable Forme Exceptionnelle (1013-masterpiece) @zadlc — Pokédex : Utiliser Bol Exceptionnel
+- presence-pokedex-seul : Poltchageist Forme Onéreuse (1012-artisan) → Théffroyable Forme Exceptionnelle (1013-masterpiece) @za — Pokédex : Utiliser Bol Exceptionnel
+- presence-pokedata-seul : Poltchageist Forme Onéreuse (1012-artisan) → Théffroyable Forme Exceptionnelle (1013-masterpiece) @sv — pokedata : use-item Bol Exceptionnel
+
+## GO
+
+- 82>462 — objet GO Pokédex non / pokedata {"candy":100,"candy_purified":90,"lure":"ITEM_TROY_DISK_MAGNETIC"}
+- 133>470 — objet GO Pokédex non / pokedata {"candy":25,"lure":"ITEM_TROY_DISK_MOSSY","priority":200}
+- 133>471 — objet GO Pokédex non / pokedata {"candy":25,"lure":"ITEM_TROY_DISK_GLACIAL","priority":200}
+- 206>982 — GO seulement côté pokedata : {"candy":50,"likelihood_weight":99}
+- 206>982-three-segment — GO seulement côté pokedata : {"candy":50,"likelihood_weight":1}
+- 299>476 — objet GO Pokédex non / pokedata {"candy":50,"candy_purified":45,"lure":"ITEM_TROY_DISK_MAGNETIC"}
+- 420>421 — GO seulement côté pokedata : {"candy":50}
+- 422>423 — GO seulement côté pokedata : {"candy":50}
+- 422-east>423-east — GO seulement côté pokedata : {"candy":50}
+- 585>586 — GO seulement côté pokedata : {"candy":50}
+- 665>666 — GO seulement côté Pokédex : {"c":100}
+- 669>670 — GO seulement côté pokedata : {"candy":25}
+- 670>671 — GO seulement côté pokedata : {"candy":100,"quest":["FLORGES_EVOLUTION_QUEST"]}
+- 705>706 — objet GO Pokédex non / pokedata {"candy":100,"lure":"ITEM_TROY_DISK_RAINY"}
+- 705-hisui>706-hisui — objet GO Pokédex non / pokedata {"candy":100,"lure":"ITEM_TROY_DISK_RAINY"}
+- 737>738 — objet GO Pokédex non / pokedata {"candy":100,"candy_purified":90,"lure":"ITEM_TROY_DISK_MAGNETIC"}
+- 739>740 — objet GO Pokédex non / pokedata {"candy":50,"lure":"ITEM_TROY_DISK_GLACIAL"}
+- 999>1000 — GO seulement côté Pokédex : {"i":"Pièces de Mordudor","ic":999}
+- 1012>1013 — GO seulement côté pokedata : {"candy":50}
+- 710>711-small — GO seulement côté Pokédex : {"c":200,"nt":1}
+
+## Analyse (lot 3)
+
+### Où sont les évolutions et conventions
+- Pokédex : `docs/data/evo.json`, 545 arêtes `[de, vers, détails[], GO?]`, clés de forme (évolutions propres aux formes régionales). Détail `{v, df, g, x[]}` : `v` = ordre de groupe de versions (`core.games[].evo`), `x` = texte FR. Pour un jeu, `pickDetails` (app.js) garde les détails `v <= ordre`, le plus récent par clé `g`. `df` n'est pas lu par app.js. Le 4e élément décrit GO (bonbons `c`, objet `i`, leurre `l`, km, moment, sexe).
+- pokedata : `evolution` (597 arêtes forme → forme), `evolution_method` par jeu (trigger, min_level, item_id, held_item_id, known_move_id, time_of_day, gender, conditions JSON) ; GO = `game_id = go`.
+- Correspondance : arête par clés de forme ; méthode par jeu après sélection des détails comme l'app ; GO par arête.
+
+### Volumes
+- 542 arêtes communes ; 7 088 comparaisons arête × jeu ; 513 comparaisons GO.
+- Arêtes Pokédex seul (3) : 665>666, 710>711-small (GO seulement), 744>745-dusk. pokedata les détaille par motif / forme (665>666-icy-snow, 744-own-tempo>745-dusk) : convention de regroupement des formes cosmétiques.
+- Arêtes pokedata seul (55) : motifs de Prismillon, manteaux de Cheniti, 854-antique, 868 bonbons, 999-roaming, 718 formes, 420>421-sunshine : formes cosmétiques ou de combat que le Pokédex regroupe : convention / périmètre.
+
+### Présence par jeu
+- « Pokédex seul » : 2 247 lignes, dont environ 2 180 où la forme de départ n'est pas présente dans le jeu (le Pokédex garde la méthode héritée même si l'espèce n'est pas dans le jeu) : convention d'affichage.
+- Là où la forme de départ est présente : évolutions régionales dont le texte précise « à Alola / Galar / Hisui » et qui ne sont possibles que dans cette région (convention) ; évolutions vers une cible absente du jeu dans Let's Go (convention) ; et :
+  - 109>110 Smogo → Smogogo @sw : le Pokédex montre l'évolution alors qu'à Galar Smogo évolue en Smogogo de Galar. **Pokédex a tort.** Bulbapedia, Koffing : « In Galar, Koffing evolves into Galarian Weezing starting at level 35 ».
+  - 808>809 Meltan : méthode GO (« Donner 400 Bonbons Meltan ») affichée dans Let's Go et Méga-Dimension : présentation.
+- « pokedata seul » : 11 lignes, toutes dans le jeu de base (sw, sv, svmask) alors que le Pokédex commence la méthode à l'ordre de l'extension (swisle 23, svmask 28, svdisk 29) : 79-galar, 840>1011, 1011>1019, 884>1018, 891, 1012. Convention (même sauvegarde).
+
+### Méthodes (84 lignes, regroupées)
+| Cas | Jeux | Verdict |
+|---|---|---|
+| 155>156 Héricendre → Feurisson : Pokédex « Niv. 17, à Hisui » | sv, svmask, svdisk | **Pokédex a tort** : le détail Hisui (v26, df 0) est retenu pour les jeux suivants. Bulbapedia, Cyndaquil : « evolves into Quilava starting at level 14 … In Hisui, it evolves into Quilava starting at level 17 » ; pokedata 14 |
+| 349>350 Barpau → Milobellus : Pokédex seulement « beauté ≥ 170 » | sm, usum, sw + extensions, sv + extensions, za, zadlc, oras | **Pokédex a tort** : le détail ORAS (v18, df 0, beauté) masque l'échange tenu Bel'Écaille (v15). Bulbapedia, Feebas : « when leveled up with its Beautiful condition high enough, or when traded while holding a Prism Scale » ; pokedata a les deux |
+| Évolutions par échange dans Légendes Arceus (64>65, 67>68, 75>76, 93>94 ; objets tenus 95>208, 112>464, 123>212, 125>466, 126>467, 137>233, 233>474) et 82>462 / 299>476 en LA, 133>470 en BDSP affiché par lieu | la, bdsp | présentation : en LA l'échange est remplacé par le Fil de Liaison / l'objet utilisé ; BDSP partage l'ordre 12 avec DP (granularité), comme pickGen |
+| Bonheur et objets tenus en Or/Argent/Cristal (172>25, 173>35, 174>39, 42>169, 113>242, 175>176 ; 61>186, 79>199, 95>208, 117>230, 123>212, 137>233) | gs, c | **pokedata** ne note ni `high_friendship` ni l'objet tenu dans ces jeux ; le Pokédex a raison. Bulbapedia, Pichu : évolue « when leveled up with high friendship » |
+| 440>113, 207>472, 215>461, 215-hisui>903 en LA : tours au lieu de l'objet tenu | la | présentation (mécanique des tours de LA) |
+| 19-alola>20-alola « de nuit », 52-alola>53-alola bonheur en Let's Go | lgpe | Let's Go n'a ni jour/nuit ni bonheur ; pokedata : niveau seul / Niv. 28. Écart réel probable côté Pokédex, non vérifié par source externe |
+| 57>979, 211-hisui>904, 234>899 (utiliser une capacité N fois), 868>869 (bonbon) | divers | faux positifs de lecture du texte (« Utiliser … » lu comme un objet) |
+| 854>855 : Théière Fêlée / Ébréchée | sw, sv | convention : le Pokédex regroupe les deux formes de Théffroi |
+
+### GO (20 lignes)
+- Leurres (`l`) lus comme absents par le script : faux positifs (82>462, 133>470, 133>471, 299>476, 705>706, 705-hisui>706-hisui, 737>738, 739>740).
+- 999>1000 : coût en Pièces de Mordudor, pas en bonbons : convention.
+- 665>666, 710>711-small, 206>982 / 982-three-segment, 422-east : regroupement de formes : convention.
+- **GO absent côté Pokédex** alors que l'espèce est dans GO (`core.e.go = 1`) : 420>421 (50 bonbons), 422>423 (50), 585>586 (50), 669>670 (25), 670>671 (100), 1012>1013 (50). Bulbapedia : Cherubi « Evolution Requirement: 50 », Flabébé 25, Poltchageist 50 ; Dunsparce 50. **Pokédex incomplet.**
+
+### À corriger dans le Pokédex (proposition)
+1. 155>156 : ne plus appliquer « Niv. 17, à Hisui » hors Légendes Arceus.
+2. 349>350 : afficher aussi l'échange tenu Bel'Écaille à partir de Noir/Blanc.
+3. 109>110 : ne pas proposer Smogo → Smogogo dans Épée/Bouclier.
+4. Ajouter les évolutions GO manquantes : 420>421, 422>423, 585>586, 669>670, 670>671, 1012>1013.
+5. À vérifier : 19-alola et 52-alola dans Let's Go.
+
+### À signaler à PokéData (info seulement)
+- En Or/Argent/Cristal, `evolution_method` n'indique ni le bonheur élevé (bébés, Nosferalto, Leuphorie, Togetic) ni l'objet tenu des évolutions par échange (Roche Royale, Peau Métal, Écaille Draco, Améliorator).
+
