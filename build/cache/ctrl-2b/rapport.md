@@ -1,0 +1,1061 @@
+# Contrôle Pokédex ↔ pokedata — lot 2b (formes jeu par jeu, champ obtainable)
+
+Généré par `node build/compare-pokedata-2b.mjs` (lecture seule).
+
+- pokedata : **2026.12.16.1** (schéma 1.12.0)
+- Formes du Pokédex : 1501 ; comparaisons forme × jeu : 40527 (frlgsw exclu : obtainable absent)
+- sp.f[k].av différent de core.e.gb : 0
+
+## Comptes
+
+| Sens | Classe | Nb |
+|---|---|---|
+| Pokédex présent / pokedata non obtenable | clé absente de pokedata (mapping, ex. Xerneas) | 2 |
+| Pokédex présent / pokedata non obtenable | forme de combat ou de monture | 11 |
+| Pokédex présent / pokedata non obtenable | forme sans ligne form_game dans ce jeu (cosmétique ou cas particulier : suit la base) | 73 |
+| Pokédex présent / pokedata non obtenable | ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable | 8 |
+| les deux présents, mais transfert seul côté pokedata | espèce dans le Pokédex régional du jeu | 218 |
+| les deux présents, mais transfert seul côté pokedata | espèce hors du Pokédex régional du jeu | 728 |
+| pokedata obtenable / Pokédex absent | changement de forme en combat seulement | 25 |
+| pokedata obtenable / Pokédex absent | extension de la même sauvegarde (forme présente dans un autre jeu du groupe) | 2381 |
+| pokedata obtenable / Pokédex absent | forme d’une espèce hors dex ou absente (le Pokédex ne suit le hors dex qu’au niveau espèce) | 516 |
+| pokedata obtenable / Pokédex absent | transfert seul (HOME, Banque…) | 930 |
+
+## Lignes à examiner et transfert seul avec présence côté Pokédex
+
+- les deux présents, mais transfert seul côté pokedata : 2 Herbizarre @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 2 Herbizarre @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 2 Herbizarre @c [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 2 Herbizarre @gs [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 3 Florizarre @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 3 Florizarre @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 5 Reptincel @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 5 Reptincel @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 5 Reptincel @c [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 5 Reptincel @gs [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 6 Dracaufeu @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 6 Dracaufeu @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 8 Carabaffe @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 8 Carabaffe @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 8 Carabaffe @c [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 8 Carabaffe @gs [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 9 Tortank @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 9 Tortank @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 19 Rattata @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 19 Rattata @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 20 Rattatac @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 20 Rattatac @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 24 Arbok @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 24 Arbok @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-original-cap Pikachu Casquette Originale @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-original-cap Pikachu Casquette Originale @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-hoenn-cap Pikachu Casquette de Hoenn @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-hoenn-cap Pikachu Casquette de Hoenn @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-sinnoh-cap Pikachu Casquette de Sinnoh @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-sinnoh-cap Pikachu Casquette de Sinnoh @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-unova-cap Pikachu Casquette d’Unys @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-unova-cap Pikachu Casquette d’Unys @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-kalos-cap Pikachu Casquette de Kalos @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-kalos-cap Pikachu Casquette de Kalos @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-alola-cap Pikachu Casquette d’Alola @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-alola-cap Pikachu Casquette d’Alola @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-partner-cap Pikachu Casquette Partenaire @svmask [transfer ; home:usum,sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-partner-cap Pikachu Casquette Partenaire @sv [transfer ; home:usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-world-cap Pikachu Casquette Monde @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 25-world-cap Pikachu Casquette Monde @sv [transfer ; home:sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 26 Raichu @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 26 Raichu @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 26-alola Raichu d’Alola @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,sv,svdisk,za,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 26-alola Raichu d’Alola @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,svdisk,za,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 27 Sabelette @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 27 Sabelette @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 27-alola Sabelette d’Alola @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 28 Sablaireau @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 28 Sablaireau @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 28-alola Sablaireau d’Alola @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 29 Nidoran♀ @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 29 Nidoran♀ @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 30 Nidorina @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 30 Nidorina @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 32 Nidoran♂ @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 33 Nidorino @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 33 Nidorino @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 37 Goupix @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 37 Goupix @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 37-alola Goupix d’Alola @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,la,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 38 Feunard @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 38 Feunard @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 38-alola Feunard d’Alola @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,la,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 38-alola Feunard d’Alola @sw [transfer ; home:sm,usum,lgpe,swisle,swcrown,la,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 43 Mystherbe @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 43 Mystherbe @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 44 Ortide @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 44 Ortide @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 45 Rafflesia @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 45 Rafflesia @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 48 Mimitoss @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 48 Mimitoss @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 49 Aéromite @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 49 Aéromite @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 50 Taupiqueur @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 50 Taupiqueur @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 50-alola Taupiqueur d’Alola @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 50-alola Taupiqueur d’Alola @sw [transfer ; home:sm,usum,lgpe,swisle,swcrown,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 51 Triopikeur @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 51 Triopikeur @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 51 Triopikeur @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 51 Triopikeur @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 51-alola Triopikeur d’Alola @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 51-alola Triopikeur d’Alola @sw [transfer ; home:sm,usum,lgpe,swisle,swcrown,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 52 Miaouss @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 52 Miaouss @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 53 Persian @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 53 Persian @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 53-alola Persian d’Alola @sw [transfer ; home:sm,usum,lgpe,swisle,swcrown,sv,svmask,svdisk,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 58-hisui Caninos de Hisui @sv [transfer ; home:la,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 59-hisui Arcanin de Hisui @sv [transfer ; home:la,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 73 Tentacruel @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 73 Tentacruel @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 74 Racaillou @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 74 Racaillou @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 74-alola Racaillou d’Alola @svmask [transfer ; home:sm,usum,lgpe,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 75 Gravalanch @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 75 Gravalanch @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 75-alola Gravalanch d’Alola @svmask [transfer ; home:sm,usum,lgpe,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 76 Grolem @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 76 Grolem @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 76-alola Grolem d’Alola @svmask [transfer ; home:sm,usum,lgpe,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 77 Ponyta @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 77 Ponyta @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 78 Galopa @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 78 Galopa @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 79-galar Ramoloss de Galar @sv [transfer ; home:sw,swisle,swcrown,svdisk,za,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 80-galar Flagadoss de Galar @sv [transfer ; home:sw,swisle,swcrown,svdisk,za,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 83 Canarticho @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 83 Canarticho @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 84 Doduo @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 84 Doduo @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 85 Dodrio @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 85 Dodrio @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 88 Tadmorv @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 88 Tadmorv @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 88-alola Tadmorv d’Alola @sv [transfer ; home:sm,usum,lgpe,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 89 Grotadmorv @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 89 Grotadmorv @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 89-alola Grotadmorv d’Alola @sv [transfer ; home:sm,usum,lgpe,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 98 Krabby @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 98 Krabby @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 99 Krabboss @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 99 Krabboss @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 101 Électrode @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 101 Électrode @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 106 Kicklee @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 106 Kicklee @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 107 Tygnon @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 107 Tygnon @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 109 Smogo @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 109 Smogo @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 110 Smogogo @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 110 Smogogo @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 110-galar Smogogo de Galar @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 114 Saquedeneu @usum [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 114 Saquedeneu @sm [transfer ; poke-bank:rb,y,gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 128 Tauros @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 139 Amonistar @c [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 139 Amonistar @gs [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 141 Kabutops @c [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 141 Kabutops @gs [transfer ; time-capsule:rb,y] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 144 Artikodin @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 144 Artikodin @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 144 Artikodin @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 144 Artikodin @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 145 Électhor @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 145 Électhor @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 145 Électhor @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 145 Électhor @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 146 Sulfura @svmask [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 146 Sulfura @sv [transfer ; home:sm,usum,lgpe,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 146 Sulfura @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 146 Sulfura @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 150 Mewtwo @swisle [transfer ; home:sm,usum,lgpe,sw,swcrown,bdsp,sv,svmask,svdisk,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 150 Mewtwo @sw [transfer ; home:sm,usum,lgpe,swcrown,bdsp,sv,svmask,svdisk,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 151 Mew @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 151 Mew @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 152 Germignon @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 152 Germignon @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 153 Macronium @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 153 Macronium @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 154 Méganium @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 154 Méganium @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 155 Héricendre @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 155 Héricendre @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 156 Feurisson @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 156 Feurisson @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 157 Typhlosion @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 157 Typhlosion @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 158 Kaiminus @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 158 Kaiminus @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 159 Crocrodil @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 159 Crocrodil @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 160 Aligatueur @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 160 Aligatueur @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 161 Fouinette @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 161 Fouinette @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 162 Fouinar @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 162 Fouinar @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 182 Joliflor @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 182 Joliflor @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 187 Granivol @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 187 Granivol @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 188 Floravol @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 188 Floravol @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 189 Cotovol @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 189 Cotovol @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 191 Tournegrin @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 191 Tournegrin @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 192 Héliatronc @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 192 Héliatronc @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 199-galar Roigada de Galar @sv [transfer ; home:sw,swisle,swcrown,svdisk,za,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201 Zarbi @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201 Zarbi @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201 Zarbi @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201 Zarbi @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-b Zarbi B @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-b Zarbi B @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-b Zarbi B @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-c Zarbi C @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-c Zarbi C @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-c Zarbi C @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-d Zarbi D @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-d Zarbi D @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-d Zarbi D @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-e Zarbi E @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-e Zarbi E @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-e Zarbi E @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-f Zarbi F @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-f Zarbi F @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-f Zarbi F @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-g Zarbi G @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-g Zarbi G @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-g Zarbi G @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-h Zarbi H @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-h Zarbi H @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-h Zarbi H @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-i Zarbi I @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-i Zarbi I @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-i Zarbi I @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-j Zarbi J @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-j Zarbi J @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-j Zarbi J @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-k Zarbi K @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-k Zarbi K @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-k Zarbi K @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-l Zarbi L @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-l Zarbi L @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-l Zarbi L @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-m Zarbi M @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-m Zarbi M @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-m Zarbi M @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-n Zarbi N @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-n Zarbi N @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-n Zarbi N @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-o Zarbi O @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-o Zarbi O @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-o Zarbi O @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-p Zarbi P @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-p Zarbi P @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-p Zarbi P @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-q Zarbi Q @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-q Zarbi Q @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-q Zarbi Q @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-r Zarbi R @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-r Zarbi R @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-r Zarbi R @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-s Zarbi S @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-s Zarbi S @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-s Zarbi S @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-t Zarbi T @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-t Zarbi T @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-t Zarbi T @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-u Zarbi U @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-u Zarbi U @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-u Zarbi U @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-v Zarbi V @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-v Zarbi V @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-v Zarbi V @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-w Zarbi W @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-w Zarbi W @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-w Zarbi W @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-x Zarbi X @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-x Zarbi X @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-x Zarbi X @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-y Zarbi Y @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-y Zarbi Y @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-y Zarbi Y @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-z Zarbi Z @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-z Zarbi Z @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-z Zarbi Z @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-exclamation Zarbi ! @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-exclamation Zarbi ! @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-exclamation Zarbi ! @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-question Zarbi ? @hgss [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-question Zarbi ? @pt [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 201-question Zarbi ? @dp [transfer ; pal-park:rs,e,frlg] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 202 Qulbutoké @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 202 Qulbutoké @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 203 Girafarig @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 203 Girafarig @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 207 Scorplane @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 207 Scorplane @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 211 Qwilfish @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 211 Qwilfish @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 211-hisui Qwilfish de Hisui @sv [transfer ; home:la,svdisk,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 213 Caratroc @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 213 Caratroc @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 215-hisui Farfuret de Hisui @svmask [transfer ; home:la,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 215-hisui Farfuret de Hisui @sv [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 216 Teddiursa @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 216 Teddiursa @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 217 Ursaring @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 217 Ursaring @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 219 Volcaropod @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 219 Volcaropod @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 231 Phanpy @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 231 Phanpy @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 232 Donphan @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 232 Donphan @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 234 Cerfrousse @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 234 Cerfrousse @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 236 Debugant @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 236 Debugant @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 237 Kapoera @usum [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 237 Kapoera @sm [transfer ; poke-bank:gs,c,bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 243 Raikou @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 243 Raikou @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 243 Raikou @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 243 Raikou @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 243 Raikou @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 243 Raikou @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 244 Entei @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 244 Entei @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 244 Entei @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 244 Entei @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 244 Entei @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 244 Entei @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 245 Suicune @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 245 Suicune @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 245 Suicune @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 245 Suicune @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 245 Suicune @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 245 Suicune @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 249 Lugia @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 249 Lugia @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 249 Lugia @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 249 Lugia @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 250 Ho-Oh @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 250 Ho-Oh @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 250 Ho-Oh @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 250 Ho-Oh @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 251 Celebi @bdsp [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 251 Celebi @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 251 Celebi @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 252 Arcko @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 252 Arcko @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 253 Massko @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 253 Massko @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 253 Massko @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 253 Massko @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 254 Jungko @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 254 Jungko @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 254 Jungko @sw [transfer ; home:sm,usum,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 255 Poussifeu @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 255 Poussifeu @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 256 Galifeu @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 256 Galifeu @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 256 Galifeu @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 256 Galifeu @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 257 Braségali @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 257 Braségali @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 257 Braségali @sw [transfer ; home:sm,usum,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 258 Gobou @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 258 Gobou @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 259 Flobio @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 259 Flobio @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 259 Flobio @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 259 Flobio @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 260 Laggron @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 260 Laggron @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 260 Laggron @sw [transfer ; home:sm,usum,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 261 Medhyèna @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 263 Zigzaton @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 263 Zigzaton @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 264 Linéon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 264 Linéon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 264 Linéon @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 264 Linéon @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 265 Chenipotte @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 265 Chenipotte @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 266 Armulys @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 266 Armulys @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 267 Charmillon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 267 Charmillon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 268 Blindalys @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 268 Blindalys @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 269 Papinox @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 269 Papinox @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 285 Balignon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 285 Balignon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 286 Chapignon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 286 Chapignon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 290 Ningale @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 290 Ningale @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 291 Ninjask @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 291 Ninjask @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 291 Ninjask @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 291 Ninjask @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 292 Munja @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 292 Munja @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 292 Munja @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 292 Munja @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 293 Chuchmur @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 293 Chuchmur @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 294 Ramboum @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 294 Ramboum @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 295 Brouhabam @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 295 Brouhabam @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 300 Skitty @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 300 Skitty @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 301 Delcatty @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 301 Delcatty @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 311 Posipi @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 311 Posipi @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 312 Négapi @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 312 Négapi @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 313 Muciole @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 313 Muciole @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 314 Lumivole @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 314 Lumivole @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 316 Gloupti @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 316 Gloupti @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 317 Avaltout @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 317 Avaltout @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 322 Chamallot @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 322 Chamallot @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 323 Camérupt @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 323 Camérupt @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 331 Cacnea @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 331 Cacnea @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 332 Cacturne @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 332 Cacturne @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 335 Mangriff @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 335 Mangriff @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 336 Séviper @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 336 Séviper @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 355 Skelénox @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 355 Skelénox @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 356 Téraclope @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 356 Téraclope @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 356 Téraclope @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 356 Téraclope @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 358 Éoko @za [transfer ; home:sm,usum,bdsp,la,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 358 Éoko @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 358 Éoko @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 360 Okéoké @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 360 Okéoké @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 362 Oniglali @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 362 Oniglali @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 377 Regirock @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 377 Regirock @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 377 Regirock @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 378 Regice @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 378 Regice @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 378 Regice @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 379 Registeel @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 379 Registeel @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 379 Registeel @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 380 Latias @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 380 Latias @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 380 Latias @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 381 Latios @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 381 Latios @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 381 Latios @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 381 Latios @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 381 Latios @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 382 Kyogre @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 382 Kyogre @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 382 Kyogre @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 382 Kyogre @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 383 Groudon @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 383 Groudon @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 383 Groudon @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 383 Groudon @sw [transfer ; home:sm,usum,swcrown,bdsp,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 384 Rayquaza @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 384 Rayquaza @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 384 Rayquaza @sw [transfer ; home:sm,usum,swcrown,bdsp,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 385 Jirachi @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 385 Jirachi @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 385 Jirachi @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 386 Deoxys @bdsp [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 386 Deoxys @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 386 Deoxys @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 386-attack Deoxys Forme Attaque @oras [transfer ; poke-bank:bw,b2w2,xy] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 386-defense Deoxys Forme Défense @oras [transfer ; poke-bank:bw,b2w2,xy] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 386-speed Deoxys Forme Vitesse @oras [transfer ; poke-bank:bw,b2w2,xy] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 388 Boskara @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 388 Boskara @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 391 Chimpenfeu @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 391 Chimpenfeu @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 394 Prinplouf @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 394 Prinplouf @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 398 Étouraptor @za [transfer ; home:sm,usum,bdsp,la,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 399 Keunotor @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 399 Keunotor @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 400 Castorno @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 400 Castorno @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 401 Crikzik @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 401 Crikzik @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 402 Mélokrik @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 402 Mélokrik @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 412 Cheniti @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 412 Cheniti @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 412-sandy Cheniti Sable @bdsp [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 412-trash Cheniti Déchet @bdsp [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 413 Cheniselle @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 413 Cheniselle @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 413 Cheniselle @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 413 Cheniselle @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 413-sandy Cheniselle Sable @bdsp [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 413-sandy Cheniselle Sable @xy [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- Pokédex présent / pokedata non obtenable : 413-sandy Cheniselle Sable @pt [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- Pokédex présent / pokedata non obtenable : 413-sandy Cheniselle Sable @dp [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- les deux présents, mais transfert seul côté pokedata : 413-trash Cheniselle Déchet @bdsp [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 413-trash Cheniselle Déchet @xy [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- Pokédex présent / pokedata non obtenable : 413-trash Cheniselle Déchet @pt [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- Pokédex présent / pokedata non obtenable : 413-trash Cheniselle Déchet @dp [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- les deux présents, mais transfert seul côté pokedata : 414 Papilord @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 414 Papilord @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 414 Papilord @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 414 Papilord @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 415 Apitrini @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 415 Apitrini @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 416 Apireine @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 416 Apireine @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 417 Pachirisu @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 417 Pachirisu @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 420 Ceribou @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 420 Ceribou @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 421 Ceriflor @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 421 Ceriflor @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 422 Sancoki @sw [transfer ; home:sm,usum,bdsp,la,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 423 Tritosor @sw [transfer ; home:sm,usum,bdsp,la,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 431 Chaglam @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 431 Chaglam @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 432 Chaffreux @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 432 Chaffreux @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 433 Korillon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 433 Korillon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 434 Moufouette @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 434 Moufouette @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 435 Moufflair @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 435 Moufflair @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 436 Archéomire @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 436 Archéomire @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 437 Archéodong @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 437 Archéodong @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 441 Pijako @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 441 Pijako @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 442 Spiritomb @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 442 Spiritomb @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 453 Cradopaud @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 453 Cradopaud @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 454 Coatox @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 454 Coatox @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 455 Vortente @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 455 Vortente @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 460 Blizzaroi @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 460 Blizzaroi @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 465 Bouldeneu @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 465 Bouldeneu @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 472 Scorvol @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 472 Scorvol @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 477 Noctunoir @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 477 Noctunoir @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 477 Noctunoir @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 477 Noctunoir @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 478 Momartik @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 478 Momartik @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-heat Motisma Chaleur @svdisk [transfer ; home:sw,swisle,swcrown,bdsp,la,sv,svmask,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-heat Motisma Chaleur @sv [transfer ; home:sw,swisle,swcrown,bdsp,la,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-wash Motisma Lavage @svdisk [transfer ; home:sw,swisle,swcrown,bdsp,la,sv,svmask,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-wash Motisma Lavage @sv [transfer ; home:sw,swisle,swcrown,bdsp,la,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-frost Motisma Froid @svdisk [transfer ; home:sw,swisle,swcrown,bdsp,la,sv,svmask,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-frost Motisma Froid @sv [transfer ; home:sw,swisle,swcrown,bdsp,la,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-fan Motisma Hélice @svdisk [transfer ; home:sw,swisle,swcrown,bdsp,la,sv,svmask,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-fan Motisma Hélice @sv [transfer ; home:sw,swisle,swcrown,bdsp,la,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-mow Motisma Tonte @svdisk [transfer ; home:sw,swisle,swcrown,bdsp,la,sv,svmask,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 479-mow Motisma Tonte @sv [transfer ; home:sw,swisle,swcrown,bdsp,la,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 480 Créhelf @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 480 Créhelf @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 480 Créhelf @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 480 Créhelf @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 480 Créhelf @sw [transfer ; home:sm,usum,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 481 Créfollet @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 481 Créfollet @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 481 Créfollet @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 481 Créfollet @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 481 Créfollet @sw [transfer ; home:sm,usum,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 482 Créfadet @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 482 Créfadet @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 482 Créfadet @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 482 Créfadet @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 482 Créfadet @sw [transfer ; home:sm,usum,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 485 Heatran @za [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 485 Heatran @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 485 Heatran @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 485 Heatran @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 485 Heatran @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,la,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 485 Heatran @sw [transfer ; home:sm,usum,swcrown,bdsp,la,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 486 Regigigas @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 486 Regigigas @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 486 Regigigas @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 486 Regigigas @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 486 Regigigas @sw [transfer ; home:sm,usum,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 487 Giratina @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 487 Giratina @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 487 Giratina @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 487 Giratina @la [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 487 Giratina @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 487 Giratina @sw [transfer ; home:sm,usum,swcrown,bdsp] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 488 Cresselia @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 488 Cresselia @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 488 Cresselia @sv [transfer ; home:sm,usum,sw,swisle,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 488 Cresselia @swisle [transfer ; home:sm,usum,sw,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 488 Cresselia @sw [transfer ; home:sm,usum,swcrown,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 489 Phione @svdisk [transfer ; home:sm,usum,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 489 Phione @svmask [transfer ; home:sm,usum,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 489 Phione @sv [transfer ; home:sm,usum,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 489 Phione @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 489 Phione @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 490 Manaphy @svdisk [transfer ; home:sm,usum,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 490 Manaphy @svmask [transfer ; home:sm,usum,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 490 Manaphy @sv [transfer ; home:sm,usum,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 490 Manaphy @b2w2 [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 490 Manaphy @bw [transfer ; poke-transfer:dp,pt,hgss] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 491 Darkrai @za [transfer ; home:sm,usum,bdsp,la,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 492 Shaymin @svdisk [transfer ; home:sm,usum,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 492 Shaymin @svmask [transfer ; home:sm,usum,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 492 Shaymin @sv [transfer ; home:sm,usum,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 493 Arceus @svdisk [transfer ; home:sm,usum,bdsp,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 493 Arceus @svmask [transfer ; home:sm,usum,bdsp,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 493 Arceus @sv [transfer ; home:sm,usum,bdsp,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 504 Ratentif @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 504 Ratentif @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 505 Miradar @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 505 Miradar @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 509 Chacripan @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 509 Chacripan @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 510 Léopardus @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 510 Léopardus @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 511 Feuillajou @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 511 Feuillajou @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 512 Feuiloutan @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 512 Feuiloutan @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 513 Flamajou @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 513 Flamajou @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 514 Flamoutan @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 514 Flamoutan @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 515 Flotajou @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 515 Flotajou @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 516 Flotoutan @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 516 Flotoutan @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 518 Mushana @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 518 Mushana @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 519 Poichigeon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 519 Poichigeon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 520 Colombeau @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 520 Colombeau @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 521 Déflaisan @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 521 Déflaisan @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 522 Zébibron @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 522 Zébibron @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 523 Zéblitz @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 523 Zéblitz @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 527 Chovsourir @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 527 Chovsourir @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 528 Rhinolove @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 528 Rhinolove @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 529 Rototaupe @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 529 Rototaupe @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 530 Minotaupe @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 530 Minotaupe @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 535 Tritonde @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 535 Tritonde @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 536 Batracné @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 536 Batracné @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 537 Crapustule @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 537 Crapustule @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 538 Judokrak @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 538 Judokrak @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 539 Karaclée @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 539 Karaclée @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 549-hisui Fragilady de Hisui @svmask [transfer ; home:la,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 549-hisui Fragilady de Hisui @sv [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 550-white-striped Bargantua Motif Blanc @sv [transfer ; home:la,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 554 Darumarond @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 554 Darumarond @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 555 Darumacho @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 555 Darumacho @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 556 Maracachi @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 556 Maracachi @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 562 Tutafeh @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 585 Vivaldaim @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 585 Vivaldaim @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 586 Haydaim @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 586 Haydaim @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 588 Carabing @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 588 Carabing @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 589 Lançargot @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 589 Lançargot @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 590 Trompignon @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 590 Trompignon @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 591 Gaulet @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 591 Gaulet @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 595 Statitik @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 595 Statitik @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 596 Mygavolt @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 596 Mygavolt @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 597 Grindur @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 597 Grindur @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 598 Noacier @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 598 Noacier @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 613 Polarhume @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 613 Polarhume @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 614 Polagriffe @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 614 Polagriffe @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 615 Hexagel @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 615 Hexagel @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 616 Escargaume @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 616 Escargaume @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 617 Limaspeed @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 617 Limaspeed @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 623 Golemastoc @za [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 626 Frison @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 626 Frison @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 628-hisui Gueriaigle de Hisui @svdisk [transfer ; home:la,sv,svmask] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 628-hisui Gueriaigle de Hisui @sv [transfer ; home:la] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 631 Aflamanoir @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 631 Aflamanoir @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 632 Fermite @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 632 Fermite @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 638 Cobaltium @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 638 Cobaltium @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 639 Terrakium @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 639 Terrakium @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 640 Viridium @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 640 Viridium @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 641 Boréas @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 641 Boréas @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 641 Boréas @sv [transfer ; home:sm,usum,sw,swisle,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 641 Boréas @swisle [transfer ; home:sm,usum,sw,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 641 Boréas @sw [transfer ; home:sm,usum,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 642 Fulguris @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 642 Fulguris @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 642 Fulguris @sv [transfer ; home:sm,usum,sw,swisle,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 642 Fulguris @swisle [transfer ; home:sm,usum,sw,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 642 Fulguris @sw [transfer ; home:sm,usum,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 643 Reshiram @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 643 Reshiram @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 643 Reshiram @swisle [transfer ; home:sm,usum,sw,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 643 Reshiram @sw [transfer ; home:sm,usum,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 644 Zekrom @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 644 Zekrom @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 644 Zekrom @swisle [transfer ; home:sm,usum,sw,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 644 Zekrom @sw [transfer ; home:sm,usum,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 645 Démétéros @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 645 Démétéros @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 645 Démétéros @sv [transfer ; home:sm,usum,sw,swisle,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 645 Démétéros @swisle [transfer ; home:sm,usum,sw,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 645 Démétéros @sw [transfer ; home:sm,usum,swcrown,la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 646 Kyurem @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 646 Kyurem @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 646 Kyurem @swisle [transfer ; home:sm,usum,sw,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 646 Kyurem @sw [transfer ; home:sm,usum,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 647 Keldeo @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 647 Keldeo @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 649 Genesect @usum [transfer ; poke-bank:bw,b2w2,xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 649 Genesect @sm [transfer ; poke-bank:bw,b2w2,xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 659 Sapereau @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 659 Sapereau @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 660 Excavarenne @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 660 Excavarenne @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 664 Lépidonille @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 665 Pérégrain @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-icy-snow Prismillon Motif Blizzard @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-polar Prismillon Motif Banquise @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-tundra Prismillon Motif Glace @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-continental Prismillon Motif Continent @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-garden Prismillon Motif Verdure @za [transfer ; home:sm,usum,sv,svmask,svdisk,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-elegant Prismillon Motif Monarchie @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-modern Prismillon Motif Métropole @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-archipelago Prismillon Motif Archipel @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-high-plains Prismillon Motif Sécheresse @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-sandstorm Prismillon Motif Sable @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-river Prismillon Motif Delta @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-monsoon Prismillon Motif Cyclone @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-savanna Prismillon Motif Mangrove @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-sun Prismillon Motif Zénith @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-ocean Prismillon Motif Soleil Levant @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-jungle Prismillon Motif Jungle @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-fancy Prismillon Motif Fantaisie @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 666-poke-ball Prismillon Motif Poké Ball @za [transfer ; home:sm,usum,sv,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 672 Cabriolaine @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 672 Cabriolaine @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 673 Chevroum @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 673 Chevroum @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 677 Psystigri @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 677 Psystigri @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 678 Mistigrix @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 678 Mistigrix @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 682 Fluvetin @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 682 Fluvetin @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 683 Cocotine @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 683 Cocotine @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 684 Sucroquin @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 684 Sucroquin @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 685 Cupcanaille @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 685 Cupcanaille @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 705-hisui Colimucus de Hisui @sv [transfer ; home:la,svmask,svdisk,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 706-hisui Muplodocus de Hisui @sv [transfer ; home:la,svmask,svdisk,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 710 Pitrouille @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 710 Pitrouille @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 711 Banshitrouye @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 711 Banshitrouye @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 712 Grelaçon @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 712 Grelaçon @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 713 Séracrawl @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 713 Séracrawl @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 713-hisui Séracrawl de Hisui @sv [transfer ; home:la,zadlc] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 716 Xerneas @swisle [transfer ; home:sm,usum,sw,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 716 Xerneas @sw [transfer ; home:sm,usum,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 717 Yveltal @swisle [transfer ; home:sm,usum,sw,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 717 Yveltal @sw [transfer ; home:sm,usum,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718 Zygarde @zadlc [transfer ; home:sm,usum,sw,swisle,swcrown,za] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718 Zygarde @za [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718 Zygarde @swcrown [transfer ; home:sm,usum,sw,swisle] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718 Zygarde @swisle [transfer ; home:sm,usum,sw] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718 Zygarde @sw [transfer ; home:sm,usum] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718-10 Zygarde Forme 10 % @zadlc [transfer ; home:sm,usum,sw,swisle,swcrown,za] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 718-10 Zygarde Forme 10 % @za [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svmask,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @sv [transfer ; home:sm,usum,sw,swisle,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @swcrown [transfer ; home:sm,usum,sw,swisle,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @swisle [transfer ; home:sm,usum,sw,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @sw [transfer ; home:sm,usum,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 719 Diancie @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 720 Hoopa @svdisk [transfer ; home:sm,usum,sv,svmask,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 720 Hoopa @svmask [transfer ; home:sm,usum,sv,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 720 Hoopa @sv [transfer ; home:sm,usum,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 721 Volcanion @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svmask,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 721 Volcanion @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 721 Volcanion @sv [transfer ; home:sm,usum,sw,swisle,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 721 Volcanion @usum [transfer ; poke-bank:xy,oras,sm] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 721 Volcanion @sm [transfer ; poke-bank:xy,oras] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 723 Efflèche @sw [transfer ; home:sm,usum,swisle,swcrown,la,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 724 Archéduc @sw [transfer ; home:sm,usum,swisle,swcrown,sv,svmask,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 726 Matoufeu @sw [transfer ; home:sm,usum,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 727 Félinferno @sw [transfer ; home:sm,usum,swisle,swcrown,sv,svmask,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 729 Otarlette @sw [transfer ; home:sm,usum,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 730 Oratoria @sw [transfer ; home:sm,usum,swisle,swcrown,sv,svmask,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 740 Crabominable @za [transfer ; home:sm,usum,sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 741-pau Plumeline Style Hula @svmask [transfer ; home:sm,usum,sv,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 741-pau Plumeline Style Hula @sv [transfer ; home:sm,usum,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 741-sensu Plumeline Style Buyō @sv [transfer ; home:sm,usum,svmask,svdisk] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 768 Sarmuraï @za [transfer ; home:sm,usum,sw,swisle,swcrown,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 785 Tokorico @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 785 Tokorico @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 786 Tokopiyon @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 786 Tokopiyon @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 787 Tokotoro @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 787 Tokotoro @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 788 Tokopisco @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 788 Tokopisco @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 789 Cosmog @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 789 Cosmog @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 789 Cosmog @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 789 Cosmog @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 789 Cosmog @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 790 Cosmovum @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 790 Cosmovum @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 790 Cosmovum @sv [transfer ; home:sm,usum,sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 790 Cosmovum @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 790 Cosmovum @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 791 Solgaleo @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 791 Solgaleo @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 791 Solgaleo @swisle [transfer ; home:sm,usum,sw,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 791 Solgaleo @sw [transfer ; home:sm,usum,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 792 Lunala @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 792 Lunala @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 792 Lunala @swisle [transfer ; home:sm,usum,sw,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 792 Lunala @sw [transfer ; home:sm,usum,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 793 Zéroïd @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 793 Zéroïd @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 794 Mouscoto @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 794 Mouscoto @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 795 Cancrelove @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 795 Cancrelove @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 796 Câblifère @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 796 Câblifère @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 797 Bamboiselle @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 797 Bamboiselle @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 798 Katagami @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 798 Katagami @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 799 Engloutyran @swisle [transfer ; home:sm,usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 799 Engloutyran @sw [transfer ; home:sm,usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 800 Necrozma @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 800 Necrozma @sv [transfer ; home:sm,usum,sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 800 Necrozma @swisle [transfer ; home:sm,usum,sw,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 800 Necrozma @sw [transfer ; home:sm,usum,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 801 Magearna @svdisk [transfer ; home:sm,usum,sw,swisle,swcrown,sv,svmask,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 801 Magearna @svmask [transfer ; home:sm,usum,sw,swisle,swcrown,sv,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 801 Magearna @sv [transfer ; home:sm,usum,sw,swisle,swcrown,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 801 Magearna @swcrown [transfer ; home:sm,usum,sw,swisle,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 801 Magearna @swisle [transfer ; home:sm,usum,sw,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 801 Magearna @sw [transfer ; home:sm,usum,za,zadlc] — espèce hors du Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 801-original Magearna Couleur du Passé @usum [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- Pokédex présent / pokedata non obtenable : 801-original Magearna Couleur du Passé @sm [] — ÉCART À EXAMINER : Pokédex présent, pokedata non obtenable
+- les deux présents, mais transfert seul côté pokedata : 803 Vémini @swisle [transfer ; home:usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 803 Vémini @sw [transfer ; home:usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 804 Mandrillon @swisle [transfer ; home:usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 804 Mandrillon @sw [transfer ; home:usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 805 Ama-Ama @swisle [transfer ; home:usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 805 Ama-Ama @sw [transfer ; home:usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 806 Pierroteknik @swisle [transfer ; home:usum,sw,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 806 Pierroteknik @sw [transfer ; home:usum,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 807 Zeraora @za [transfer ; home:usum,sw,swisle,swcrown,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 808 Meltan @swcrown [transfer ; home:lgpe,sw,swisle,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 808 Meltan @swisle [transfer ; home:lgpe,sw,za,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 808 Meltan @sw [transfer ; home:lgpe,za,zadlc] — espèce hors du Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 812-gmax Gorythmic Gigamax @sw [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 815-gmax Pyrobut Gigamax @sw [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 818-gmax Lézargus Gigamax @sw [] — forme de combat ou de monture
+- les deux présents, mais transfert seul côté pokedata : 888 Zacian @svdisk [transfer ; home:sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 888 Zacian @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 888 Zacian @sv [transfer ; home:sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 889 Zamazenta @svdisk [transfer ; home:sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 889 Zamazenta @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 889 Zamazenta @sv [transfer ; home:sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 890 Éthernatos @svdisk [transfer ; home:sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 890 Éthernatos @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 890 Éthernatos @sv [transfer ; home:sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 890-eternamax Éthernatos Infinimax @sw [] — forme de combat ou de monture
+- les deux présents, mais transfert seul côté pokedata : 891 Wushours @svmask [transfer ; home:sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 891 Wushours @sv [transfer ; home:sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 892 Shifours @svmask [transfer ; home:sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 892 Shifours @sv [transfer ; home:sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 892-single-strike-gmax Shifours Style Poing Final Gigamax @swisle [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 892-rapid-strike-gmax Shifours Style Mille Poings Gigamax @swisle [] — forme de combat ou de monture
+- les deux présents, mais transfert seul côté pokedata : 894 Regieleki @svdisk [transfer ; home:sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 894 Regieleki @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 894 Regieleki @sv [transfer ; home:sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 895 Regidrago @svdisk [transfer ; home:sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 895 Regidrago @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 895 Regidrago @sv [transfer ; home:sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 896 Blizzeval @svmask [transfer ; home:sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 896 Blizzeval @sv [transfer ; home:sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 897 Spectreval @svmask [transfer ; home:sw,swisle,swcrown,sv,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 897 Spectreval @sv [transfer ; home:sw,swisle,swcrown,svdisk] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 898 Sylveroy @svdisk [transfer ; home:sw,swisle,swcrown,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 898 Sylveroy @svmask [transfer ; home:sw,swisle,swcrown,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 898 Sylveroy @sv [transfer ; home:sw,swisle,swcrown] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 899 Cerbyllin @svdisk [transfer ; home:la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 899 Cerbyllin @svmask [transfer ; home:la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 899 Cerbyllin @sv [transfer ; home:la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 901 Ursaking @svmask [transfer ; home:la,sv] — espèce dans le Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 903 Farfurex @svdisk [transfer ; home:la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 903 Farfurex @svmask [transfer ; home:la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 903 Farfurex @sv [transfer ; home:la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 905 Amovénus @svdisk [transfer ; home:la,sv,svmask] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 905 Amovénus @svmask [transfer ; home:la,sv] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 905 Amovénus @sv [transfer ; home:la] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 952 Scovilain @za [transfer ; home:sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 970 Floréclat @za [transfer ; home:sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 978 Nigirigon @za [transfer ; home:sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- les deux présents, mais transfert seul côté pokedata : 998 Glaivodo @za [transfer ; home:sv,svmask,svdisk,zadlc] — espèce hors du Pokédex régional du jeu
+- Pokédex présent / pokedata non obtenable : 999-roaming Mordudor Forme Marche @sv [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 1007-sprinting-build Koraidon Forme de Course @sv [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 1007-gliding-build Koraidon Forme de Vol @sv [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 1008-drive-mode Miraidon Mode Terrestre @sv [] — forme de combat ou de monture
+- Pokédex présent / pokedata non obtenable : 1008-glide-mode Miraidon Mode Aérien @sv [] — forme de combat ou de monture
+
+## Espèces (forme par défaut) marquées za dans le Pokédex mais absentes de dex/za.json
+
+| Espèce | Nom | zadlc | dex zadlc | statuts pokedata en za | détail |
+|---|---|---|---|---|---|
+| 254 | Jungko | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc |
+| 257 | Braségali | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc |
+| 260 | Laggron | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc |
+| 358 | Éoko | oui | oui | transfer | home:sm,usum,bdsp,la,sv,svmask,svdisk,zadlc |
+| 380 | Latias | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc |
+| 381 | Latios | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc |
+| 384 | Rayquaza | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,sv,svmask,svdisk,zadlc |
+| 398 | Étouraptor | oui | oui | transfer | home:sm,usum,bdsp,la,sv,svmask,svdisk,zadlc |
+| 485 | Heatran | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,bdsp,la,sv,svmask,svdisk,zadlc |
+| 491 | Darkrai | oui | oui | transfer | home:sm,usum,bdsp,la,sv,svmask,svdisk,zadlc |
+| 623 | Golemastoc | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,sv,svmask,svdisk,zadlc |
+| 740 | Crabominable | oui | oui | transfer | home:sm,usum,sv,svmask,svdisk,zadlc |
+| 768 | Sarmuraï | oui | oui | transfer | home:sm,usum,sw,swisle,swcrown,zadlc |
+| 801 | Magearna | oui | oui | gift |  |
+| 807 | Zeraora | oui | oui | transfer | home:usum,sw,swisle,swcrown,zadlc |
+| 952 | Scovilain | oui | oui | transfer | home:sv,svmask,svdisk,zadlc |
+| 970 | Floréclat | oui | oui | transfer | home:sv,svmask,svdisk,zadlc |
+| 978 | Nigirigon | oui | oui | transfer | home:sv,svmask,svdisk,zadlc |
+| 998 | Glaivodo | oui | oui | transfer | home:sv,svmask,svdisk,zadlc |
+
+## Analyse (lot 2b)
+
+Sens des données : le Pokédex note la présence d'une forme par jeu (`sp.f[k].av`, identique à `core.e.gb` pour les 1501 formes) ; pour une espèce, la présence comprend aussi le Pokédex régional et la liste « Hors dex » (`dex/{jeu}.x`, `hors-sv`, `hors-sw`, `sp.hx`). pokedata `obtainable` = au moins un statut `availability` autre que « unobtainable », **transfert compris**. Le booléen seul ne suffit donc pas : les statuts servent à classer.
+
+### Pokédex présent / pokedata non obtenable
+
+| Forme | Jeu | Verdict | Source |
+|---|---|---|---|
+| 801-original Magearna Couleur du Passé | sm, usum | **le Pokédex a tort** | Bulbapedia, Magearna (Pokémon) : Original Color « first appeared in Pokémon Sun, Moon, Ultra Sun, and Ultra Moon but was not made legitimately available until the release of Pokémon HOME » ; pokedata obtainable = false |
+| 413-sandy / 413-trash Cheniselle Sable / Déchet | dp, pt, xy | non tranché (comme au lot 2) : manteau changé selon le lieu du combat, règle de forme plutôt que lieu | Bulbapedia, Burmy (lot 2, sources.md) |
+
+Périmètre ou convention : 11 formes de combat ou de monture (Gigamax 812, 815, 818, 892 ×2, 890-eternamax, 999-roaming, modes 1007 ×2 et 1008 ×2), décision déjà ouverte au lot 2 ; 73 lignes de formes cosmétiques ou sans ligne `form_game` ; 716-neutral (mapping Xerneas, lot 1). 745-dusk (usum) et 670-eternal ne sont plus en écart.
+
+### pokedata obtenable / Pokédex absent (sens inverse)
+
+**Aucun écart réel.** Tout relève du périmètre :
+- extension de la même sauvegarde (forme présente dans un autre jeu du groupe sw/sv/za) : 2381 ;
+- transfert seul : 930 ;
+- forme d'une espèce hors dex ou absente du jeu (Zarbi B–?, Deoxys, Prismillon, Flabébé/Floette/Florges, Sancoki… ; le Pokédex ne suit le hors dex qu'au niveau espèce) : 516 ;
+- changement de forme en combat seulement : 25.
+
+### Espèces marquées za, hors de dex/za.json
+
+19 espèces, toutes dans le Pokédex de Méga-Dimension et marquées aussi zadlc : 254 Jungko, 257 Braségali, 260 Laggron, 358 Éoko, 380 Latias, 381 Latios, 384 Rayquaza, 398 Étouraptor, 485 Heatran, 491 Darkrai, 623 Golemastoc, 740 Crabominable, 768 Sarmuraï, 801 Magearna, 807 Zeraora, 952 Scovilain, 970 Floréclat, 978 Nigirigon, 998 Glaivodo.
+- pokedata en za : transfer (HOME) pour 18 ; 801 gift, in_regional_dex = 0.
+- Bulbapedia (Sceptile, Blaziken, Swampert, Chimecho, Latias, Zeraora, Magearna, Tatsugiri) : « Legends: Z-A Trade Version 2.0.0+ », puis « Mega Dimension Hyperspace Lumiose … » ; Magearna : « Trade (regular form) Version 2.0.0+ », « Pokémon HOME (Original Color) ». Le « Trade » de la version 2.0.0 correspond à l'arrivée de HOME / des échanges : pas d'obtention dans le jeu de base.
+- Les 113 autres espèces du Pokédex Méga-Dimension absentes du Pokédex de Lumiose ne sont pas marquées za (dont 479, 849, 931), comme les 11 formes ajoutées en v60.45. Les Mégas de ces espèces suivent zadlc seulement, sauf Méga-Jungko, Méga-Braségali, Méga-Laggron, Méga-Latias, Méga-Latios et Méga-Rayquaza, marqués za + zadlc.
+
+### Logique déjà en place pour les espèces « transfert seul »
+
+- Écarlate/Violet et Épée/Bouclier : une espèce hors du dex régional et obtenable seulement par transfert est rangée dans « Hors dex » (`hors-sv.json` 69, `hors-sw.json` 80) et **n'est pas** marquée présente (`gb`) : 0 espèce de ces listes n'est dans le `gb` du groupe. Exemple : Jungko en SwSh (hors-sw, pas de gb sw) ; en SV il est dans le Disque Indigo seulement (gb svdisk).
+- Jeux plus anciens : liste `x` du dex du jeu ou `sp.hx` (hors dex), sans marque de présence.
+- Transfert seul mais espèce inscrite au Pokédex régional (Parc des Amis, Capsule Temporelle, Banque, HOME avec entrée de dex) : marquée présente, normal (218 lignes).
+- Z-A n'a pas de liste « Hors dex » ; 3 espèces transfert seul sont au Pokédex de Lumiose (664, 665, 718) et marquées za, normal.
+- Donc les 19 espèces ci-dessus ne suivent pas la logique appliquée ailleurs ni celle de la v60.45 (« un simple transfert depuis HOME ne compte pas »).
+
+### Pour une v60.46 (proposition, à décider)
+
+1. 801-original : retirer sm et usum.
+2. Les 19 espèces : retirer za (garder zadlc), si la règle de la v60.45 s'applique ; et les 6 Mégas marqués za.
+3. Cheniselle 413-sandy / 413-trash : toujours à trancher.
+
+### À signaler à PokéData
+
+Rien de confirmé comme erreur de pokedata dans ce lot. Cheniselle (statut « form-change » ?) reste en suspens depuis le lot 2. Éventuel point de vocabulaire : Bulbapedia écrit « Trade » là où pokedata écrit « transfer (home) » pour Z-A 2.0.0.
+
