@@ -3,7 +3,7 @@
   "v": "v60.47",
   "d": "2026-12-23",
   "l": [
-   "Migration Phase B-lite (étape 1) : les référentiels (capacités, talents, objets), les CT/CS/DT et les évolutions (série principale et Pokémon GO) proviennent désormais de la base pokedata verrouillée (2026.12.23.3).",
+   "Migration Phase B-lite (étape 1) : les référentiels (capacités, talents, objets), les CT/CS/DT et les évolutions (série principale et Pokémon GO) proviennent désormais de la base pokedata verrouillée (2026.12.23.4).",
    "Corrections intégrées : noms français Change-Vitesse et Change-Éclair, 83 CT ajoutées et CS01–CS08 corrigées en CT93–CT100 dans Diamant Étincelant / Perle Scintillante, évolutions GSC (bonheur, objets tenus, Débugant), Héricendre niv. 14 en Écarlate/Violet, Barpau avec Bel’Écaille, et 15 évolutions Pokémon GO complétées (Ceribou, Sancoki, Vivaldaim, Flabébé, Floette, Poltchageist, Mordudor Forme Marche, Zygarde…).",
    "DATA_VERSION passe à d94 : retéléchargez le pack hors-ligne."
   ]
