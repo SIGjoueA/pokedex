@@ -6,3 +6,6 @@ build/.cache/
 /REVUE-*
 /PROPOSITION-*
 /screenshots/
+
+# Cache SQLite pokedata (Phase B-lite), jamais committe
+build/cache/pokedata/
