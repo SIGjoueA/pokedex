@@ -285,7 +285,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v34 GO : Zeraora, Salarsen, Tapatoès, M. Mime de Galar, Zygarde 10 %, Zacian Épée Suprême, Darumacho de Galar disponibles', ['807', '849', '931', '122-galar', '718-10', '888-crowned', '555-galar-standard', '982-three-segment'].every(goR));
   ok('v34 GO : Mordudor = Forme Marche seulement', goR('999-roaming') && !E['999'].go && sp(999).f['999'].go.r === 0);
   const ed = (a, b) => evo.find(x => x[0] === a && x[1] === b)[3];
-  ok('v34 GO évolutions : Pommes de Verpom, 999 Pièces de Mordudor sans bonbons', ed('840', '841').i === 'Pomme Acidulée' && ed('840', '842').i === 'Pomme Sucrée' && ed('840', '1011').i === 'Pomme Nectar' && ed('999', '1000').i === 'Pièces de Mordudor' && ed('999', '1000').ic === 999 && ed('999', '1000').c === undefined);
+  ok('v34 GO évolutions : Pommes de Verpom, 999 Pièces de Mordudor sans bonbons', ed('840', '841').i === 'Pomme Acidulée' && ed('840', '842').i === 'Pomme Sucrée' && ed('840', '1011').i === 'Pomme Nectar' && ((ed('999-roaming', '1000') || ed('999', '1000'))?.i === 'Pièces de Mordudor' && (ed('999-roaming', '1000') || ed('999', '1000'))?.ic === 999 && (ed('999-roaming', '1000') || ed('999', '1000'))?.c === undefined));
   ok('v34 GO évolutions : plus de code interne (Maple / Pierre d’évolution spéciale)', !evo.some(x => x[3] && /Maple|Pierre d’évolution spéciale/.test(x[3].i || '')) && !/Pièces Gimmighoul/.test(JSON.stringify(evo)));
   ok('v34 GO : bonbons absents → pas de « ? + »', /filter\(Boolean\)\.join\(' \+ '\) \|\| '\?'/.test(app));
   const zb = core.e.filter(e => e.zb);

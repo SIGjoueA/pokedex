@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.46';
+const VERSION = 'v60.47';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Magearna Couleur du Passé hors Soleil/Lune et USUL ; 19 espèces et 6 Mégas (transfert seul) hors de Légendes Z-A. Retéléchargez le pack hors-ligne (d91).';
-const DATA_VERSION = 'd93'; // bump when the schema of data/*.json changes
+const NOTES = 'Référentiels, CT et évolutions synchronisés avec pokedata (2026.12.23.3). Retéléchargez le pack hors-ligne (d94).';
+const DATA_VERSION = 'd94'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';
