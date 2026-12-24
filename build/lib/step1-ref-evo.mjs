@@ -157,43 +157,43 @@ function buildMoves(db, core) {
 }
 
 /** 2. ref.json : { ab, it, mm, eg } */
+// pokedata fait foi (contrat 2/5) : noms, descriptions FR et generations des talents, noms FR des objets.
+// Seul repli local restant : un objet de ref.it absent de pokedata.item (voir itPreserved).
 function buildRef(db) {
   const cur = readJson(join(DATA_DIR, 'ref.json'));
   const abNames = trMap(db, 'ability', 'name');
+  const abDesc = trMap(db, 'ability', 'flavor');
   const itNames = trMap(db, 'item', 'name');
 
   const ab = {};
-  const abPreserved = [];
+  const abNoDesc = [];
   for (const r of db.prepare('select id, generation_id from ability order by id').all()) {
     const id = String(r.id);
-    const name = abNames.get(id) || (cur.ab[id] && cur.ab[id][0]) || ('#' + id);
-    const desc = (cur.ab[id] && cur.ab[id][1]) || '';
-    ab[id] = [name, desc, r.generation_id || (cur.ab[id] && cur.ab[id][2]) || 1];
-  }
-  // Preserve abilities referenced in sp/*.json that are not yet in pokedata.ability (e.g. 308..314)
-  for (const [id, v] of Object.entries(cur.ab)) {
-    if (!ab[id]) { ab[id] = v; abPreserved.push(id); }
+    const name = abNames.get(id);
+    if (!name) throw new Error('ref.json : nom FR absent dans pokedata pour le talent ' + id);
+    const desc = abDesc.get(id) || '';
+    if (!desc) abNoDesc.push(id);
+    ab[id] = [name, desc, r.generation_id];
   }
 
   const it = {};
   const itPreserved = [];
-  // Preserve wild held item IDs referenced in sp/*.json not yet in pokedata.item
-  for (const [id, v] of Object.entries(cur.it)) {
-    it[id] = v;
+  const pdItIds = new Set(db.prepare('select id from item order by id').all().map((r) => String(r.id)));
+  for (const id of Object.keys(cur.it)) {
+    if (pdItIds.has(id)) {
+      const name = itNames.get(id);
+      if (!name) throw new Error('ref.json : nom FR absent dans pokedata pour l objet ' + id);
+      it[id] = name;
+    } else {
+      it[id] = cur.it[id];
+      itPreserved.push(id);
+    }
   }
-  const pdItIds = new Set();
-  for (const r of db.prepare('select id from item order by id').all()) {
-    const id = String(r.id);
-    pdItIds.add(id);
-    const name = itNames.get(id);
-    if (name && cur.it[id] !== undefined) it[id] = name;
-  }
-  for (const id of Object.keys(cur.it)) if (!pdItIds.has(id)) itPreserved.push(id);
 
   // mm (indexed by sp/*.json -> step 3) and eg (UI labels) preserved as-is
   return {
     data: { ab, it, mm: cur.mm, eg: cur.eg },
-    meta: { abCount: Object.keys(ab).length, abPreserved, itCount: Object.keys(it).length, itPreservedCount: itPreserved.length },
+    meta: { abCount: Object.keys(ab).length, abNoDesc, itCount: Object.keys(it).length, itPreserved },
   };
 }
 
@@ -499,7 +499,7 @@ export async function runStep1({ db, outDir, dryRun, log = console.log }) {
 
   log('Etape 1 (' + (dryRun ? 'dry-run -> ' + outDir : 'ecriture -> ' + outDir) + ') :');
   log('  moves.json : ' + mv.meta.count + ' capacites (sans move_game dans pokedata : ' + mv.meta.missingMoveGame.join(', ') + ')');
-  log('  ref.json   : ' + rf.meta.abCount + ' talents (preserves hors pokedata : ' + rf.meta.abPreserved.join(', ') + '), ' + rf.meta.itCount + ' objets (' + rf.meta.itPreservedCount + ' preserves hors pokedata)');
+  log('  ref.json   : ' + rf.meta.abCount + ' talents (sans description FR pokedata : ' + (rf.meta.abNoDesc.join(', ') || 'aucun') + '), ' + rf.meta.itCount + ' objets (repris tels quels car absents de pokedata.item : ' + (rf.meta.itPreserved.join(', ') || 'aucun') + ')');
   log('  tm.json    : ' + tm.meta.games + ' jeux');
   log('  evo.json   : ' + ev.meta.edgeCount + ' aretes (' + ev.meta.goEdgeCount + ' avec GO)');
   log('  core.chains: ' + ch.changed + ' ecart(s)');

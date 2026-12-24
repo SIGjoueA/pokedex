@@ -1,8 +1,8 @@
 'use strict';
 const VERSION = 'v60.47';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Référentiels, CT et évolutions synchronisés avec pokedata (2026.12.23.4). Retéléchargez le pack hors-ligne (d94).';
-const DATA_VERSION = 'd94'; // bump when the schema of data/*.json changes
+const NOTES = 'Référentiels, CT et évolutions synchronisés avec pokedata (2026.12.24.5). Retéléchargez le pack hors-ligne (d95).';
+const DATA_VERSION = 'd95'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';
