@@ -1,7 +1,7 @@
 'use strict';
 const VERSION = 'v60.48';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Base Pokémon GO synchronisée avec pokedata (2026.12.24.5) ; historique de catégorie des capacités (Trou Noir). Retéléchargez le pack hors-ligne (d96).';
+const NOTES = 'Base Pokémon GO resynchronisée avec pokedata (2026.12.25.2) ; historique de catégorie des capacités (Trou Noir). Retéléchargez le pack hors-ligne (d96).';
 const DATA_VERSION = 'd96'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
