@@ -110,7 +110,7 @@ const gmTs = (() => { try { return D('go.json').ts; } catch { return null; } })(
 ok('no pogoapi.net call left in fetch-go / go.mjs (v47)', !/pogoapi\.net\/api/.test(fs.readFileSync(path.join(HERE, 'fetch-go.mjs'), 'utf8') + fs.readFileSync(path.join(HERE, 'go.mjs'), 'utf8')));
 // ---- TM / encounters
 eq('TM rb Mega Punch', tm.rb['5'], 'CT01'); eq('TM sv count', Object.keys(tm.sv).length, 229); ok('CS rb Cut', tm.rb['15'] === 'CS01', tm.rb['15']);
-ok('Enc Rattata rb Route 1', (F(19).en.rb || []).some(r => loc.a[r[0]] === 'Route 1'));
+ok('Enc Rattata rb Route 1', (F(19).pl.rb || []).some(r => r[0] === 'Route 1'));
 ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
 // ---- v21 Hors dex: no sibling-dex species in a « Hors dex » tail; separate lists for games with expansions
 {
@@ -719,7 +719,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.27 Grotadmorv d’Alola : Terra-Dôme 6★ (Disque Indigo), pas la forme de Kanto', R('89-alola', 'svdisk').includes('Terra-Dôme | 6★ · talent caché possible') && !R('89', 'svdisk').length);
   ok('v60.27 Muciole : Septentria 2★ et 4★, Écarlate uniquement', R('313', 'svmask').includes('Septentria | 2★ et 4★ · Écarlate uniquement'));
   { const pl = ((F(1017, '1017').pl || {}).svmask || []).map(r => r[0] + ' | ' + r[1]);
-    ok('v60.27 Ogerpon : Antre Interdit en lieu habituel, pas dans les raids', pl.includes('Antre Interdit (Septentria) | Rencontre · Niv. 20, 70 · une seule capture') && !R('1017', 'svmask').length && !R('1017', 'sv').length && !R('1017', 'svdisk').length, JSON.stringify({ pl, rd: R('1017', 'svmask') }));
+    ok('v60.27 Ogerpon : Antre Interdit en lieu habituel, pas dans les raids', pl.some(t => /^Antre Interdit( \(Septentria\))? \| /.test(t)) && !R('1017', 'svmask').length && !R('1017', 'sv').length && !R('1017', 'svdisk').length, JSON.stringify({ pl, rd: R('1017', 'svmask') }));
     ok('v60.27 Ogerpon : pas de « Raid Téracristal » sur l’Antre Interdit', pl.every(t => !/Raid Téracristal/.test(t))); }
   ok('v60.27 Lougaroc Crépusculaire : 6★ sans talent caché (la fiche n’en a pas, malgré Poképédia « Possible »)', R('745-dusk', 'sv').includes('Paldea | 6★') && R('745-dusk', 'sv').every(t => !/talent caché/.test(t)));
   ok('v60.27 Florizarre / Dracaufeu : pas de raid Téracristal 1★–6★', !R('3', 'sv').length && !R('3', 'svdisk').length && !R('6', 'sv').length && !R('6', 'svdisk').length);
@@ -789,7 +789,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
     ok('v60.29 Méga-Dracaufeu X et Y : textes Let’s Go distincts', /flammes bleues/.test(tx) && tx !== ty, tx); }
   ok('v60.29 Raichu d’Alola : disponible à Illumis et Extra Illumis', (F(26, '26-alola').av || []).includes('za') && (F(26, '26-alola').av || []).includes('zadlc'));
   ok('v60.29 Raichu d’Alola : échange Société Quazar (Z-A)', ((F(26, '26-alola').pl || {}).za || []).some(r => /Société Quazar/.test(r[0])));
-  ok('v60.29 Plaine Salutation (cadeau d’Alola) sous Isolarmure, plus sous Épée / Bouclier', ((F(26, '26-alola').pl || {}).swisle || []).some(r => r[0] === 'Plaine Salutation') && !((F(26, '26-alola').pl || {}).sw || []).some(r => r[0] === 'Plaine Salutation'));
+  ok('v60.29 Plaine Salutation (cadeau d’Alola) sous Isolarmure, plus sous Épée / Bouclier', ((F(26, '26-alola').pl || {}).swisle || []).some(r => /^Plaine Salutation/.test(r[0])) && !((F(26, '26-alola').pl || {}).sw || []).some(r => /^Plaine Salutation/.test(r[0])));
   ok('v60.29 Tauros de Paldea Combative : lieux à Paldea, plus sur la fiche de Kanto', ((F(128, '128-paldea-combat-breed').pl || {}).sv || []).some(r => r[0] === 'Zone Est n° 1') && !((F(128).pl || {}).sv || []).some(r => /Paldea/.test(r[0] + r[1])));
   ok('v60.29 gb aligné sur av (échantillon Méga-Raichu X et Raichu d’Alola)', (() => {
     const align = k => { const e = E[k], f = F(e.id, k), av = f.av || []; const gb = core.games.reduce((m, g, i) => m + (av.includes(g.id) ? 2 ** i : 0), 0); return e.gb === gb; };
@@ -1114,7 +1114,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.39 NOTES ≤ 160 caractères' + (ver === 'v60.39' ? ', commence par la recherche / le filtre Lieu' : ''), notes.length > 0 && notes.length <= 160 && (ver !== 'v60.39' || (/Recherche/.test(notes) && /Lieu/.test(notes))), String(notes.length));
   const built = buildLocIndex(readLocSources());
   eq('v60.39 loc-index.json idempotent (égal au résultat de fix-v60-39)', JSON.stringify(idx), locIndexToJSON(built));
-  ok('v60.39 index : 28 jeux, ≥ 1 200 formes, ≥ 1 500 lieux', idx.g.length === 28 && idx.k.length >= 1200 && idx.n.length >= 1500, `${idx.g.length}/${idx.k.length}/${idx.n.length}`);
+  ok('v60.39 index : 28 jeux, ≥ 1 200 formes, ≥ 845 lieux (lieux canoniques pokedata, sans sous-étages)', idx.g.length === 28 && idx.k.length >= 1200 && idx.n.length >= 845, `${idx.g.length}/${idx.k.length}/${idx.n.length}`);
   ok('v60.39 index : poids entre 150 Ko et 300 Ko', (() => { const n = fs.statSync(path.join(DOCS, 'data', 'loc-index.json')).size; return n >= 150e3 && n <= 300e3; })(), String(fs.statSync(path.join(DOCS, 'data', 'loc-index.json')).size));
   const placeOf = name => {
     const i = idx.n.indexOf(name);

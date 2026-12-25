@@ -1,11 +1,11 @@
 {
-  "data_version": "2026.12.25.5",
+  "data_version": "2026.12.25.9",
   "schema_version": "1.12.0",
   "api_version": "v1",
-  "release": "https://github.com/SIGjoueA/pokedata/releases/tag/data-2026.12.25.5",
-  "url": "https://github.com/SIGjoueA/pokedata/releases/download/data-2026.12.25.5/pokedata-2026.12.25.5.sqlite.gz",
-  "sha256_gz": "77940d0091e51aaf4fa159e02088e9e6b6cb602d6d2c3688d79e88964b1e3bad",
-  "sha256_sqlite": "24bf39eed20cab9cf76db6f103c6cabdabb6ca2c8d6a38d578e889e1d0131e35",
-  "generated_at": "2026-12-25T10:07:55Z",
+  "release": "https://github.com/SIGjoueA/pokedata/releases/tag/data-2026.12.25.9",
+  "url": "https://github.com/SIGjoueA/pokedata/releases/download/data-2026.12.25.9/pokedata-2026.12.25.9.sqlite.gz",
+  "sha256_gz": "c4ab5528f2fc500f418ccd4185eb9c1c0019fcaa81828ccacd08e0baf1c92cbb",
+  "sha256_sqlite": "e106e2a6682bf17f3900339ced88a921489afb97f0d227c535a170c241452e29",
+  "generated_at": "2026-12-25T17:13:38Z",
   "note": "Version figee. Monter explicitement (data_version + sha256) pour recuperer une nouvelle publication pokedata."
 }

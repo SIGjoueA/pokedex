@@ -42,6 +42,12 @@ const METHOD_FR = {
   'gift-egg': 'Œuf donné',
   'npc-trade': 'Échange PNJ',
   static: 'Rencontre fixe',
+  roaming: 'Pokémon fuyard',
+};
+
+// Sous-lieux portes par extra.sub_location (libelle FR, pas de slug brut)
+const SUB_LOCATION_FR = {
+  'league-club-room': 'Club de la Ligue',
 };
 
 // Libelles generiques des 14 conditions de rencontre
@@ -123,6 +129,7 @@ export async function runStep4({ db, outDir, dryRun }) {
   }
 
   const missingFrLocs = new Set();
+  const unknownSubLocs = new Set();
   function placeNameFor(locId, gameId) {
     const fr = locFrByGame.get(locId + '|' + gameId) ?? locFrDefault.get(locId) ?? locFrAny.get(locId);
     if (fr) return normPlace(fr);
@@ -165,15 +172,22 @@ export async function runStep4({ db, outDir, dryRun }) {
     const conds = condsByEnc.get(r.id) || [];
     let shinyAlways = false;
     let eventItem = false;
+    let subLoc = null;
     if (r.extra) {
       const ex = JSON.parse(r.extra);
       if (ex.shiny === 'always') shinyAlways = true;
       if (ex.access === 'event-item') eventItem = true;
+      if (ex.sub_location) {
+        const sub = SUB_LOCATION_FR[ex.sub_location];
+        if (sub) subLoc = sub;
+        else unknownSubLocs.add(ex.sub_location);
+      }
     }
+    const placeLabel = subLoc ? subLoc + ' (' + place + ')' : place;
 
     // Regroupement par lieu + methode + attributs + conditions (fusionne les versions et plages de niveaux)
     const condKey = conds.join(',');
-    const gKey = [place, r.method_id, r.is_alpha, shinyAlways ? 1 : 0, r.shiny_locked, eventItem ? 1 : 0, condKey].join('|');
+    const gKey = [placeLabel, r.method_id, r.is_alpha, shinyAlways ? 1 : 0, r.shiny_locked, eventItem ? 1 : 0, condKey].join('|');
 
     if (!agg.has(k)) agg.set(k, new Map());
     const byGame = agg.get(k);
@@ -182,7 +196,7 @@ export async function runStep4({ db, outDir, dryRun }) {
     let entry = byGroup.get(gKey);
     if (!entry) {
       entry = {
-        place,
+        place: placeLabel,
         method: r.method_id,
         alpha: !!r.is_alpha,
         shinyAlways,
@@ -315,6 +329,9 @@ export async function runStep4({ db, outDir, dryRun }) {
   const idxChanged = dryRun ? (writeFileSync(idxPath, idxJson, 'utf8'), true) : writeIfChanged(idxPath, idxJson);
 
   console.log('Etape 4 : ' + syncedGames.size + ' jeux synchronises depuis pokedata (' + rawRows + ' lignes brutes), ' + changedSp + ' fiches sp/*.json modifiees, loc-index.json ' + (idxChanged ? 'mis a jour' : 'inchange') + ' (' + builtIdx.n.length + ' lieux).');
+  if (unknownSubLocs.size) {
+    console.log('  Sous-lieux sans libelle FR (' + unknownSubLocs.size + ') : ' + [...unknownSubLocs].sort().join(', '));
+  }
   if (missingFrLocs.size) {
     console.log('  Lieux sans nom FR dans pokedata (' + missingFrLocs.size + ') : ' + [...missingFrLocs].sort().join(', '));
   }

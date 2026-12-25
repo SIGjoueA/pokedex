@@ -1,5 +1,15 @@
 [
   {
+    "v": "v60.50",
+    "d": "2026-12-25",
+    "l": [
+      "Migration Phase B-lite (étape 4) : les lieux et rencontres sont synchronisés avec la base pokedata verrouillée (2026.12.25.9), avec les noms français officiels des lieux.",
+      "Les rencontres spéciales ajoutées par pokedata sont affichées : Pokémon fuyards, œufs donnés, échanges PNJ, cadeaux de Rouge / Bleu, Jaune et Légendes Z-A, et échanges du Club de la Ligue (Institut Myrtille).",
+      "Les jeux absents de pokedata (Rouge Feu / Vert Feuille Switch) sont conservés tels quels. Les capacités, les Pokédex régionaux et le contenu rotatif de Pokémon GO sont inchangés.",
+      "DATA_VERSION passe à d98 : retéléchargez le pack hors-ligne."
+    ]
+  },
+  {
     "v": "v60.49",
     "d": "2026-12-25",
     "l": [
