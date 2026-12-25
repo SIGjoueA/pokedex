@@ -3,10 +3,10 @@
     "v": "v60.49",
     "d": "2026-12-25",
     "l": [
-      "Migration Phase B-lite (étape 3) : les capacités par jeu (niveau, CT/CS, Œuf et tuteur) sont synchronisées avec la base pokedata verrouillée (2026.12.25.2). Les capacités de Légendes Z-A ne sont pas encore concernées.",
+      "Migration Phase B-lite (étape 3) : les capacités par jeu (niveau, CT/CS, Œuf et tuteur) sont synchronisées avec la base pokedata verrouillée (2026.12.25.5). Les capacités de Légendes Z-A ne sont pas encore concernées.",
       "Capacités Œuf : les formes évoluées reçoivent les capacités Œuf de leur ancêtre le plus proche lorsqu’elles n’en ont pas en propre.",
       "Légendes Arceus : les capacités tuteur sont ajoutées (2 941 entrées sur 217 formes), et les listes de Porygon2, Giratina et Paragruel femelle sont ajoutées.",
-      "Tuteurs spéciaux conservés, absents de pokedata : Lame Ointe de Keldeo et Chant Antique de Meloetta (Noir / Blanc et Noirs 2 / Blancs 2), Électacle de Pikachu (Soleil / Lune et Ultra-Soleil / Ultra-Lune).",
+      "Tuteurs spéciaux repris directement de pokedata : Lame Ointe de Keldeo et Chant Antique de Meloetta (Noir / Blanc et Noirs 2 / Blancs 2), Électacle de Pikachu (Soleil / Lune et Ultra-Soleil / Ultra-Lune).",
       "Les lieux, les Pokédex régionaux et le contenu rotatif de Pokémon GO sont inchangés.",
       "DATA_VERSION passe à d97 : retéléchargez le pack hors-ligne."
     ]

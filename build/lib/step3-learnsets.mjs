@@ -16,14 +16,6 @@ const KEEP = new Set(['351-sunny|rs', '351-sunny|e', '351-rainy|rs', '351-rainy|
 // Megas et formes de combat sans Oeuf dans pokedata : heritent de leur forme de base.
 const BASE_FORM_EGG = new Set(['115-mega', '127-mega', '142-mega', '214-mega', '302-mega', '303-mega', '359-mega', '531-mega', '778-busted', '845-gulping', '845-gorging',
   '351-sunny', '351-rainy', '351-snowy']);
-// Tuteurs speciaux absents de pokedata (enseignes par un PNJ dedie, confirmes sur Bulbapedia) : conserves.
-// Lame Ointe (Keldeo, Noir/Blanc et Noir 2/Blanc 2), Chant Antique (Meloetta, idem), Electacle (Pikachu, Soleil/Lune et Ultra-Soleil/Ultra-Lune).
-const SPECIAL_TUTOR = {
-  '647|bw': [548], '647|b2w2': [548], '647-resolute|b2w2': [548],
-  '648|bw': [547], '648|b2w2': [547],
-  ...Object.fromEntries(['25', '25-original-cap', '25-hoenn-cap', '25-sinnoh-cap', '25-unova-cap', '25-kalos-cap', '25-alola-cap'].flatMap((f) => [[f + '|sm', [344]], [f + '|usum', [344]]])),
-  '25-partner-cap|usum': [344],
-};
 // Learnsets LA presents dans pokedata mais absents du Pokedex.
 const ADD_LA = new Set(['233', '487', '902-female']);
 
@@ -221,7 +213,6 @@ export async function runStep3({ db, lock, outDir, dryRun, log = console.log }) 
         }
         // Tuteur
         let tut = [...new Set(rowsOf(pid, bg, 'tutor').map((r) => r.move_id))].sort(numSort);
-        for (const m of SPECIAL_TUTOR[k + '|' + g] || []) if (!tut.includes(m)) tut = [...tut, m].sort(numSort);
         if (g === 'la' && tut.length) {
           const oldT = new Set((old && old.t) || []);
           const added = tut.filter((m) => !oldT.has(m)).length;
