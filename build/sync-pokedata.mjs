@@ -8,6 +8,7 @@ import { rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { openPokedata, resolveCoreKeys, diffDataDirs, formatDiff, DATA_DIR, CACHE_DIR, KEY_OVERRIDES } from './lib/pokedata.mjs';
 import { runStep1 } from './lib/step1-ref-evo.mjs';
+import { runStep2 } from './lib/step2-go.mjs';
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
@@ -17,6 +18,7 @@ const step = (args.find((a) => a.startsWith('--step=')) || '').split('=')[1];
 // 4 lieux, 5 pokedex/hors dex, 6 metadonnees). Signature : async ({ db, lock, outDir, dryRun }) => fichiers ecrits.
 const STEPS = {
   '1': runStep1,
+  '2': runStep2,
 };
 
 async function check() {

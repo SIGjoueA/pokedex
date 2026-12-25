@@ -1,4 +1,16 @@
 [
+  {
+    "v": "v60.48",
+    "d": "2026-12-25",
+    "l": [
+      "Migration Phase B-lite (étape 2) : la base Pokémon GO (sorties, chromatiques, statistiques, types, attaques et obscurs) est synchronisée avec la base pokedata verrouillée (2026.12.24.5).",
+      "Nouvelles fiches Pokémon GO : Zarbi ! et Zarbi ?, Théffroi Forme Authentique, Polthégeist Forme Authentique et Farfuret de Hisui femelle. Méga-Mélodelfe est désormais indiqué comme disponible dans Pokémon GO.",
+      "26 attaques Pokémon GO ajoutées (dont Génusection, Feu Sacré+ et les variantes de Coup Varia-Type), utilisées par les fiches synchronisées.",
+      "Trou Noir : la catégorie (Physique / Spéciale / Statut) suit désormais l’historique par jeu ; elle redevient Statut dans les jeux antérieurs à Légendes Z-A et reste Spéciale dans Légendes Z-A.",
+      "Le contenu rotatif (boss de raids, planning, classements, œufs, costumes) est inchangé.",
+      "DATA_VERSION passe à d96 : retéléchargez le pack hors-ligne."
+    ]
+  },
  {
   "v": "v60.47",
   "d": "2026-12-24",

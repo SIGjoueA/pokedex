@@ -147,6 +147,7 @@ function buildMoves(db, core) {
       if (prev.power !== now.power) diff.p = prev.power;
       if (prev.accuracy !== now.accuracy) diff.a = prev.accuracy;
       if (prev.pp !== now.pp) diff.pp = prev.pp;
+      if (prev.damage_class !== now.damage_class) diff.c = CLS_MAP[prev.damage_class];
       if (Object.keys(diff).length) past.push([now.vo, diff]);
     }
     const entry = [name, last.type_id, CLS_MAP[last.damage_class] || 'n', last.power, last.accuracy, last.pp];

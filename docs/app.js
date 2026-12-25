@@ -2271,7 +2271,7 @@ addEventListener('hashchange', closePop);
 function moveInfo(id, gm, moves) {
   const m = moves[id]; if (!m) return null;
   let [name, type, cls, power, acc, pp, past] = m;
-  if (past) for (const [vo, o] of [...past].sort((a, b) => b[0] - a[0])) if (vo > gm.vo) { if (o.t) type = o.t; if (o.p !== undefined) power = o.p; if (o.a !== undefined) acc = o.a; if (o.pp !== undefined) pp = o.pp; }
+  if (past) for (const [vo, o] of [...past].sort((a, b) => b[0] - a[0])) if (vo > gm.vo) { if (o.t) type = o.t; if (o.p !== undefined) power = o.p; if (o.a !== undefined) acc = o.a; if (o.pp !== undefined) pp = o.pp; if (o.c) cls = o.c; }
   if (gm.g <= 3 && cls !== 'n') cls = PHYS_TYPES.has(type) ? 'p' : 's';
   return { name, type, cls, power, acc, pp };
 }
