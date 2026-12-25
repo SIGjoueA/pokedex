@@ -9,6 +9,7 @@ import { join } from 'node:path';
 import { openPokedata, resolveCoreKeys, diffDataDirs, formatDiff, DATA_DIR, CACHE_DIR, KEY_OVERRIDES } from './lib/pokedata.mjs';
 import { runStep1 } from './lib/step1-ref-evo.mjs';
 import { runStep2 } from './lib/step2-go.mjs';
+import { runStep3 } from './lib/step3-learnsets.mjs';
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
@@ -19,6 +20,7 @@ const step = (args.find((a) => a.startsWith('--step=')) || '').split('=')[1];
 const STEPS = {
   '1': runStep1,
   '2': runStep2,
+  '3': runStep3,
 };
 
 async function check() {
