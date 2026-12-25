@@ -10,6 +10,7 @@ import { openPokedata, resolveCoreKeys, diffDataDirs, formatDiff, DATA_DIR, CACH
 import { runStep1 } from './lib/step1-ref-evo.mjs';
 import { runStep2 } from './lib/step2-go.mjs';
 import { runStep3 } from './lib/step3-learnsets.mjs';
+import { runStep4 } from './lib/step4-encounters.mjs';
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
@@ -21,6 +22,7 @@ const STEPS = {
   '1': runStep1,
   '2': runStep2,
   '3': runStep3,
+  '4': runStep4,
 };
 
 async function check() {
