@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.50';
+const VERSION = 'v60.51';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Lieux et rencontres depuis pokedata 2026.12.25.9 (noms FR officiels), fuyards, œufs donnés et échanges PNJ. Retéléchargez le pack hors-ligne (d98).';
-const DATA_VERSION = 'd98'; // bump when the schema of data/*.json changes
+const NOTES = 'GO hebdo : œufs Destinations de rêve, Dynamax (Sablaireau d’Alola, Ramoloss, Vorastérie, Raichu d’Alola) et PvP au 28/12 (d99).';
+const DATA_VERSION = 'd99'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';
