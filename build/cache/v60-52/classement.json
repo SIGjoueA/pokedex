@@ -1,0 +1,1952 @@
+{
+  "date": "2026-12-29",
+  "attacker": "478-mega",
+  "stats": {
+    "a": 289,
+    "d": 194,
+    "s": 172,
+    "m50": 4243,
+    "m51": 4294,
+    "t": [
+      "ice",
+      "ghost"
+    ],
+    "bd": 3,
+    "fm": [
+      "POWDER_SNOW_FAST",
+      "HEX_FAST"
+    ],
+    "cm": [
+      "AVALANCHE",
+      "CRUNCH",
+      "SHADOW_BALL",
+      "TRIPLE_AXEL",
+      "WEATHER_BALL_PLUS"
+    ],
+    "th": [
+      50000,
+      50
+    ],
+    "r": 0,
+    "rf": "2027-01-09",
+    "sh": [
+      "mega"
+    ],
+    "shf": "2027-01-09"
+  },
+  "bestMoveset": {
+    "f": "POWDER_SNOW_FAST",
+    "c": "WEATHER_BALL_PLUS",
+    "fr": "Poudreuse + Ball’Météo+"
+  },
+  "useful": 34,
+  "bosses": 170,
+  "counters": {
+    "n": [
+      {
+        "i": 1729,
+        "k": "889-crowned",
+        "sh": 0,
+        "kind": "n",
+        "score": 420.65,
+        "f": "METAL_CLAW_FAST",
+        "c": "BEHEMOTH_BASH",
+        "pct": 100
+      },
+      {
+        "i": 1727,
+        "k": "888-crowned",
+        "sh": 0,
+        "kind": "n",
+        "score": 382.222,
+        "f": "METAL_CLAW_FAST",
+        "c": "BEHEMOTH_BLADE",
+        "pct": 90.9
+      },
+      {
+        "i": 1597,
+        "k": "800-dusk",
+        "sh": 0,
+        "kind": "n",
+        "score": 332.857,
+        "f": "METAL_CLAW_FAST",
+        "c": "SUNSTEEL_STRIKE",
+        "pct": 79.1
+      },
+      {
+        "i": 415,
+        "k": "257-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 316.099,
+        "f": "FIRE_SPIN_FAST",
+        "c": "BLAST_BURN",
+        "pct": 75.1
+      },
+      {
+        "i": 394,
+        "k": "248-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 308.544,
+        "f": "SMACK_DOWN_FAST",
+        "c": "BRUTAL_SWING",
+        "pct": 73.3
+      },
+      {
+        "i": 1271,
+        "k": "655-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 305.425,
+        "f": "FIRE_SPIN_FAST",
+        "c": "BLAST_BURN",
+        "pct": 72.6
+      },
+      {
+        "i": 665,
+        "k": "376-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 292.233,
+        "f": "BULLET_PUNCH_FAST",
+        "c": "METEOR_MASH",
+        "pct": 69.5
+      },
+      {
+        "i": 812,
+        "k": "448-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 278.41,
+        "f": "BULLET_PUNCH_FAST",
+        "c": "METEOR_MASH",
+        "pct": 66.2
+      },
+      {
+        "i": 1155,
+        "k": "6-mega-y",
+        "sh": 0,
+        "kind": "m",
+        "score": 276.623,
+        "f": "FIRE_SPIN_FAST",
+        "c": "BLAST_BURN",
+        "pct": 65.8
+      },
+      {
+        "i": 168,
+        "k": "150-mega-y",
+        "sh": 0,
+        "kind": "m",
+        "score": 272.058,
+        "f": "PSYCHO_CUT_FAST",
+        "c": "SHADOW_BALL",
+        "pct": 64.7
+      }
+    ],
+    "s": [
+      {
+        "i": 1729,
+        "k": "889-crowned",
+        "sh": 0,
+        "kind": "n",
+        "score": 420.65,
+        "f": "METAL_CLAW_FAST",
+        "c": "BEHEMOTH_BASH",
+        "pct": 100
+      },
+      {
+        "i": 1727,
+        "k": "888-crowned",
+        "sh": 0,
+        "kind": "n",
+        "score": 382.222,
+        "f": "METAL_CLAW_FAST",
+        "c": "BEHEMOTH_BLADE",
+        "pct": 90.9
+      },
+      {
+        "i": 1597,
+        "k": "800-dusk",
+        "sh": 0,
+        "kind": "n",
+        "score": 332.857,
+        "f": "METAL_CLAW_FAST",
+        "c": "SUNSTEEL_STRIKE",
+        "pct": 79.1
+      },
+      {
+        "i": 415,
+        "k": "257-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 316.099,
+        "f": "FIRE_SPIN_FAST",
+        "c": "BLAST_BURN",
+        "pct": 75.1
+      },
+      {
+        "i": 394,
+        "k": "248-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 308.544,
+        "f": "SMACK_DOWN_FAST",
+        "c": "BRUTAL_SWING",
+        "pct": 73.3
+      },
+      {
+        "i": 1271,
+        "k": "655-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 305.425,
+        "f": "FIRE_SPIN_FAST",
+        "c": "BLAST_BURN",
+        "pct": 72.6
+      },
+      {
+        "i": 665,
+        "k": "376-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 292.233,
+        "f": "BULLET_PUNCH_FAST",
+        "c": "METEOR_MASH",
+        "pct": 69.5
+      },
+      {
+        "i": 890,
+        "k": "485",
+        "sh": 1,
+        "kind": "s",
+        "score": 292.228,
+        "f": "FIRE_SPIN_FAST",
+        "c": "MAGMA_STORM",
+        "pct": 69.5
+      },
+      {
+        "i": 812,
+        "k": "448-mega",
+        "sh": 0,
+        "kind": "m",
+        "score": 278.41,
+        "f": "BULLET_PUNCH_FAST",
+        "c": "METEOR_MASH",
+        "pct": 66.2
+      },
+      {
+        "i": 1236,
+        "k": "643",
+        "sh": 1,
+        "kind": "s",
+        "score": 278.007,
+        "f": "FIRE_FANG_FAST",
+        "c": "FUSION_FLARE",
+        "pct": 66.1
+      }
+    ]
+  },
+  "perBoss": [
+    {
+      "k": "115-mega",
+      "n": "Méga-Kangourex",
+      "tier": "Méga",
+      "score": 111.826,
+      "pct": 29.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "121-mega",
+      "n": "Méga-Staross",
+      "tier": "Méga",
+      "score": 178.138,
+      "pct": 65.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "127-mega",
+      "n": "Méga-Scarabrute",
+      "tier": "Méga",
+      "score": 223.659,
+      "pct": 55.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "130-mega",
+      "n": "Méga-Léviator",
+      "tier": "Méga",
+      "score": 48.182,
+      "pct": 17.3,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "142-mega",
+      "n": "Méga-Ptéra",
+      "tier": "Méga",
+      "score": 170.676,
+      "pct": 43.8,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "144",
+      "n": "Artikodin",
+      "tier": "5★",
+      "score": 115.351,
+      "pct": 28.8,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "145",
+      "n": "Électhor",
+      "tier": "5★",
+      "score": 211.943,
+      "pct": 60,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": false
+    },
+    {
+      "k": "146",
+      "n": "Sulfura",
+      "tier": "5★",
+      "score": 109.429,
+      "pct": 20,
+      "f": "POWDER_SNOW_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "149-mega",
+      "n": "Méga-Dracolosse",
+      "tier": "Méga",
+      "score": 257.908,
+      "pct": 75.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "15-mega",
+      "n": "Méga-Dardargnan",
+      "tier": "Méga",
+      "score": 177.299,
+      "pct": 28.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "150",
+      "n": "Mewtwo",
+      "tier": "5★",
+      "score": 222.605,
+      "pct": 61.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "150-mega-x",
+      "n": "Méga-Mewtwo X",
+      "tier": "Méga légendaire",
+      "score": 168.703,
+      "pct": 52.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "150-mega-y",
+      "n": "Méga-Mewtwo Y",
+      "tier": "Méga légendaire",
+      "score": 154.644,
+      "pct": 59,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "18-mega",
+      "n": "Méga-Roucarnage",
+      "tier": "Méga",
+      "score": 228.007,
+      "pct": 68.4,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "181-mega",
+      "n": "Méga-Pharamp",
+      "tier": "Méga",
+      "score": 187.145,
+      "pct": 44.1,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "208-mega",
+      "n": "Méga-Steelix",
+      "tier": "Méga",
+      "score": 67.286,
+      "pct": 29.7,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "212-mega",
+      "n": "Méga-Cizayox",
+      "tier": "Méga",
+      "score": 86.243,
+      "pct": 17,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "214-mega",
+      "n": "Méga-Scarhino",
+      "tier": "Méga",
+      "score": 104.388,
+      "pct": 15.2,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "227-mega",
+      "n": "Méga-Airmure",
+      "tier": "Méga",
+      "score": 89.286,
+      "pct": 36.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "229-mega",
+      "n": "Méga-Démolosse",
+      "tier": "Méga",
+      "score": 53.471,
+      "pct": 15,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "243",
+      "n": "Raikou",
+      "tier": "5★",
+      "score": 117.387,
+      "pct": 29.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "244",
+      "n": "Entei",
+      "tier": "5★",
+      "score": 117.138,
+      "pct": 26.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "245",
+      "n": "Suicune",
+      "tier": "5★",
+      "score": 108.137,
+      "pct": 39.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "248-mega",
+      "n": "Méga-Tyranocif",
+      "tier": "Méga",
+      "score": 63.872,
+      "pct": 14.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "249",
+      "n": "Lugia",
+      "tier": "5★",
+      "score": 135.159,
+      "pct": 69,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "250",
+      "n": "Ho-Oh",
+      "tier": "5★",
+      "score": 83.055,
+      "pct": 24.1,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "254-mega",
+      "n": "Méga-Jungko",
+      "tier": "Méga",
+      "score": 377.249,
+      "pct": 65.3,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": true
+    },
+    {
+      "k": "257-mega",
+      "n": "Méga-Braségali",
+      "tier": "Méga",
+      "score": 111.822,
+      "pct": 22.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "26-mega-x",
+      "n": "Méga-Raichu X",
+      "tier": "Méga",
+      "score": 116.286,
+      "pct": 32.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "26-mega-y",
+      "n": "Méga-Raichu Y",
+      "tier": "Méga",
+      "score": 147.811,
+      "pct": 32.3,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "260-mega",
+      "n": "Méga-Laggron",
+      "tier": "Méga",
+      "score": 113.582,
+      "pct": 23.3,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "282-mega",
+      "n": "Méga-Gardevoir",
+      "tier": "Méga",
+      "score": 153.32,
+      "pct": 50.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "3-mega",
+      "n": "Méga-Florizarre",
+      "tier": "Méga",
+      "score": 161.122,
+      "pct": 42.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "302-mega",
+      "n": "Méga-Ténéfix",
+      "tier": "Méga",
+      "score": 116.5,
+      "pct": 42.8,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "303-mega",
+      "n": "Méga-Mysdibule",
+      "tier": "Méga",
+      "score": 131.459,
+      "pct": 34.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "306-mega",
+      "n": "Méga-Galeking",
+      "tier": "Méga",
+      "score": 60.263,
+      "pct": 27,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "308-mega",
+      "n": "Méga-Charmina",
+      "tier": "Méga",
+      "score": 292.654,
+      "pct": 55.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "310-mega",
+      "n": "Méga-Élecsprint",
+      "tier": "Méga",
+      "score": 124.773,
+      "pct": 28.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "319-mega",
+      "n": "Méga-Sharpedo",
+      "tier": "Méga",
+      "score": 94.353,
+      "pct": 17.2,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "323-mega",
+      "n": "Méga-Camérupt",
+      "tier": "Méga",
+      "score": 110.473,
+      "pct": 17.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "334-mega",
+      "n": "Méga-Altaria",
+      "tier": "Méga",
+      "score": 179.082,
+      "pct": 44.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "354-mega",
+      "n": "Méga-Branette",
+      "tier": "Méga",
+      "score": 227.187,
+      "pct": 64.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "359-mega",
+      "n": "Méga-Absol",
+      "tier": "Méga",
+      "score": 158.183,
+      "pct": 27.1,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "362-mega",
+      "n": "Méga-Oniglali",
+      "tier": "Méga",
+      "score": 136.667,
+      "pct": 26.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "373-mega",
+      "n": "Méga-Drattak",
+      "tier": "Méga",
+      "score": 227.327,
+      "pct": 61.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "376-mega",
+      "n": "Méga-Métalosse",
+      "tier": "Méga",
+      "score": 114.184,
+      "pct": 58.8,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "377",
+      "n": "Regirock",
+      "tier": "5★",
+      "score": 82.6,
+      "pct": 30.7,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "378",
+      "n": "Regice",
+      "tier": "5★",
+      "score": 89.575,
+      "pct": 35.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "379",
+      "n": "Registeel",
+      "tier": "5★",
+      "score": 101.583,
+      "pct": 32,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "380",
+      "n": "Latias",
+      "tier": "5★",
+      "score": 164.596,
+      "pct": 55.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "380-mega",
+      "n": "Méga-Latias",
+      "tier": "Méga légendaire",
+      "score": 125.291,
+      "pct": 57.6,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "381",
+      "n": "Latios",
+      "tier": "5★",
+      "score": 190.507,
+      "pct": 55.2,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "381-mega",
+      "n": "Méga-Latios",
+      "tier": "Méga légendaire",
+      "score": 151.44,
+      "pct": 54.7,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "382",
+      "n": "Kyogre",
+      "tier": "5★",
+      "score": 100.495,
+      "pct": 41,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "382-primal",
+      "n": "Primo-Kyogre",
+      "tier": "Primo",
+      "score": 73.581,
+      "pct": 39.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "383",
+      "n": "Groudon",
+      "tier": "5★",
+      "score": 146.024,
+      "pct": 55.3,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "383-primal",
+      "n": "Primo-Groudon",
+      "tier": "Primo",
+      "score": 72.035,
+      "pct": 21.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "384",
+      "n": "Rayquaza",
+      "tier": "5★",
+      "score": 421.76,
+      "pct": 72.8,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "384-mega",
+      "n": "Méga-Rayquaza",
+      "tier": "Méga légendaire",
+      "score": 264.076,
+      "pct": 69.1,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "386",
+      "n": "Deoxys",
+      "tier": "5★",
+      "score": 361.965,
+      "pct": 64.6,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "386-attack",
+      "n": "Deoxys Forme Attaque",
+      "tier": "5★",
+      "score": 707.101,
+      "pct": 49.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "386-defense",
+      "n": "Deoxys Forme Défense",
+      "tier": "5★",
+      "score": 125.696,
+      "pct": 60.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "386-speed",
+      "n": "Deoxys Forme Vitesse",
+      "tier": "5★",
+      "score": 222.365,
+      "pct": 67,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "398-mega",
+      "n": "Méga-Étouraptor",
+      "tier": "Méga",
+      "score": 188.962,
+      "pct": 45.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": false
+    },
+    {
+      "k": "428-mega",
+      "n": "Méga-Lockpin",
+      "tier": "Méga",
+      "score": 113.722,
+      "pct": 28.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "445-mega",
+      "n": "Méga-Carchacrok",
+      "tier": "Méga",
+      "score": 281.589,
+      "pct": 70.6,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "448-mega",
+      "n": "Méga-Lucario",
+      "tier": "Méga",
+      "score": 118.767,
+      "pct": 28.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "460-mega",
+      "n": "Méga-Blizzaroi",
+      "tier": "Méga",
+      "score": 136.111,
+      "pct": 20,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "475-mega",
+      "n": "Méga-Gallame",
+      "tier": "Méga",
+      "score": 168.856,
+      "pct": 47.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "480",
+      "n": "Créhelf",
+      "tier": "5★",
+      "score": 183.229,
+      "pct": 64.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "481",
+      "n": "Créfollet",
+      "tier": "5★",
+      "score": 226.542,
+      "pct": 64,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "482",
+      "n": "Créfadet",
+      "tier": "5★",
+      "score": 290.772,
+      "pct": 59.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "483",
+      "n": "Dialga",
+      "tier": "5★",
+      "score": 102.057,
+      "pct": 30,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "483-origin",
+      "n": "Dialga Originel",
+      "tier": "5★",
+      "score": 97.416,
+      "pct": 30.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "484",
+      "n": "Palkia",
+      "tier": "5★",
+      "score": 91.054,
+      "pct": 27.5,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "484-origin",
+      "n": "Palkia Originel",
+      "tier": "5★",
+      "score": 91.028,
+      "pct": 29.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "485",
+      "n": "Heatran",
+      "tier": "5★",
+      "score": 96.972,
+      "pct": 16.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "486",
+      "n": "Regigigas",
+      "tier": "5★",
+      "score": 116.271,
+      "pct": 36.1,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "487",
+      "n": "Giratina",
+      "tier": "5★",
+      "score": 193.707,
+      "pct": 52.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "487-origin",
+      "n": "Giratina Originel",
+      "tier": "5★",
+      "score": 208.52,
+      "pct": 54.4,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "488",
+      "n": "Cresselia",
+      "tier": "5★",
+      "score": 191.135,
+      "pct": 65.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "491",
+      "n": "Darkrai",
+      "tier": "5★",
+      "score": 98.58,
+      "pct": 28.2,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "531-mega",
+      "n": "Méga-Nanméouïe",
+      "tier": "Méga",
+      "score": 127.444,
+      "pct": 32.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "6-mega-x",
+      "n": "Méga-Dracaufeu X",
+      "tier": "Méga",
+      "score": 96.856,
+      "pct": 26.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "6-mega-y",
+      "n": "Méga-Dracaufeu Y",
+      "tier": "Méga",
+      "score": 93.853,
+      "pct": 21.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "638",
+      "n": "Cobaltium",
+      "tier": "5★",
+      "score": 106.846,
+      "pct": 27.6,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "639",
+      "n": "Terrakium",
+      "tier": "5★",
+      "score": 120.76,
+      "pct": 26.5,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "640",
+      "n": "Viridium",
+      "tier": "5★",
+      "score": 202.354,
+      "pct": 26.3,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "641",
+      "n": "Boréas",
+      "tier": "5★",
+      "score": 255.143,
+      "pct": 68.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "641-therian",
+      "n": "Boréas Forme Totémique",
+      "tier": "5★",
+      "score": 210.708,
+      "pct": 66.6,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "642",
+      "n": "Fulguris",
+      "tier": "5★",
+      "score": 268.79,
+      "pct": 65,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "642-therian",
+      "n": "Fulguris Forme Totémique",
+      "tier": "5★",
+      "score": 250.661,
+      "pct": 65.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "643",
+      "n": "Reshiram",
+      "tier": "5★",
+      "score": 91.021,
+      "pct": 26.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "644",
+      "n": "Zekrom",
+      "tier": "5★",
+      "score": 169.513,
+      "pct": 48.3,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": false
+    },
+    {
+      "k": "645",
+      "n": "Démétéros",
+      "tier": "5★",
+      "score": 389.165,
+      "pct": 72.2,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "645-therian",
+      "n": "Démétéros Forme Totémique",
+      "tier": "5★",
+      "score": 393.457,
+      "pct": 69.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "646",
+      "n": "Kyurem",
+      "tier": "5★",
+      "score": 133.324,
+      "pct": 22.8,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "646-white",
+      "n": "Kyurem Blanc",
+      "tier": "5★",
+      "score": 120.677,
+      "pct": 28.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "646-black",
+      "n": "Kyurem Noir",
+      "tier": "5★",
+      "score": 109.524,
+      "pct": 25.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "649",
+      "n": "Genesect",
+      "tier": "5★",
+      "score": 130.995,
+      "pct": 20.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "649-douse",
+      "n": "Genesect Aqua",
+      "tier": "5★",
+      "score": 127.415,
+      "pct": 20,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "649-shock",
+      "n": "Genesect Choc",
+      "tier": "5★",
+      "score": 119.826,
+      "pct": 18.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "649-burn",
+      "n": "Genesect Pyro",
+      "tier": "5★",
+      "score": 116.698,
+      "pct": 17.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "649-chill",
+      "n": "Genesect Cryo",
+      "tier": "5★",
+      "score": 123.497,
+      "pct": 18.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "65-mega",
+      "n": "Méga-Alakazam",
+      "tier": "Méga",
+      "score": 163.73,
+      "pct": 57.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "687-mega",
+      "n": "Méga-Sepiatroce",
+      "tier": "Méga",
+      "score": 121.011,
+      "pct": 28.5,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "71-mega",
+      "n": "Méga-Empiflor",
+      "tier": "Méga",
+      "score": 244.329,
+      "pct": 43.4,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "716",
+      "n": "Xerneas",
+      "tier": "5★",
+      "score": 151.74,
+      "pct": 33.1,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "717",
+      "n": "Yveltal",
+      "tier": "5★",
+      "score": 213.489,
+      "pct": 70.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "785",
+      "n": "Tokorico",
+      "tier": "5★",
+      "score": 132.064,
+      "pct": 29.9,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "786",
+      "n": "Tokopiyon",
+      "tier": "5★",
+      "score": 193.137,
+      "pct": 52.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "787",
+      "n": "Tokotoro",
+      "tier": "5★",
+      "score": 175.257,
+      "pct": 36.3,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "788",
+      "n": "Tokopisco",
+      "tier": "5★",
+      "score": 104.019,
+      "pct": 46.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "791",
+      "n": "Solgaleo",
+      "tier": "5★",
+      "score": 204.979,
+      "pct": 53.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "792",
+      "n": "Lunala",
+      "tier": "5★",
+      "score": 368.487,
+      "pct": 59.6,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "793",
+      "n": "Zéroïd",
+      "tier": "Ultra-Chimère",
+      "score": 113.058,
+      "pct": 19.1,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "794",
+      "n": "Mouscoto",
+      "tier": "Ultra-Chimère",
+      "score": 144.484,
+      "pct": 15.6,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "795",
+      "n": "Cancrelove",
+      "tier": "Ultra-Chimère",
+      "score": 331.605,
+      "pct": 14.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "796",
+      "n": "Câblifère",
+      "tier": "Ultra-Chimère",
+      "score": 163.748,
+      "pct": 31.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "797",
+      "n": "Bamboiselle",
+      "tier": "Ultra-Chimère",
+      "score": 125.041,
+      "pct": 37.4,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "798",
+      "n": "Katagami",
+      "tier": "Ultra-Chimère",
+      "score": 131.743,
+      "pct": 19.4,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "799",
+      "n": "Engloutyran",
+      "tier": "Ultra-Chimère",
+      "score": 490.831,
+      "pct": 40.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "80-mega",
+      "n": "Méga-Flagadoss",
+      "tier": "Méga",
+      "score": 167.227,
+      "pct": 62.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "800",
+      "n": "Necrozma",
+      "tier": "5★",
+      "score": 210.351,
+      "pct": 64.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "800-dusk",
+      "n": "Necrozma Crinière du Couchant",
+      "tier": "5★",
+      "score": 165.125,
+      "pct": 57.1,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "800-dawn",
+      "n": "Necrozma Ailes de l’Aurore",
+      "tier": "5★",
+      "score": 301.529,
+      "pct": 62,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "805",
+      "n": "Ama-Ama",
+      "tier": "Ultra-Chimère",
+      "score": 75.567,
+      "pct": 16.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "806",
+      "n": "Pierroteknik",
+      "tier": "Ultra-Chimère",
+      "score": 208.349,
+      "pct": 45.6,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "870-mega",
+      "n": "Méga-Hexadron",
+      "tier": "Méga",
+      "score": 108.421,
+      "pct": 28.3,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "888",
+      "n": "Zacian",
+      "tier": "5★",
+      "score": 92.724,
+      "pct": 29.4,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "889",
+      "n": "Zamazenta",
+      "tier": "5★",
+      "score": 97.174,
+      "pct": 27.1,
+      "f": "POWDER_SNOW_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "894",
+      "n": "Regieleki",
+      "tier": "5★",
+      "score": 225.806,
+      "pct": 31.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "895",
+      "n": "Regidrago",
+      "tier": "5★",
+      "score": 552.971,
+      "pct": 63.2,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "9-mega",
+      "n": "Méga-Tortank",
+      "tier": "Méga",
+      "score": 93.651,
+      "pct": 43.3,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "905",
+      "n": "Amovénus",
+      "tier": "5★",
+      "score": 234.331,
+      "pct": 48.2,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": false
+    },
+    {
+      "k": "905-therian",
+      "n": "Amovénus Forme Totémique",
+      "tier": "5★",
+      "score": 186.678,
+      "pct": 52.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": false
+    },
+    {
+      "k": "94-mega",
+      "n": "Méga-Ectoplasma",
+      "tier": "Méga",
+      "score": 190.774,
+      "pct": 48.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "150",
+      "n": "Mewtwo obscur",
+      "tier": "5★ obscur",
+      "score": 99.259,
+      "pct": 63.8,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "144",
+      "n": "Artikodin obscur",
+      "tier": "5★ obscur",
+      "score": 52.201,
+      "pct": 28,
+      "f": "POWDER_SNOW_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "145",
+      "n": "Électhor obscur",
+      "tier": "5★ obscur",
+      "score": 93.3,
+      "pct": 57.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "146",
+      "n": "Sulfura obscur",
+      "tier": "5★ obscur",
+      "score": 50.122,
+      "pct": 20.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "249",
+      "n": "Lugia obscur",
+      "tier": "5★ obscur",
+      "score": 58.012,
+      "pct": 66.7,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "250",
+      "n": "Ho-Oh obscur",
+      "tier": "5★ obscur",
+      "score": 38.695,
+      "pct": 24.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "243",
+      "n": "Raikou obscur",
+      "tier": "5★ obscur",
+      "score": 52.952,
+      "pct": 27.7,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "244",
+      "n": "Entei obscur",
+      "tier": "5★ obscur",
+      "score": 54.238,
+      "pct": 26.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "245",
+      "n": "Suicune obscur",
+      "tier": "5★ obscur",
+      "score": 47.851,
+      "pct": 38.6,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "377",
+      "n": "Regirock obscur",
+      "tier": "5★ obscur",
+      "score": 38.476,
+      "pct": 30.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "378",
+      "n": "Regice obscur",
+      "tier": "5★ obscur",
+      "score": 40.192,
+      "pct": 34.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "379",
+      "n": "Registeel obscur",
+      "tier": "5★ obscur",
+      "score": 47.849,
+      "pct": 34.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "486",
+      "n": "Regigigas obscur",
+      "tier": "5★ obscur",
+      "score": 53.159,
+      "pct": 37.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "382",
+      "n": "Kyogre obscur",
+      "tier": "5★ obscur",
+      "score": 45.703,
+      "pct": 41,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "383",
+      "n": "Groudon obscur",
+      "tier": "5★ obscur",
+      "score": 68.746,
+      "pct": 57.1,
+      "f": "POWDER_SNOW_FAST",
+      "c": "AVALANCHE",
+      "useful": false
+    },
+    {
+      "k": "380",
+      "n": "Latias obscur",
+      "tier": "5★ obscur",
+      "score": 73.098,
+      "pct": 55.7,
+      "f": "POWDER_SNOW_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "381",
+      "n": "Latios obscur",
+      "tier": "5★ obscur",
+      "score": 85.356,
+      "pct": 56.2,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "488",
+      "n": "Cresselia obscur",
+      "tier": "5★ obscur",
+      "score": 84.146,
+      "pct": 63.9,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": true
+    },
+    {
+      "k": "491",
+      "n": "Darkrai obscur",
+      "tier": "5★ obscur",
+      "score": 41.669,
+      "pct": 27.5,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "485",
+      "n": "Heatran obscur",
+      "tier": "5★ obscur",
+      "score": 43.923,
+      "pct": 16.5,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "483",
+      "n": "Dialga obscur",
+      "tier": "5★ obscur",
+      "score": 50.681,
+      "pct": 31,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "484",
+      "n": "Palkia obscur",
+      "tier": "5★ obscur",
+      "score": 47.65,
+      "pct": 33.2,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "487",
+      "n": "Giratina obscur",
+      "tier": "5★ obscur",
+      "score": 88.908,
+      "pct": 54.3,
+      "f": "HEX_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "642",
+      "n": "Fulguris obscur",
+      "tier": "5★ obscur",
+      "score": 120.45,
+      "pct": 63.8,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "645",
+      "n": "Démétéros obscur",
+      "tier": "5★ obscur",
+      "score": 166.338,
+      "pct": 72,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "720-unbound",
+      "n": "Hoopa Déchaîné",
+      "tier": "Élite",
+      "score": 96.447,
+      "pct": 21.4,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "150-armored",
+      "n": "Mewtwo Armuré",
+      "tier": "5★",
+      "score": 145.845,
+      "pct": 58.7,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "609-mega",
+      "n": "Méga-Lugulabre",
+      "tier": "Super Méga",
+      "score": 135.853,
+      "pct": 53.2,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "641",
+      "n": "Boréas obscur",
+      "tier": "5★ obscur",
+      "score": 114.33,
+      "pct": 68.9,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": true
+    },
+    {
+      "k": "888-crowned",
+      "n": "Zacian Épée Suprême",
+      "tier": "5★",
+      "score": 89.083,
+      "pct": 37.8,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "889-crowned",
+      "n": "Zamazenta Bouclier Suprême",
+      "tier": "5★",
+      "score": 76.431,
+      "pct": 34.6,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    },
+    {
+      "k": "36-mega",
+      "n": "Méga-Mélodelfe",
+      "tier": "Super Méga",
+      "score": 193.796,
+      "pct": 49,
+      "f": "POWDER_SNOW_FAST",
+      "c": "WEATHER_BALL_PLUS",
+      "useful": false
+    },
+    {
+      "k": "478-mega",
+      "n": "Méga-Momartik",
+      "tier": "Super Méga",
+      "score": 197.762,
+      "pct": 47,
+      "f": "HEX_FAST",
+      "c": "SHADOW_BALL",
+      "useful": false
+    }
+  ]
+}

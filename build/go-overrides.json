@@ -268,7 +268,12 @@
  },
  "upcoming": {
   "_doc": "v47 : sorties GO annoncées avec une date (clé d’entrée → from = date de sortie AAAA-MM-JJ, shinyFrom = date du shiny). Avant la date : « annoncé pour le … » ; à partir de la date l’app affiche la forme comme sortie. Les stats / attaques viennent du game master (refresh-go.mjs). Après la date, déplacer la clé dans released.keys (ou megaReleased.keys, ou gmax.forms.from = null) et l’enlever d’ici. v60.14 : 705-hisui et 706-hisui déplacés dans released.keys (sortis le 6/11/2026) ; 884-gmax (Duralugon Gigamax) passé à from = null dans gmax.forms (sorti le 6/11/2026 aux Terres Sauvages, puis Mondial les 14–15/11) — Bulbapedia, pokemon.com « Gigantamax Duraludon Debuts in Pokémon GO Wild Area: Global Event », vérifié le 2026-11-23.",
-  "keys": {}
+  "keys": {
+   "478-mega": {
+    "from": "2027-01-09",
+    "shinyFrom": "2027-01-09"
+   }
+  }
  },
  "dynamax": {
   "_doc": "v38 : formes utilisables en Combats Max (Dynamax) dans Pokémon GO → bouton « Dynamax » sur la fiche GO. Clé d’entrée → date de sortie (AAAA-MM-JJ) ; une date future = bouton affiché à partir de cette date. Liste maintenue à la main (routine GO hebdo). Source : Bulbapedia « Dynamax (GO) » (vérifié le 2026-12-28), recoupé avec Pokémon GO Hub (janvier 2027 : Ramoloss le 11/01, Vorastérie le 18/01 ; Raichu d’Alola le 27/02/2027 via GO Tour). Les Gigamax ont leur propre clé (gmax).",

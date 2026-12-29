@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.51';
+const VERSION = 'v60.52';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'GO hebdo : œufs Destinations de rêve, Dynamax (Sablaireau d’Alola, Ramoloss, Vorastérie, Raichu d’Alola) et PvP au 28/12 (d99).';
-const DATA_VERSION = 'd100'; // bump when the schema of data/*.json changes
+const NOTES = 'Méga-Momartik classé pour la Journée Super Méga-Raids du 9 janvier (avec Ball’Météo+).';
+const DATA_VERSION = 'd101'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';

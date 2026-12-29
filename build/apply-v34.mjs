@@ -46,3 +46,4 @@ node('fix-v60-41.mjs');      // v60.41: Méga-Mélodelfe attaquant des raids GO 
 // fix-v60-44.mjs n’est plus lancé directement (v60.45) : fix-v60-45.mjs le lance lui-même, la v60.44 (et la v60.43) restent donc appliquées.
 // fix-v60-45.mjs n’est plus lancé directement (v60.46) : fix-v60-46.mjs le lance lui-même, la v60.45 (et la v60.44, v60.43) restent donc appliquées.
 node('fix-v60-46.mjs');      // v60.46: présence (Magearna Couleur du Passé hors SL/USUL ; 19 espèces et 6 Mégas transfert seul hors de Z-A de base)
+node('fix-v60-52.mjs');      // v60.52: Méga-Momartik boss et attaquant des raids GO (Ball’Météo+)

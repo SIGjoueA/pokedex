@@ -754,7 +754,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   };
   check('raids', rr, new Set(rr.F.map(x => x[0])));
   check('Combats Max', rm, new Set(rm.F));
-  ok('v60.28 raids : premier de F, top global, nombre de boss et date inchangés (d’autres formes peuvent s’ajouter)', rr.F[0][0] === '150-mega-x' && rr.F[0][1] === 0 && rr.F.length >= 674 && rr.F.some(x => x[0] === '525' && x[1] === 1) && JSON.stringify(rr.P.n.g.slice(0, 5)) === JSON.stringify([[0, 0, 1, 20, 125, 100], [58, 73, 74, 19, 44, 100], [84, 98, 112, 17, 71, 100], [6, 41, 9, 16, 105, 100], [12, 8, 14, 15, 76, 100]]) && rr.nb === 169 && rr.date === '2026-11-01');
+  ok('v60.28 raids : premier de F, top global, nombre de boss et date inchangés (d’autres formes peuvent s’ajouter ; v60.52 : Méga-Momartik)', rr.F[0][0] === '150-mega-x' && rr.F[0][1] === 0 && rr.F.length >= 674 && rr.F.some(x => x[0] === '525' && x[1] === 1) && JSON.stringify(rr.P.n.g.slice(0, 5)) === JSON.stringify([[0,0,1,20,126,100],[58,73,74,19,44,100],[84,98,112,17,71,100],[6,41,9,16,105,100],[12,8,14,15,76,100]]) && rr.nb === 170 && rr.date === '2026-11-01');
   ok('v60.28 Max : premier de F et taille de F inchangés (un boss peut s’ajouter ensuite, ce qui fait évoluer les totaux et la date)', rm.F[0] === '888-crowned' && rm.F.length === 159 && rm.nb >= 56 && rm.R.A.g[0][3] === 14);
   ok('v60.28 raids : Méga-Mewtwo X a Riposte et Psystrik en élite', (rr.E['150-mega-x'] || []).includes('COUNTER_FAST') && (rr.E['150-mega-x'] || []).includes('PSYSTRIKE'));
   ok('v60.28 Max : Rhinastoc a Roc-Boulet en élite, Ethernatos Canon Dynamax', (rm.E['464'] || []).includes('ROCK_WRECKER') && (rm.E['890'] || []).includes('DYNAMAX_CANNON'));

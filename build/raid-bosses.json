@@ -1488,6 +1488,35 @@
     ]
    },
    "_note": "v60.10 : attaques du boss figées sur celles de la forme de base, sans Pouvoir Lunaire+ ni Pound (liste de raid PogoHelp, non confirmée par Leek Duck / GO Hub)."
+  },
+  {
+   "k": "478-mega",
+   "n": "Méga-Momartik",
+   "tier": "Super Méga",
+   "hp": 25000,
+   "cpm": 0.7903,
+   "src": "Super Méga-Raid : Journée Super Méga-Raids du 09/01/2027, 14h–17h (annonce officielle pokemongo.com, Leek Duck, Pokémon GO Hub, Game Master du 28/12/2026). PV : 25 000, CPM 0,7903 — valeurs par défaut du niveau Super Méga (build/raid-bosses.json → tiers) ; 25 000 PV aussi chez PogoHelp (lu le 29/12/2026). Statistiques 289/194/172 et type Glace/Spectre : pokedata 2026.12.29.2, Game Master du 28/12/2026 et PvPoke. Attaques du boss : celles de Momartik sans Ball’Météo+ (pokedata, Game Master, PogoHelp). Nombre de boucliers non confirmé : non affiché.",
+   "hpNote": "25 000 PV — niveau Super Méga (feuille Flyfunner, toutes les Super Méga) et PogoHelp",
+   "go": {
+    "t": [
+     "ice",
+     "ghost"
+    ],
+    "a": 289,
+    "d": 194,
+    "s": 172,
+    "fm": [
+     "POWDER_SNOW_FAST",
+     "HEX_FAST"
+    ],
+    "cm": [
+     "AVALANCHE",
+     "CRUNCH",
+     "SHADOW_BALL",
+     "TRIPLE_AXEL"
+    ]
+   },
+   "_note": "v60.52 : attaques du boss figées sur celles de la forme de base, sans Ball’Météo+ (liste de raid PogoHelp)."
   }
  ]
 }
