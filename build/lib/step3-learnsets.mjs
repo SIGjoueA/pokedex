@@ -1,14 +1,18 @@
 // Etape 3 Phase B-lite : capacites par jeu (sp/*.json : ls / lm) depuis la SQLite pokedata verrouillee,
 // derivation des capacites Oeuf des formes evoluees (option A : ancetre le plus proche),
 // puis regeneration de docs/data/learn-index.json (meme algorithme que build/fix-v60-37.mjs).
-// Non touches : za / zadlc (pas encore de capacites Z-A dans le Pokedex), lieux, Pokedex regionaux, contenu rotatif GO,
+// v60.53 : za / zadlc ajoutes (niveau + CT de pokedata ; zadlc absent de pokedata, reprend za comme les autres DLC),
+// seulement pour les formes disponibles dans ce jeu (f.av), y compris les Megas Z-A sans ls/lm jusqu'ici.
+// Capacites « Plus » de Z-A (maitrise des memes capacites de niveau) : pas de rubrique dans le Pokedex, non reprises.
+// Non touches : lieux, Pokedex regionaux, contenu rotatif GO,
 // champs hors ls/lm de sp/*.json, liens mvOf, capacites speciales o.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA_DIR } from './pokedata.mjs';
 import { buildLearnIndex, learnIndexToJSON } from '../fix-v60-37.mjs';
 
-const SKIP_GAMES = new Set(['za', 'zadlc']);
+const SKIP_GAMES = new Set(); // v60.53 : za / zadlc ne sont plus exclus
+const ZA_GAMES = ['za', 'zadlc'];
 // Jeux DLC / reeditions absents de pokedata : reprennent les capacites du jeu de base.
 const MIRROR = { swisle: 'sw', swcrown: 'sw', svmask: 'sv', svdisk: 'sv', frlgsw: 'frlg' };
 // Formes sans learnset dans pokedata pour ce jeu, conservees telles quelles.
@@ -64,15 +68,15 @@ function sameSlot(a, b) {
 }
 
 export async function runStep3({ db, lock, outDir, dryRun, log = console.log }) {
-  mkdirSync(outDir, { recursive: true });
+  mkdirSync(join(outDir, 'sp'), { recursive: true });
   const stats = {};
+  const FE_KEYS = new Set(JSON.parse(readFileSync(join(DATA_DIR, 'core.json'), 'utf8')).e.filter((e) => e.fe).map((e) => e.fe.k));
   const bump = (k, n = 1) => { stats[k] = (stats[k] || 0) + n; };
   const written = [];
 
   // ---------- pokedata ----------
   const L = new Map(); // form|game -> { method -> rows }
   for (const r of db.prepare('select form_id, game_id, move_id, method_id, level, sort_order from learnset order by level, sort_order, move_id, rowid').all()) {
-    if (SKIP_GAMES.has(r.game_id)) continue;
     const k = r.form_id + '|' + r.game_id;
     if (!L.has(k)) L.set(k, {});
     const o = L.get(k);
@@ -146,7 +150,28 @@ export async function runStep3({ db, lock, outDir, dryRun, log = console.log }) 
     const raw = readFileSync(join(SP_DIR, file), 'utf8');
     const sp = JSON.parse(raw);
     for (const [k, fo] of Object.entries(sp.f)) {
-      if (fo.mvOf || !fo.ls || !fo.lm) continue;
+      if (fo.mvOf) continue;
+      if (!fo.ls || !fo.lm) {
+        // v60.53 : formes sans capacites jusqu'ici (Megas de Z-A...) : seulement za / zadlc, si disponibles.
+        // Les images femelles rattachees (core fe, ex. Mega-Mistigrix femelle) restent sans ls (regle v44).
+        if (FE_KEYS.has(k)) continue;
+        const add = ZA_GAMES.filter((g) => (fo.av || []).includes(g) && hasLearnset(k, 'za'));
+        if (!add.length) continue;
+        const ls = [], lm = {};
+        for (const g of add) {
+          const slot = zaSlot(k);
+          let i = ls.findIndex((x) => sameSlot(x, slot) && eq(x, slot));
+          if (i < 0) { i = ls.length; ls.push(slot); }
+          lm[g] = i;
+          for (const fld of ['l', 'm']) if (slot[fld]) bump(g + ' ' + fld + ' + (nouveau learnset)', slot[fld].length);
+        }
+        fo.ls = ls; fo.lm = lm;
+        bump('formes modifiees');
+        bump('formes sans ls/lm : capacites Z-A ajoutees');
+        const out0 = keepNewline(raw, serializeLike(raw, sp));
+        if (out0 !== raw) { writeFileSync(join(outDir, 'sp', file), out0); written.push('sp/' + file); }
+        continue;
+      }
       const pid = k; // Xerneas : Pokedex "716" lit pokedata "716" (learnsets), pas "716-active".
       const oldLm = fo.lm, oldLs = fo.ls;
       const games = Object.keys(oldLm);
@@ -156,11 +181,19 @@ export async function runStep3({ db, lock, outDir, dryRun, log = console.log }) 
         bump('la learnsets ajoutes');
         detail.added.push(k + ':la');
       }
+      // v60.53 : za / zadlc ajoutes si la forme y est disponible et si pokedata a le learnset Z-A.
+      for (const g of ZA_GAMES) {
+        if (!games.includes(g) && (fo.av || []).includes(g) && hasLearnset(pid, 'za')) {
+          games.push(g);
+          games.sort((a, b) => gameOrder.indexOf(a) - gameOrder.indexOf(b));
+          bump(g + ' learnsets ajoutes');
+        }
+      }
       const newByGame = {};
       for (const g of games) {
         const old = g in oldLm ? oldLs[oldLm[g]] : undefined;
         if (SKIP_GAMES.has(g) || KEEP.has(k + '|' + g)) { newByGame[g] = old; continue; }
-        const bg = MIRROR[g] || g;
+        const bg = ZA_GAMES.includes(g) ? 'za' : (MIRROR[g] || g);
         if (!hasLearnset(pid, bg)) {
           newByGame[g] = old;
           if (old) detail.keptNoPk.push(k + ':' + g);
@@ -225,6 +258,34 @@ export async function runStep3({ db, lock, outDir, dryRun, log = console.log }) 
         // Conserve l'objet existant s'il est equivalent (ordre des cles compris).
         newByGame[g] = old && sameSlot(old, slot) ? old : reorderLike(old, slot);
       }
+      // v60.53 : si les jeux deja presents gardent exactement leur learnset, on conserve ls/lm tels quels
+      // (ordre des slots et des cles) et on ajoute seulement za / zadlc, en fin de ls et de lm.
+      const oldGamesSame = Object.keys(oldLm).every((g) => {
+        const a = oldLs[oldLm[g]], b = newByGame[g];
+        return b === a || (a && b && sameSlot(a, b) && eq(a, b));
+      }) && games.every((g) => g in oldLm || ZA_GAMES.includes(g));
+      if (oldGamesSame) {
+        const keepLs = oldLs.slice(), keepLm = { ...oldLm };
+        for (const g of games) {
+          if (g in oldLm) continue;
+          const s = newByGame[g];
+          if (!s) continue;
+          let i = keepLs.findIndex((x) => sameSlot(x, s) && eq(x, s));
+          if (i < 0) { i = keepLs.length; keepLs.push(s); }
+          keepLm[g] = i;
+        }
+        if (!eq(keepLm, oldLm)) {
+          for (const g of games) {
+            if (g in oldLm) continue;
+            const b = newByGame[g];
+            if (b) for (const fld of ['l', 'm']) if (b[fld]) bump(g + ' ' + fld + ' + (nouveau learnset)', b[fld].length);
+          }
+          fo.ls = keepLs;
+          fo.lm = keepLm;
+          bump('formes modifiees');
+        }
+        continue;
+      }
       // Deduplication ls / reconstruction lm
       const newLs = [], newLm = {};
       const idxOf = new Map();
@@ -258,9 +319,30 @@ export async function runStep3({ db, lock, outDir, dryRun, log = console.log }) 
         bump('formes modifiees');
       }
     }
-    const out = serializeLike(raw, sp);
+    const out = keepNewline(raw, serializeLike(raw, sp));
     if (out !== raw) { writeFileSync(join(outDir, 'sp', file), out); written.push('sp/' + file); }
     resultForms.push(sp);
+  }
+
+  // v60.53 : learnset Z-A d'une forme (niveau + CT), meme construction que la boucle principale.
+  function zaSlot(pid) {
+    const rows = L.get(pid + '|za') || {};
+    const slot = {};
+    const seenL = new Set();
+    const lvl = [];
+    for (const r of rows['level-up'] || []) {
+      const key = r.move_id + '@' + r.level;
+      if (seenL.has(key)) continue;
+      seenL.add(key);
+      lvl.push([r.move_id, r.level]);
+    }
+    if (lvl.length) slot.l = lvl;
+    const mac = [...new Set((rows.machine || []).map((r) => r.move_id))].sort(numSort);
+    if (mac.length) slot.m = mac;
+    return slot;
+  }
+  function keepNewline(raw, out) {
+    return raw.endsWith('\n') && !out.endsWith('\n') ? out + '\n' : out;
   }
 
   // ---------- learn-index.json ----------
@@ -293,3 +375,4 @@ function reorderLike(old, slot) {
   for (const k of Object.keys(slot)) if (!(k in out)) out[k] = slot[k];
   return out;
 }
+

@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.52';
+const VERSION = 'v60.53';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Méga-Momartik classé pour la Journée Super Méga-Raids du 9 janvier (avec Ball’Météo+), et planning des boss corrigé.';
-const DATA_VERSION = 'd101'; // bump when the schema of data/*.json changes
+const NOTES = 'Attaques de Légendes Pokémon : Z-A et Méga-Dimension (niveau et CT).';
+const DATA_VERSION = 'd102'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';

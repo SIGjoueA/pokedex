@@ -804,7 +804,7 @@ const formCat = (p, cat = state.cat) => !!(FORM_CATS[cat] && FORM_CATS[cat](p));
 // v60.37 : index compact data/learn-index.json (capacités + talents), chargé à la première utilisation des filtres
 const METH_BITS = { l: 1, m: 2, e: 4, t: 8, o: 16 };
 const METH_LAB = { l: 'Niveau', m: 'CT', e: 'Œuf', t: 'Tuteur', o: 'Autre' };
-const LEARN_NO_GAME = new Set(['za', 'zadlc', 'go', 'home']);
+const LEARN_NO_GAME = new Set(['go', 'home']); // v60.53 : capacités Z-A / Méga-Dimension disponibles
 let LEARN = null, LEARN_P = null, LEARN_FAIL = false;
 let LEARN_HIT = null, LEARN_SIG = '', ABIL_HIT = null, ABIL_SIG = '';
 // v60.39 : index compact data/loc-index.json (lieux), chargé à la première utilisation du filtre Lieu
@@ -923,7 +923,6 @@ function updateAdvNote() {
   let msg = '';
   const gm = GAME_BY[state.game];
   if (state.ab && gm && (gm.g < 3 || NO_ABIL[gm.id])) msg = gm.g < 3 ? 'Les talents n’existent pas avant la génération III.' : `Les talents n’existent pas dans ${NO_ABIL[gm.id]}.`;
-  else if (state.mv && (state.game === 'za' || state.game === 'zadlc')) msg = 'Pas encore de données de capacités pour ce jeu : le filtre porte sur les autres jeux.';
   else if ((state.mv || state.loc) && (state.game === 'go' || state.game === 'home')) {
     msg = state.mv && state.loc
       ? 'Ce jeu n’a pas de liste de capacités ni de lieux ici : les filtres portent sur les jeux de la série principale.'
