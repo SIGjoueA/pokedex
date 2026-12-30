@@ -299,7 +299,8 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v34 Papilord / Lépidonille / Pérégrain : une seule forme, anciennes clés migrées (core.mg)', [414, 664, 665].every(id => core.e.filter(e => e.id === id).length === 1) && Object.keys(core.mg || {}).length === 40 && /function migrateMerged\(\)/.test(app));
   ok('v34 noms de formes : plus de mots anglais (polar, meadow, sandy, trash…)', !core.e.some(e => /\b(polar|tundra|meadow|sandy|trash|poke-ball|garden|elegant)\b/.test(e.n)));
   ok('v34 noms : Météno Noyau, Zygarde Forme 10 %, Floette Fleur Éternelle', !core.e.some(e => /Noyeau/.test(e.n)) && E['718-10'].n === 'Zygarde Forme 10 %' && E['670-eternal'].n === 'Floette Fleur Éternelle');
-  ok('v34 Zygarde 10 % dans Z-A et Méga-Dimension', ['za', 'zadlc'].every(g => sp(718).f['718-10'].av.includes(g) && (E['718-10'].gb >> core.games.findIndex(x => x.id === g)) & 1));
+  // v60.55 (pokedata) : 718 est dans le dex Z-A (pas Méga-Dimension), donc 718-10 est présent dans za (sa base garde zadlc via 718-mega).
+  ok('v34 Zygarde 10 % dans Z-A (dex Z-A)', sp(718).f['718-10'].av.includes('za') && !!((E['718-10'].gb >> core.games.findIndex(x => x.id === 'za')) & 1));
   ok('v34 Xerneas / Koraidon / Miraidon : formes = variantes de la base (comptent pour 1)', core.e.filter(e => [716, 1007, 1008].includes(e.id) && e.c === 'form').every(e => e.bo === String(e.id)) && core.e.filter(e => [716, 1007, 1008].includes(e.id) && e.c === 'form').length === 5);
   ok('v34 hors-ligne : drapeau du pack lié à DATA_VERSION (sw → dv)', /dv: DATA_VERSION/.test(sw) && /v === DATA_DV/.test(app) && /store\.set\('packDone2', DATA_DV/.test(app) && !/store\.set\('packDone2', true\)/.test(app));
   ok('v34 RF/VF Switch : pas de ligne GBA (Colosseum), « Centre Pokémon » en français', !loc.a.some(a => /Pokecenter/.test(a)) && !loc.m.some(m => /Pokemon /.test(m)) && !(sp(25).f['25'].en.frlgsw || []).some(r => /Colosseum/.test(loc.m[r[1]])));
@@ -787,7 +788,8 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
     ok('v60.29 Méga-Magearna Couleur du Passé : texte propre', /500 ans/.test(t), t); }
   { const s6 = sp(6), tx = s6.pt[s6.f['6-mega-x'].pv[31]], ty = s6.pt[s6.f['6-mega-y'].pv[31]];
     ok('v60.29 Méga-Dracaufeu X et Y : textes Let’s Go distincts', /flammes bleues/.test(tx) && tx !== ty, tx); }
-  ok('v60.29 Raichu d’Alola : disponible à Illumis et Extra Illumis', (F(26, '26-alola').av || []).includes('za') && (F(26, '26-alola').av || []).includes('zadlc'));
+  // v60.55 (pokedata) : 26 est dans le dex Z-A (pas Méga-Dimension), donc 26-alola est présent dans za (même sauvegarde que zadlc).
+  ok('v60.29 Raichu d’Alola : disponible à Illumis (dex Z-A)', (F(26, '26-alola').av || []).includes('za'));
   ok('v60.29 Raichu d’Alola : échange Société Quazar (Z-A)', ((F(26, '26-alola').pl || {}).za || []).some(r => /Société Quazar/.test(r[0])));
   ok('v60.29 Plaine Salutation (cadeau d’Alola) sous Isolarmure, plus sous Épée / Bouclier', ((F(26, '26-alola').pl || {}).swisle || []).some(r => /^Plaine Salutation/.test(r[0])) && !((F(26, '26-alola').pl || {}).sw || []).some(r => /^Plaine Salutation/.test(r[0])));
   ok('v60.29 Tauros de Paldea Combative : lieux à Paldea, plus sur la fiche de Kanto', ((F(128, '128-paldea-combat-breed').pl || {}).sv || []).some(r => r[0] === 'Zone Est n° 1') && !((F(128).pl || {}).sv || []).some(r => /Paldea/.test(r[0] + r[1])));
@@ -1327,7 +1329,8 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   const K11 = { 479: ['479-heat', '479-wash', '479-frost', '479-fan', '479-mow'], 849: ['849-low-key'], 931: ['931-blue-plumage', '931-yellow-plumage', '931-white-plumage'], 978: ['978-droopy', '978-stretchy'] };
   ok('v60.45 SW : VERSION ≥ v60.45, DATA_VERSION ≥ d90', /VERSION = 'v60\.(4[5-9]|[5-9]\d|[1-9]\d{2})'/.test(sw) && +((sw.match(/DATA_VERSION = 'd(\d+)'/) || [])[1] || 0) >= 90);
   ok('v60.45 NOTES ≤ 160 caractères', notes.length > 0 && notes.length <= 160, String(notes.length));
-  ok('v60.45 Floette Fleur Éternelle : Z-A + Méga-Dimension, plus X/Y ni Ultra-Soleil/Ultra-Lune', inG('670-eternal', 'za') && inG('670-eternal', 'zadlc') && !inG('670-eternal', 'xy') && !inG('670-eternal', 'usum') && F(670, '670-eternal').av.length === 2 && F(670, '670-eternal').av.includes('za') && F(670, '670-eternal').av.includes('zadlc'));
+  // v60.55 (pokedata) : 670 est dans le dex Z-A (pas Méga-Dimension), donc 670-eternal est présent dans za (même sauvegarde que zadlc).
+  ok('v60.45 Floette Fleur Éternelle : Z-A, plus X/Y ni Ultra-Soleil/Ultra-Lune', inG('670-eternal', 'za') && !inG('670-eternal', 'xy') && !inG('670-eternal', 'usum') && F(670, '670-eternal').av.length === 1 && F(670, '670-eternal').av.includes('za'));
   ok('v60.45 11 formes présentes dans Z-A Méga-Dimension, pas dans Z-A (comme leur forme de base)', Object.entries(K11).every(([id, ks]) => ks.every(k => inG(k, 'zadlc') && !inG(k, 'za') && F(+id, k).av.includes('zadlc') && !F(+id, k).av.includes('za'))));
   ok('v60.45 apply-v34 lance fix-v60-45 (v60.46 : ou fix-v60-46, qui lance fix-v60-45), qui lance fix-v60-44', (/^node\('fix-v60-45\.mjs'\);/m.test(apply) || /^node\('fix-v60-46\.mjs'\);/m.test(apply) && /fix-v60-45\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-46.mjs'), 'utf8'))) && !/^node\('fix-v60-44\.mjs'\);/m.test(apply) && /fix-v60-44\.mjs/.test(fs.readFileSync(path.join(HERE, 'fix-v60-45.mjs'), 'utf8')));
   ok('v60.45 notes.json : v60.45 présente, note v60.44 conservée', /"v": "v60\.45"/.test(notesj) && /"v": "v60\.44"/.test(notesj));
