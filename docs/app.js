@@ -1468,8 +1468,8 @@ async function openDetail(p) {
   }
 }
 function availGames(f) { return (f.av || []).slice().sort((a, b) => GIDX[a] - GIDX[b]); }
-// Games where this species is « Hors dex » (obtainable by transfer / trade / event, absent from the regional dex) — default form only; marks only, completion unchanged
-const horsGames = (p, sp) => (sp && sp.hx && p.k === String(p.id) ? sp.hx.filter(g => GAME_BY[g]).sort((a, b) => GIDX[a] - GIDX[b]) : []);
+// Games where this form is « Hors dex » (obtainable by transfer / trade / event, absent from the regional dex) — per form (pokedata); marks only, completion unchanged
+const horsGames = (p, sp) => ((sp && sp.f && sp.f[p.k] && sp.f[p.k].hx) || []).filter(g => GAME_BY[g]).sort((a, b) => GIDX[a] - GIDX[b]);
 function pickGame(g) {
   const f = DET.f;
   const ok = g === 'all' || g === 'home' || (g === 'go' && goRel(f.go)) || (GAME_BY[g] && ((f.av || []).includes(g) || horsGames(DET.p, DET.sp).includes(g)));

@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.53';
+const VERSION = 'v60.54';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Attaques de Légendes Pokémon : Z-A et Méga-Dimension (niveau et CT).';
-const DATA_VERSION = 'd102'; // bump when the schema of data/*.json changes
+const NOTES = 'Pokédex régionaux et « hors dex » forme par forme depuis pokedata (2026.12.29.2), lieux et chromatiques GO mis à jour.';
+const DATA_VERSION = 'd103'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';

@@ -11,6 +11,7 @@ import { runStep1 } from './lib/step1-ref-evo.mjs';
 import { runStep2 } from './lib/step2-go.mjs';
 import { runStep3 } from './lib/step3-learnsets.mjs';
 import { runStep4 } from './lib/step4-encounters.mjs';
+import { runStep5 } from './lib/step5-dex-hors.mjs';
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
@@ -23,6 +24,7 @@ const STEPS = {
   '2': runStep2,
   '3': runStep3,
   '4': runStep4,
+  '5': runStep5,
 };
 
 async function check() {
