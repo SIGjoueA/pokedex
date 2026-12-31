@@ -12,6 +12,7 @@ import { runStep2 } from './lib/step2-go.mjs';
 import { runStep3 } from './lib/step3-learnsets.mjs';
 import { runStep4 } from './lib/step4-encounters.mjs';
 import { runStep5 } from './lib/step5-dex-hors.mjs';
+import { runStep6 } from './lib/step6-meta.mjs';
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
@@ -25,6 +26,7 @@ const STEPS = {
   '3': runStep3,
   '4': runStep4,
   '5': runStep5,
+  '6': runStep6,
 };
 
 async function check() {
@@ -46,7 +48,7 @@ async function check() {
 }
 
 async function main() {
-  if (has('--check') || !args.length) process.exit((await check()) ? 0 : 1);
+  if ((has('--check') && !step) || !args.length) process.exit((await check()) ? 0 : 1);
   const dryRun = has('--dry-run');
   const outDir = dryRun ? join(CACHE_DIR, 'out') : DATA_DIR;
   if (step) {
@@ -54,7 +56,7 @@ async function main() {
     if (!fn) { console.error('Etape ' + step + ' pas encore implementee.'); process.exit(2); }
     if (dryRun) rmSync(outDir, { recursive: true, force: true });
     const { db, lock } = await openPokedata({ log: console.log });
-    await fn({ db, lock, outDir, dryRun });
+    await fn({ db, lock, outDir, dryRun, check: has('--check') });
     db.close();
   }
   if (has('--diff')) {

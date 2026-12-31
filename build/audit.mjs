@@ -539,7 +539,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   for (const e of core.e) { if (!(e.mb || e.c === 'primal')) continue;
     for (const g of ['xy', 'oras', 'sm', 'usum', 'lgpe', 'za']) { if (!((e.gb >> GI[g]) & 1)) continue; const nm = nameOf(e);
       if (nm && L[nm] && L[nm][g] && L[nm][g].length) n++; else if (!(KNOWN[g] || []).includes(e.k)) (miss[g] ||= []).push(e.k); } }
-  eq('v60.23 chaque Méga / Primo (X / Y, ROSA, SL, USUL, Let’s Go, Z-A) a son objet localisé ou est dans la liste connue', miss, {}); ok('v60.23 formes avec objet localisé', n >= 259, n); // v60.29 : les Méga du DLC ne comptent plus pour le jeu de base Z-A ; v60.46 : Méga-Jungko, Méga-Laggron, Méga-Latias, Méga-Latios ne comptent plus pour Z-A de base (263 → 259)
+  eq('v60.23 chaque Méga / Primo (X / Y, ROSA, SL, USUL, Let’s Go, Z-A) a son objet localisé ou est dans la liste connue', miss, {}); ok('v60.23 formes avec objet localisé', n >= 255, n); // v60.56 : montée pokedata 2026.12.31.1, Méga-Camérupt et Méga-Diancie retirés de SL / USUL (259 → 255) // v60.29 : les Méga du DLC ne comptent plus pour le jeu de base Z-A ; v60.46 : Méga-Jungko, Méga-Laggron, Méga-Latias, Méga-Latios ne comptent plus pour Z-A de base (263 → 259)
   { const bad = Object.entries(ms.stones).filter(([k, s]) => !/-primal$/.test(k) && !/[iï]te( [XYZ])?$/.test(s.fr || '')).map(([k, s]) => k + ':' + s.fr); eq('v60.23 noms des Méga-Gemmes en « -ite »', bad, []); }
   eq('v60.23 noms officiels', ['382-primal', '383-primal', '65-mega', '6-mega-x', '150-mega-y', '94-mega', '485-mega', '978-curly-mega'].map(k => (ms.stones[k] || {}).fr),
     ['Gemme Bleue', 'Gemme Rouge', 'Alakazamite', 'Dracaufite X', 'Mewtwoïte Y', 'Ectoplasmite', 'Heatranite', 'Nigirigonite']);
@@ -1036,7 +1036,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.37 NOTES ≤ 160 caractères' + (ver === 'v60.37' ? ', commence par la recherche / le filtre' : ''), notes.length > 0 && notes.length <= 160 && (ver !== 'v60.37' || (/Recherche/.test(notes) && /capacit/.test(notes) && /talent/.test(notes))), String(notes.length));
   const built = buildLearnIndex(readLearnSources());
   eq('v60.37 learn-index.json idempotent (égal au résultat de fix-v60-37)', JSON.stringify(idx), learnIndexToJSON(built));
-  ok('v60.37 index : 28 jeux, ≥ 1400 formes, 819 capacités, 313 talents', idx.g.length === 28 && idx.k.length >= 1400 && Object.keys(idx.L).length === 819 && Object.keys(idx.A).length === 313, `${idx.g.length}/${idx.k.length}/${Object.keys(idx.L).length}/${Object.keys(idx.A).length}`);
+  ok('v60.37 index : 28 jeux, ≥ 1400 formes, 820 capacités, 313 talents', idx.g.length === 28 && idx.k.length >= 1400 && Object.keys(idx.L).length === 820 && Object.keys(idx.A).length === 313, `${idx.g.length}/${idx.k.length}/${Object.keys(idx.L).length}/${Object.keys(idx.A).length}`); // v60.56 : montée pokedata 2026.12.31.1, Furie Dimension ajoutée à l'index (819 → 820)
   ok('v60.37 index : poids entre 1,5 Mo et 2,5 Mo', (() => { const n = fs.statSync(path.join(DOCS, 'data', 'learn-index.json')).size; return n >= 1.5e6 && n <= 2.5e6; })(), String(fs.statSync(path.join(DOCS, 'data', 'learn-index.json')).size));
   const parseL = mid => {
     const arr = idx.L[String(mid)] || [], out = new Map();
