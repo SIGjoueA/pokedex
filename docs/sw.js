@@ -1,8 +1,8 @@
 'use strict';
-const VERSION = 'v60.56';
+const VERSION = 'v60.57';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
-const NOTES = 'Dernière étape de la migration : tailles, poids, cycles d’éclosion et taux de capture alignés sur la base de données.';
-const DATA_VERSION = 'd106'; // bump when the schema of data/*.json changes
+const NOTES = 'Dans Noir 2 et Blanc 2, vous pouvez maintenant retrouver la Forme Avatar de Boréas, Fulguris et Démétéros, accessible avec le Miroir Sacré.';
+const DATA_VERSION = 'd107'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';
