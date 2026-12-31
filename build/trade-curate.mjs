@@ -16,7 +16,7 @@ const O = { // drop: ids removed; add: rows; ev: [id, note]; abs: reason for rem
   rs: { ev: [[386, EV]] }, e: { abs: ABS.e, add: [[283, 'Essaim uniquement via mélange de records : échange depuis Rubis/Saphir'], [284, 'Essaim uniquement via mélange de records (Arakdo) : échange depuis Rubis/Saphir']] },
   pt: { drop: [200, 429, 198, 430, 431, 432, 434, 435], add: [[474, evoR('Porygon2, en tenant CD Douteux')]] },
   bdsp: { ev: [[490, EV]], add: [[198, ex('Diamant Étincelant', 'Perle Scintillante')], [430, ex('Diamant Étincelant', 'Perle Scintillante')], [200, ex('Perle Scintillante', 'Diamant Étincelant')], [429, ex('Perle Scintillante', 'Diamant Étincelant')]] },
-  b2w2: { ev: [[494, 'Événement uniquement'], [641, 'Poké Radar Rêve (appli 3DS) ou événement'], [642, 'Poké Radar Rêve (appli 3DS) ou événement'], [645, 'Poké Radar Rêve (appli 3DS) ou événement']] },
+  b2w2: { ev: [[494, 'Événement uniquement'], ['641-therian', 'Poké Radar Rêve (appli 3DS) ou événement'], ['642-therian', 'Poké Radar Rêve (appli 3DS) ou événement'], ['645-therian', 'Poké Radar Rêve (appli 3DS) ou événement']] },
   xy: { drop: [142], ev: [[719, EV], [720, EV], [721, EV]] },
   oras: { dropAbs: 1, ev: [[385, EV]], add: [[335, ex('Rubis Oméga', 'Saphir Alpha')], [336, ex('Saphir Alpha', 'Rubis Oméga')], [338, ex('Rubis Oméga', 'Saphir Alpha')], [337, ex('Saphir Alpha', 'Rubis Oméga')],
     [65, evoR('Kadabra')], [367, evoR('Coquiperl, en tenant Dent Océan')], [368, evoR('Coquiperl, en tenant Écaille Océan')], [230, evoR('Hypocéan, en tenant Écaille Draco')], [464, evoR('Rhinoféros, en tenant Protecteur')], [477, evoR('Téraclope, en tenant Tissu Fauche')]] },
