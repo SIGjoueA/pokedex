@@ -2,7 +2,7 @@
 const VERSION = 'v60.56';
 // v30: shown in the in-app « Nouvelle version disponible » banner (keep it short)
 const NOTES = 'Dernière étape de la migration : tailles, poids, cycles d’éclosion et taux de capture alignés sur la base de données.';
-const DATA_VERSION = 'd105'; // bump when the schema of data/*.json changes
+const DATA_VERSION = 'd106'; // bump when the schema of data/*.json changes
 const DATA = `pokedex-data-${DATA_VERSION}`;
 const SHELL = `pokedex-shell-${VERSION}`;
 const IMGS = 'pokedex-img';
