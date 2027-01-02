@@ -7,6 +7,8 @@ import { buildRaids, RAID_GAMES } from './fix-v60-30.mjs';
 import { buildTera7 } from './update-tera7.mjs';
 import { buildLearnIndex, readLearnSources, learnIndexToJSON } from './fix-v60-37.mjs';
 import { buildLocIndex, readLocSources, locIndexToJSON } from './fix-v60-39.mjs';
+// Prénom du propriétaire, encodé pour ne jamais figurer en clair dans les fichiers suivis.
+const OWNER_RE = new RegExp(`\\b${Buffer.from('WWFubg==', 'base64').toString()}\\b`);
 const D = f => JSON.parse(fs.readFileSync(path.join(DOCS, 'data', f), 'utf8'));
 const core = D('core.json'), evo = D('evo.json'), ref = D('ref.json'), moves = D('moves.json'), go = D('go.json'), tm = D('tm.json'), loc = D('loc.json');
 const E = Object.fromEntries(core.e.map(e => [e.k, e])); const G = Object.fromEntries(core.games.map(g => [g.id, g]));
@@ -905,7 +907,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.32 app : bloc Meilleurs attaquants, deux onglets, vue Raids, fiche, pack hors-ligne', /Meilleurs attaquants/.test(app) && /Attaque directe/.test(app) && /Avec une accumulation/.test(app) && /function svRankBoxHTML/.test(app) && /function svRaidsBlockHTML/.test(app) && /data\/rank-sv-raid\.json/.test(app) && /Inclure les légendaires et fabuleux/.test(app));
   const tera7meta = JSON.parse(fs.readFileSync(path.join(HERE, '../docs/data/tera7.json'), 'utf8'));
   ok('v60.32 nom officiel : redoutable, pas « le Surpuissant »', tera7meta.titleOfficial === 'redoutable' && tera7meta.raids.every(r => r.title === 'redoutable') && !/le Surpuissant/.test(app) && /redoutable/.test(fs.readFileSync(path.join(HERE, 'update-tera7.mjs'), 'utf8')));
-  ok('v60.32 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, src, fs.readFileSync(path.join(HERE, 'fix-v60-32.mjs'), 'utf8')].some(s => /\bYann\b/.test(s)));
+  ok('v60.32 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, src, fs.readFileSync(path.join(HERE, 'fix-v60-32.mjs'), 'utf8')].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -943,7 +945,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   const apply = fs.readFileSync(path.join(HERE, 'apply-v34.mjs'), 'utf8');
   ok('v60.33 apply-v34 lance fix-v60-33', /fix-v60-33\.mjs/.test(apply));
   ok('v60.33 app : optgroups 5★ et Dynamax, fiches 5★ / mx / adv, deux onglets', /5★ Paldea/.test(app) && /Dynamax 5★/.test(app) && /Aventure Dynamax/.test(app) && /function svIsMaxId/.test(app) && /k \+ '-5'/.test(app) && /k \+ '-mx'/.test(app) && /k \+ '-adv'/.test(app) && /Attaque directe/.test(app));
-  ok('v60.33 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, src5, srcW, fs.readFileSync(path.join(HERE, 'fix-v60-33.mjs'), 'utf8')].some(s => /\bYann\b/.test(s)));
+  ok('v60.33 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, src5, srcW, fs.readFileSync(path.join(HERE, 'fix-v60-33.mjs'), 'utf8')].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -973,7 +975,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   const caps = ['25-alola-cap', '25-hoenn-cap', '25-kalos-cap', '25-original-cap', '25-sinnoh-cap', '25-unova-cap', '25-world-cap'];
   ok('v60.34 sept casquettes de Pikachu sans fichier shiny HOME', caps.every(k => E[k] && E[k].hs && E[k].sh && !fs.existsSync(path.join(hsDir, k + '.webp'))));
   ok('v60.34 apply-v34 lance fix-v60-34, script de récupération présent', /fix-v60-34\.mjs/.test(apply) && /img\/hs/.test(fetchHs) && /home\/shiny/.test(fetchHs));
-  ok('v60.34 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, fetchHs, fs.readFileSync(path.join(HERE, 'preview60-34.mjs'), 'utf8')].some(s => /\bYann\b/.test(s)));
+  ok('v60.34 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, fix, fetchHs, fs.readFileSync(path.join(HERE, 'preview60-34.mjs'), 'utf8')].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -995,7 +997,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.35 pack auto (~17 Mo) sans shiny HOME', /femP\(p\)/.test(cacheFn) && !/img\/hs\//.test(cacheFn));
   ok('v60.35 réutilise le cache pokedex-img, sans doublon', /caches\.open\('pokedex-img'\)/.test(app) && /function hsMatch/.test(app) && /déjà ouverts sont réutilisés/.test(app));
   ok('v60.35 apply-v34 lance fix-v60-35', /fix-v60-35\.mjs/.test(apply));
-  ok('v60.35 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, fs.readFileSync(path.join(HERE, 'preview60-35.mjs'), 'utf8')].some(s => /\bYann\b/.test(s)));
+  ok('v60.35 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, fix, fs.readFileSync(path.join(HERE, 'preview60-35.mjs'), 'utf8')].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -1016,7 +1018,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   const cacheFn = (app.split('async function cacheImages')[1] || '').split('async function cachePack')[0] || '';
   ok('v60.36 pack auto sans GIF Showdown', !/showdown/.test(cacheFn) && !/githubusercontent/.test(cacheFn) && /artOf\(p\)/.test(cacheFn));
   ok('v60.36 apply-v34 lance fix-v60-36', /fix-v60-36\.mjs/.test(apply));
-  ok('v60.36 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, fs.readFileSync(path.join(HERE, 'preview60-36.mjs'), 'utf8')].some(s => /\bYann\b/.test(s)));
+  ok('v60.36 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, fix, fs.readFileSync(path.join(HERE, 'preview60-36.mjs'), 'utf8')].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -1068,7 +1070,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.37 filtres existants conservés (nom, types, jeu)', /state\.q = e\.target\.value/.test(app) && /state\.types/.test(app) && /id="q"/.test(html) && /placeholder="Nom ou n°…"/.test(html) && /id="typechips"/.test(html) && /id="game"/.test(html));
   ok('v60.37 apply-v34 lance fix-v60-37', /fix-v60-37\.mjs/.test(apply));
   ok('v60.37 pas de recherche par lieu dans cette version', ver !== 'v60.37' || (!/state\.loc/.test(app) && !/id="locq"/.test(html)));
-  ok('v60.37 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, html, css, fs.readFileSync(path.join(HERE, 'preview60-37.mjs'), 'utf8')].some(s => /\bYann\b/.test(s)));
+  ok('v60.37 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, fix, html, css, fs.readFileSync(path.join(HERE, 'preview60-37.mjs'), 'utf8')].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -1092,7 +1094,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.38 pas de second historique dans l’appli (Notes de version déjà en v46)', /id="notesbtn"/.test(fs.readFileSync(path.join(DOCS, 'index.html'), 'utf8')) && /Notes de version/.test(app) && /function notesShow/.test(app) && !/Historique des versions/.test(app + fs.readFileSync(path.join(DOCS, 'index.html'), 'utf8')));
   ok('v60.38 notes.json contient v60.38', /"v": "v60\.38"/.test(notesj));
   ok('v60.38 apply-v34 lance fix-v60-38', /fix-v60-38\.mjs/.test(apply));
-  ok('v60.38 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![readme, sw, fix, notesj].some(s => /\bYann\b/.test(s)));
+  ok('v60.38 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![readme, sw, fix, notesj].some(s => OWNER_RE.test(s)));
 }
 
 
@@ -1143,7 +1145,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.39 apply-v34 lance fix-v60-39', /fix-v60-39\.mjs/.test(apply));
   ok('v60.39 README : filtre Lieu, loc-index, journal v60.39, DATA d78', /Lieu…/.test(readme) && /loc-index\.json/.test(readme) && /\*\*v60\.39\*\*/.test(readme) && /d78/.test(readme));
   ok('v60.39 notes.json contient v60.39', /"v": "v60\.39"/.test(notesj));
-  ok('v60.39 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, html, css, preview, readme, notesj].some(t => /\bYann\b/.test(t)));
+  ok('v60.39 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, fix, html, css, preview, readme, notesj].some(t => OWNER_RE.test(t)));
 }
 
 
@@ -1205,7 +1207,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.40 README : journal v60.40, DATA d78, notice', /Lieu…/.test(readme) && /\*\*v60\.40\*\*/.test(readme) && /d78/.test(readme) && /Faiblesses/.test(readme));
   ok('v60.40 notes.json contient v60.40', /"v": "v60\.40"/.test(notesj));
   ok('v60.40 DATA_VERSION inchangée (pas de nouveau JSON de données)' + (ver === 'v60.40' ? '' : ' — contrôle historique, ignoré après bump'), !fs.existsSync(path.join(DOCS, 'data', 'field-index.json')) && (ver !== 'v60.40' || /DATA_VERSION = 'd78'/.test(sw)));
-  ok('v60.40 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![app, sw, fix, css, preview, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
+  ok('v60.40 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![app, sw, fix, css, preview, readme, notesj, rules].some(t => OWNER_RE.test(t)));
 }
 
 
@@ -1242,7 +1244,7 @@ ok('Enc Pikachu sv none', !F(25).en || !F(25).en.sv);
   ok('v60.41 attaques de base conservées, Écras’Face élite', (g.fm || []).includes('FAIRY_WIND_FAST') && (g.fm || []).includes('CHARM_FAST') && (g.fe || []).includes('POUND_FAST') && (g.cm || []).includes('MOONBLAST'));
   ok('v60.41 règles sourcées (Game Master, annonce officielle, GO Hub, PvPoke, Leek Duck)', /Game Master/.test(rules) && /pokemongo.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-41/sources.md'), 'utf8')) && /Pouvoir Lunaire\+/.test(rules) && /253/.test(rules));
   ok('v60.41 apply-v34 lance fix-v60-41, README et notes.json', /fix-v60-41\.mjs/.test(apply) && /raidScore/.test(fix) && /\*\*v60\.41\*\*/.test(readme) && /d80/.test(readme) && /"v": "v60\.41"/.test(notesj));
-  ok('v60.41 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules, JSON.stringify(g), JSON.stringify(plus)].some(t => /\bYann\b/.test(t)));
+  ok('v60.41 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules, JSON.stringify(g), JSON.stringify(plus)].some(t => OWNER_RE.test(t)));
 }
 
 console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) console.log('  FAIL', f);
@@ -1274,7 +1276,7 @@ console.log(`audit: ${pass} passed, ${fail} failed`); for (const f of fails) con
   ok('v60.42 pool GO d’Évoli inchangé (cm DIG/SWIFT, ce LAST_RESORT/BODY_SLAM)', (go.cm || []).includes('DIG') && (go.cm || []).includes('SWIFT') && (go.ce || []).includes('LAST_RESORT') && (go.ce || []).includes('BODY_SLAM'));
   ok('v60.42 apply-v34 lance fix-v60-42, README et notes.json', /fix-v60-42\.mjs/.test(apply) && /maxEval/.test(fix) && /\*\*v60\.42\*\*/.test(readme) && /d82/.test(readme) && /"v": "v60\.42"/.test(notesj));
   ok('v60.42 règles sourcées (Game Master, Leek Duck, GO Hub, PvPoke, PokéBase)', /Game Master/.test(rules) && /leekduck.com/.test(fs.readFileSync(path.join(HERE, 'cache/v60-42/sources.md'), 'utf8')) && /LAST_RESORT/.test(rules));
-  ok('v60.42 pas de « Yann » dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules].some(t => /\bYann\b/.test(t)));
+  ok('v60.42 pas de prénom du propriétaire dans les fichiers suivis de cette mise à jour', ![sw, fix, apply, readme, notesj, rules].some(t => OWNER_RE.test(t)));
 }
 
 // ---- v60.43 : Évoli (133) retiré du classement des Combats Max (build/fix-v60-43.mjs)
